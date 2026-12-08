@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "dateLabel": "Martedì 8 dicembre",
+  "greeting": {
+    "lede": "Oggi è l'Immacolata, niente lavoro. Kevin dorme fino alle 13, quindi hai la mattina per palestra e Vinted.",
+    "notes": [
+      ["Kevin è ancora in pigiama: hai già il piano per svegliarlo?", "kevin"],
+      ["Sabato festa a San Salvario: l'outfit è già deciso?", "diario"]
+    ]
+  },
+  "tasks": [
+    {"id": "er", "title": "I tuoi 3 errori della settimana", "desc": "Andata/andato, «a» o «in», il congiuntivo che eviti. 5 minuti di esercizi.", "min": 5, "link": "parole", "cat": "Errori", "imp": true},
+    {"id": "kv", "title": "Convinci Kevin a uscire dal letto", "desc": "Prompt di coppia, frasi utili e una sfida di prese in giro.", "min": 15, "link": "kevin", "cat": "Kevin", "imp": true, "img": "bed"},
+    {"id": "av", "title": "Dillo ad alta voce in tram", "desc": "Ripeti 5 frasi e rispondi a voce in 30 secondi. Niente viene registrato.", "min": 6, "link": "voce", "cat": "Ad alta voce", "imp": true},
+    {"id": "ci", "title": "Check-in del mattino", "desc": "Com'è la giornata? Cosa fai per la festa?", "min": 2, "link": "diario", "cat": "Diario"},
+    {"id": "n1", "title": "Vinted, il mercatino che non dorme mai", "desc": "Moda, usato e l'arte di trattare sul prezzo.", "min": 10, "link": "notizie", "cat": "Notizia", "img": "rack"},
+    {"id": "gr", "title": "Mica, dai, magari", "desc": "Tre parole che gli italiani dicono ogni cinque minuti.", "min": 6, "link": "grammatica", "cat": "Grammatica"},
+    {"id": "cg", "title": "Due chiacchiere in palestra", "desc": "Una frase sola con uno sconosciuto. Ce la fai.", "min": 8, "link": "coraggio", "cat": "Coraggio"},
+    {"id": "n2", "title": "Natale al Cinema Massimo", "desc": "I classici italiani da vedere sul divano.", "min": 8, "link": "notizie/2", "cat": "Notizia", "img": "cinema"},
+    {"id": "jr", "title": "Com'è andata la festa in casa?", "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».", "min": 8, "link": "diario", "cat": "Diario"},
+    {"id": "pr", "title": "Ripasso frasi", "desc": "Espressioni da dire tu, non solo da riconoscere.", "min": 6, "link": "parole", "cat": "Frasi"},
+    {"id": "n3", "title": "Si balla fino alle sei", "desc": "I club dei Murazzi, raccontati da chi ci lavora.", "min": 7, "link": "notizie/3", "cat": "Notizia", "img": "night"}
+  ],
+  "articles": [
+    {
+      "title": "Vinted, il mercatino che non dorme mai", "img": "rack", "meta": "Cultura e lifestyle, 10 minuti", "min": 10,
+      "desc": "Moda, usato e l'arte di trattare sul prezzo.", "source": "Moda", "url": "",
+      "why": "Ti sono piaciuti 4 pezzi su moda e vintage questa settimana, e sabato hai una festa. Magari ti serve un outfit.",
+      "paragraphs": [
+        "A Torino lo sanno tutti: la domenica sera, invece di guardare un film, metà della città {sbircia|0} Vinted dal divano. Giacche di pelle, stivali anni Novanta, borse quasi nuove: l'{usato|1} non è più una scelta di ripiego, è uno stile di vita.",
+        "«Ho trovato un cappotto a quaranta euro, un vero {affare|2}», racconta Giulia, 29 anni, di San Salvario. Il segreto? {Trattare|3} con gentilezza, ma senza {mollare|4}. «Se il venditore dice cinquanta, io offro trentacinque. Di solito ci {veniamo incontro|5}.»",
+        "C'è anche chi esagera: c'è gente che compra dieci {capi|6} a settimana e poi li rimette in vendita. Insomma, l'armadio diventa un negozio che {non chiude mai|7}."
+      ],
+      "words": [
+        ["sbirciare", "to peek, to have a sneaky look", "Sbircio il telefono di Kevin… scherzo!"],
+        ["l'usato", "second-hand (things)", "Il mio armadio è per metà usato."],
+        ["un affare", "a bargain, a great deal", "Venti euro per questi stivali? Un affare!"],
+        ["trattare", "to haggle, negotiate", "Su Vinted tratto sempre sul prezzo."],
+        ["mollare", "to give up, let go", "Non mollo finché non scende a trenta."],
+        ["venirsi incontro", "to meet halfway", "Facciamo venticinque e ci veniamo incontro?"],
+        ["un capo", "an item of clothing (also: a boss!)", "Ho comprato tre capi… e il mio capo mi stressa."],
+        ["non chiude mai", "never closes", "Il bar sotto casa non chiude mai."]
+      ],
+      "quiz": [
+        ["Cosa fa metà di Torino la domenica sera?", ["Va al cinema", "Guarda Vinted dal divano", "Va a ballare"], 1, ""],
+        ["Quanto offre Giulia se il prezzo è 50 €?", ["35 €", "45 €", "20 €"], 0, ""],
+        ["Cosa vuol dire «capi» nel testo?", ["Persone che comandano in ufficio", "Vestiti", "Persone importanti"], 1, "Qui «capi» sono capi d'abbigliamento."]
+      ],
+      "tellKevin": "«Indovina quanto ho pagato questa giacca?» Fagli indovinare il prezzo, poi usa «un affare» e «trattare»."
+    },
+    {
+      "title": "Natale al Cinema Massimo: i film che non hai mai visto", "img": "cinema", "meta": "Da una newsletter di cinema, 8 minuti", "min": 8,
+      "desc": "I classici italiani da vedere sul divano.", "source": "Cinema", "url": "",
+      "why": "Il cinema ti piace (64% di voti positivi) e domenica sera siete sul divano.",
+      "paragraphs": [
+        "Da metà dicembre il Cinema Massimo, a due passi dalla Mole, {ripesca|0} i classici italiani che nessuno guarda più in tv. Si parte con «Il sorpasso»: due uomini, una macchina e un'estate che finisce male.",
+        "Il bello è che il biglietto costa poco e la sala è spesso {mezza vuota|1}. «Ci vengo da solo, con la sciarpa e un sacchetto di {caldarroste|2}», racconta un habitué. «Se il film è lento, {mi appisolo|3}: fa parte del rito.»",
+        "Per chi preferisce il divano, molti titoli si trovano anche in streaming. Basta {mettersi d'accordo|4} su chi sceglie il film, che in coppia è la parte più difficile."
+      ],
+      "words": [
+        ["ripescare", "to dig out, bring back (lit. to fish out again)", "Ho ripescato un vecchio maglione dall'armadio."],
+        ["mezzo vuoto", "half empty", "Il tram stamattina era mezzo vuoto, che lusso."],
+        ["le caldarroste", "roasted chestnuts", "In inverno a Torino compro sempre le caldarroste."],
+        ["appisolarsi", "to doze off", "Kevin si appisola dopo tre minuti di film."],
+        ["mettersi d'accordo", "to agree, to settle on", "Non riusciamo mai a metterci d'accordo sul film."]
+      ]
+    },
+    {
+      "title": "Perché a Torino si balla fino alle sei", "img": "night", "meta": "Da una newsletter di musica e notte, 7 minuti", "min": 7,
+      "desc": "I club dei Murazzi, raccontati da chi ci lavora.", "source": "Musica e notte", "url": "",
+      "why": "Sabato hai una festa e la vita notturna è al 76% nei tuoi voti.",
+      "paragraphs": [
+        "Lungo il Po, ai Murazzi, i locali si riempiono quando il resto della città va a dormire. «Prima dell'una non c'è nessuno», spiega Marco, che lavora alla porta da dieci anni. «La gente arriva tardi e se ne va con il sole: è {una questione di principio|0}.»",
+        "Il trucco per entrare? Non arrivare in dieci e non {fare il furbo|1} con la fila. E se la musica non ti piace, {fai un salto|2} nel locale accanto: sono tutti a pochi passi.",
+        "Alle sei, chi resta va a fare colazione in un bar di San Salvario. «È lì che {si tirano le somme|3} della serata», ride Marco. «Chi ha ballato, chi ha {rimorchiato|4}, chi ha perso le chiavi.»"
+      ],
+      "words": [
+        ["una questione di principio", "a matter of principle", "Non esco prima delle undici: è una questione di principio."],
+        ["fare il furbo", "to try to be clever, to cut corners", "Non fare il furbo, c'è la fila anche per te."],
+        ["fare un salto", "to pop over, drop by", "Facciamo un salto alla festa e poi vediamo."],
+        ["tirare le somme", "to take stock, sum things up", "A fine anno tiriamo le somme."],
+        ["rimorchiare", "(informal) to pick someone up, to pull", "Kevin dice che mi ha rimorchiata lui. Non è vero."]
+      ]
+    }
+  ],
+  "grammar": {
+    "id": "mica-dai-magari",
+    "title": "Mica, dai, magari: tre parole che salvano una conversazione",
+    "meta": "Grammatica parlata, 6 minuti",
+    "why": "Non sono grammatica da libro, ma gli italiani le usano ogni cinque minuti. Ti fanno sembrare naturale e ti danno tempo per pensare.",
+    "parts": [
+      {"h": "Mica", "gloss": "“not exactly / it's not like…”", "ex": [["Mica vorrai stare a letto tutto il giorno?", "You're not seriously going to stay in bed all day?"], ["Non è mica colpa mia se il capo è così.", "It's not like it's my fault the boss is like that."]]},
+      {"h": "Dai", "gloss": "“come on / no way / let's go”", "ex": [["Dai, alzati, andiamo a fare brunch!", "Come on, get up, let's go to brunch!"], ["Dai! Davvero hai pagato solo venti euro?", "No way! You really paid only twenty euros?"]]},
+      {"h": "Magari", "gloss": "“maybe” and “I wish!”", "ex": [["Magari stasera cuciniamo qualcosa insieme.", "Maybe tonight we cook something together."], ["«Domani non lavori?» «Magari!»", "\"You're off tomorrow?\" \"I wish!\""]]}
+    ],
+    "build": {"prompt": "Dillo a Kevin alle 13:00, quando è ancora sotto le coperte.", "words": ["Mica", "vorrai", "stare", "a", "letto", "fino", "a", "stasera,", "dai?"], "shuffle": [4, 7, 0, 5, 2, 8, 1, 6, 3], "hint": "Prova a iniziare con «Mica»."},
+    "week": [
+      ["ci-ne", "Ieri, lunedì", "«Ci» e «ne» come li usano davvero", "«Ci vado dopo la palestra», «Ne ho comprati tre su Vinted»."],
+      ["lavoro", "Domenica", "Lamentarsi del lavoro con stile", "«Non ce la faccio più», «Ma dai, ancora una riunione?»"],
+      ["prendere-in-giro", "Sabato", "Prendere in giro con affetto", "«Ma va là, pigrone!», «Sei proprio un tesoro… di pigiama»."]
+    ],
+    "next": ["«Penso che sia»: il congiuntivo che eviti", "Scelta dai tuoi errori: le 5 frasi con il congiuntivo che gli italiani dicono ogni giorno."]
+  },
+  "kevin": {
+    "prompts": [
+      {"q": "Oggi è festa. Convinci Kevin a uscire dal letto prima delle 14.", "why": "Dal check-in di oggi: è festa e Kevin dorme fino alle 13.",
+       "phrases": [["Dai, che fuori c'è il sole!", "Come on, it's sunny outside!"], ["Ti offro un cappuccino se ti alzi.", "I'll buy you a cappuccino if you get up."], ["Mica vorrai perderti il mercatino di Natale?", "You're not going to miss the Christmas market?"]],
+       "followups": ["Cosa ti piace così tanto del letto?", "Qual è il tuo giorno perfetto senza uscire di casa?", "Se vinci tu, cosa cuciniamo stasera?"]},
+      {"q": "Racconta a Kevin la cosa più assurda successa al lavoro questa settimana.", "why": "Dal diario di giovedì: «il mio capo mi stressa». Ne parli spesso, quindi ti do le parole per sfogarti.",
+       "phrases": [["Non ci crederai, ma…", "You won't believe it, but…"], ["Il mio capo se n'è uscito con…", "My boss came out with…"], ["Mi ha fatto girare le scatole.", "It really annoyed me."]],
+       "followups": ["Tu come avresti reagito?", "Ti è mai capitato un capo così?", "Cosa faresti se comandassi il mondo?"]},
+      {"q": "Pianificate la festa di sabato: cosa vi mettete, a che ora uscite, chi resta fino alla fine.", "why": "Dai tuoi piani: festa sabato a San Salvario.",
+       "phrases": [["Facciamo un salto e poi vediamo.", "Let's drop by and see."], ["Si fa tardi, lo so già.", "It's going to be a late one, I already know."], ["Chi torna a casa per primo paga la colazione.", "Whoever goes home first buys breakfast."]],
+       "followups": ["Che musica speri che mettano?", "Chi conosci alla festa?", "Come ti vesti, pigiama boy?"]}
+    ],
+    "roast": [["Sei talmente pigro che il pigiama ti chiede le ferie.", "You're so lazy your pyjamas ask for a holiday."], ["Ma ti sei sposato con il materasso?", "Did you marry the mattress?"], ["Lui risponderà: «Senti chi parla, la regina di Vinted.»", "Look who's talking, the queen of Vinted."]]
+  },
+  "voice": {
+    "shadow": ["Dai, che fuori c'è il sole!", "Ma figurati, non è un problema.", "Boh, vediamo come va.", "Mi fa girare le scatole quando succede.", "Allora, facciamo così: tu cucini e io scelgo il film."],
+    "questions": [["Racconta la tua mattina di festa come se fosse un'avventura.", "magari, dai, alla fine"], ["Convinci un collega che la riunione di giovedì è inutile, ma con gentilezza.", "secondo me, mica, in pratica"], ["Descrivi l'outfit perfetto per sabato, comprato su Vinted.", "un affare, trattare, tipo"], ["Se comandassi il mondo, qual è la prima legge che faresti?", "se fossi, farei, boh"]]
+  },
+  "missions": [
+    ["In palestra", "Chiedi a qualcuno se ha finito con un attrezzo, poi aggiungi una frase.", ["Scusa, hai finito qui?", "Ci alterniamo?", "Vieni sempre a quest'ora?"]],
+    ["Al bar", "Ordina e fai un commento al barista.", ["Un cappuccino e un cornetto vuoto, grazie.", "Che freddo oggi, eh?", "Il solito, grazie!"]],
+    ["Alla festa", "Presentati a una persona che non conosci.", ["Piacere! Tu come conosci il festeggiato?", "Bella questa canzone, chi è?", "Sono serba, ma vivo qui da un po'."]],
+    ["Su Vinted", "Tratta il prezzo di un capo con un messaggio.", ["Ciao! Faresti 25 con spedizione?", "È ancora disponibile?", "Se prendo due capi mi fai uno sconto?"]],
+    ["Pausa caffè al lavoro", "Fai una domanda leggera a un collega.", ["Che fai per il ponte?", "Hai visto qualche bel film ultimamente?", "Sopravvissuto alla riunione?"]]
+  ],
+  "correction": {
+    "text": "Ieri [sono andato>sono andata] in palestra e [dopo>poi] ho cucinato una pasta per Kevin, [che lui l'ha mangiato>che se l'è mangiata] in cinque minuti.",
+    "why": [["andata", "sei femminile."], ["poi", "suona più naturale di «dopo» quando racconti."], ["se l'è mangiata", "il «si» rende l'idea di mangiare tutto, con gusto."]]
+  },
+  "errors": {
+    "bars": [["andato → andata", 9], ["«a» o «in» con i luoghi", 6], ["Eviti il congiuntivo", 4]],
+    "drill": [
+      ["Ieri ___ in palestra alle sette.", ["sono andato", "sono andata", "ho andato"], 1, "Sei tu il soggetto: participio femminile, «andata»."],
+      ["Sabato andiamo ___ San Salvario e poi ___ discoteca.", ["a … in", "in … a", "a … a"], 0, "Quartieri e città: «a». Luoghi chiusi come discoteca, palestra, ufficio: «in»."],
+      ["Penso che Kevin ___ ancora a letto.", ["è", "sia", "sarà"], 1, "Dopo «penso che» gli italiani usano il congiuntivo: «sia»."]
+    ]
+  },
+  "phrases": [
+    ["It really gets on my nerves (about your boss)", "Il mio capo mi fa girare le scatole."],
+    ["Let's just drop by the party and see", "Facciamo un salto alla festa e poi vediamo."],
+    ["That coat was a real bargain", "Quel cappotto è stato un vero affare."],
+    ["Would you do 25 including shipping?", "Faresti 25 con spedizione?"],
+    ["\"Day off tomorrow?\" \"I wish!\"", "«Domani sei libera?» «Magari!»"],
+    ["You're not seriously staying in bed all day?", "Mica vorrai stare a letto tutto il giorno?"],
+    ["Wait, how do you say it…", "Aspetta, come si dice…"]
+  ],
+  "story": [
+    ["Lunedì 7 dicembre", "Riunione infinita", "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.", "Dal diario", ""],
+    ["Domenica 6 dicembre", "Il cappotto da 40 euro", "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.", "Dal check-in", "rack"],
+    ["Sabato 5 dicembre", "La festa da amici", "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.", "Dal diario", ""]
+  ],
+  "learned": [
+    ["3 dic", "Kevin non si alza mai prima delle 11 nel weekend", "dal diario"],
+    ["4 dic", "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso", "dal check-in"],
+    ["5 dic", "Stai cercando un cappotto vintage su Vinted", "da un messaggio"],
+    ["6 dic", "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici", "dal diario"],
+    ["7 dic", "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura", "dai piani"]
+  ],
+  "prefs": [["Moda e vintage", 88], ["Vita notturna", 76], ["Cinema", 64], ["Cucina", 55], ["Arte e musei", 31]]
+}

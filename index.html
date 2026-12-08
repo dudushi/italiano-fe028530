@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>La mia vita in italiano</title>
+<meta name="claude:search" content="A clickable prototype of a personal Italian-learning web app for an upper-intermediate learner living in Turin. Warm grey ground with a soft amber glow, white memory-style cards in a two-column grid with illustrations, bold sans titles and grey serif descriptions: daily tasks, culture articles with tap-to-translate words, quizzes, couple conversation prompts, social scripts, a journal with corrections and flashcards.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#ecebe9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="La mia vita">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+/* LOOK   "memories": white cards on warm grey, a soft amber glow at the top of each page.
+          Card anatomy: date/meta line, bold sans title, grey serif description, category label at the bottom,
+          optional image on top with the meta line over it.
+   TYPE   Instrument Sans for titles and interface; Newsreader for descriptions, Italian phrases and reading.
+   SIGNAL a card with a second sheet behind it = one of the 3 important tasks today.
+          Black = action. Green/red only for right/wrong and corrections. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ecebe9,#131211);
+--card:light-dark(#ffffff,#1f1e1c);
+--ink:light-dark(#151413,#f3f1ee);
+--mute:light-dark(#69655f,#aaa59f);
+--soft:light-dark(#79746f,#98938d);
+--line:light-dark(#e0ddd9,#302e2b);
+--wash:light-dark(#f4f2ef,#282624);
+--hl:light-dark(#f2e6d4,#3d3124);
+--glow:light-dark(#dcc4a6,#4b3927);
+--ok:light-dark(#2b6a48,#7fd4a6);
+--ok-w:light-dark(#e6f2eb,#1d3328);
+--err:light-dark(#b03d29,#ff9c86);
+--sh:0 1px 2px rgba(40,28,16,.05),0 12px 30px -10px rgba(40,28,16,.16);
+--sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+--serif:"Newsreader",Georgia,serif;
+--r:18px;--rail:236px}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:clip}
+h1,h2,h3{margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(28px,7vw,38px);line-height:1.08;font-weight:700}
+h2{font-size:22px;line-height:1.2;font-weight:700;margin:40px 0 6px}
+h3{font-size:19px;font-weight:650;line-height:1.16}
+h1:focus,h2:focus{outline:0}
+p{margin:0 0 12px}
+a{color:var(--ink);text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:6px}
+[hidden]{display:none!important}
+.it{font-family:var(--serif);font-size:19px;line-height:1.4;display:block}
+.en{color:var(--mute);font-size:14px;line-height:1.4;display:block;margin-top:2px}
+.note{font-size:14px;color:var(--mute);margin:0 0 12px;max-width:62ch}
+.meta{font-size:15px;color:var(--soft);margin:0}
+.serif{font-family:var(--serif)}
+.wrap{max-width:820px;margin:0 auto;padding:0 16px}
+.top{background:radial-gradient(46% 120px at 50% 0,var(--glow),transparent)}
+
+/* navigation */
+.app{min-height:100vh}
+nav.tabs{position:fixed;inset:auto 0 0 0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:58px;font-size:12px;font-weight:500;color:var(--soft);text-decoration:none}
+nav.tabs a[aria-current=page]{color:var(--ink);font-weight:650}
+nav.tabs svg{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.brand,nav.tabs .extra,nav .sep{display:none}
+main{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+.page{display:none}.page.on{display:block}
+
+/* page header */
+.band{padding:28px 0 8px}
+.band h1{margin:16px 0 8px}
+.sw{display:inline-flex;padding:3px;border-radius:99px;background:var(--card);box-shadow:var(--sh)}
+.sw a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:99px;font-size:14px;font-weight:550;color:var(--mute);text-decoration:none}
+.sw a[aria-current=page]{background:var(--ink);color:var(--card)}
+.why{background:var(--card);border-radius:14px;padding:12px 14px;margin:16px 0 0;font-size:15px;max-width:60ch;box-shadow:var(--sh)}
+.why b{font-weight:650}
+.ahero{height:200px;border-radius:var(--r);overflow:hidden;margin:18px 0 0;box-shadow:var(--sh);background:var(--wash)}
+.ahero svg{width:100%;height:100%;display:block}
+
+/* today */
+.today{padding:6px 0 8px;text-align:center;background:radial-gradient(50% 210px at 50% 30px,var(--glow),transparent)}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:52px;font-size:14px;color:var(--soft);text-align:left}
+.ofl{display:inline-flex;align-items:center;gap:6px}
+.ofl::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.ofl.off::before{background:var(--err)}
+.gear{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+.gear svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.hi{font-size:clamp(52px,15vw,96px);font-weight:700;line-height:.95;letter-spacing:-.05em;margin:22px 0 0}
+.lede{font-family:var(--serif);font-size:20px;line-height:1.45;color:var(--mute);max-width:30ch;margin:18px auto 16px}
+.notes{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:2px;justify-items:center}
+.notes a{display:inline-flex;min-height:36px;align-items:center;font-size:15px;font-weight:550}
+.comp{display:flex;align-items:center;gap:6px;background:var(--card);border-radius:16px;padding:5px 5px 5px 14px;max-width:520px;margin:0 auto;box-shadow:var(--sh);text-align:left}
+.comp:focus-within{outline:2px solid var(--ink)}
+.comp input{flex:1;border:0;background:transparent;font:16px var(--sans);color:var(--ink);min-height:42px;outline:0;padding:0}
+.comp button{border:0;background:var(--ink);color:var(--card);border-radius:12px;min-height:42px;padding:0 16px;font-weight:600}
+.prog{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:30px 0 10px}
+.prog .big{font-size:40px;font-weight:700;letter-spacing:-.04em;line-height:1;margin:0;font-variant-numeric:tabular-nums}
+.prog .big small{font-size:16px;font-weight:500;color:var(--soft);letter-spacing:0}
+.track{height:6px;display:flex;gap:3px}
+.track span{border-radius:3px;background:color-mix(in srgb,var(--soft) 28%,transparent)}
+.track span.d{background:var(--ink)}
+.track span.s{background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--soft) 28%,transparent) 0 3px,transparent 3px 6px)}
+.segc{display:inline-flex;flex-wrap:wrap;padding:3px;border-radius:22px;background:var(--card);box-shadow:var(--sh);margin:16px 0 0}
+.segc button{border:0;background:none;border-radius:99px;min-height:40px;padding:0 14px;font-size:14px;font-weight:550;color:var(--mute)}
+.segc button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.group h2{margin:34px 0 2px}
+.group .note{margin:0}
+.allset{font-size:22px;font-weight:650;letter-spacing:-.02em;margin:34px 0 0}
+
+/* memory cards */
+.cards{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--card);border-radius:var(--r);box-shadow:var(--sh);padding:16px;min-height:236px}
+.card.imp{box-shadow:0 -7px 0 -3px color-mix(in srgb,var(--card) 92%,var(--soft)),var(--sh)}
+.card .img{margin:-16px -16px 14px;height:122px;border-radius:var(--r) var(--r) 0 0;overflow:hidden;position:relative;background:var(--wash)}
+.card .img svg{width:100%;height:100%;display:block}
+.card .img::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.42),transparent 52%)}
+.card .d{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:14px;color:var(--soft);min-height:24px;margin-bottom:6px}
+.card.has-img .d{position:absolute;top:10px;left:16px;right:10px;color:#fff;z-index:2;margin:0}
+.card h3{margin-bottom:8px}
+.card .x{font-family:var(--serif);font-size:16px;line-height:1.42;color:var(--mute);margin:0 0 14px}
+.card .x em{font-style:normal;background:var(--hl);color:var(--ink);border-radius:3px;padding:0 2px}
+.card .ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card .lab{font-size:15px}
+.card a.t{color:inherit;text-decoration:none}
+.card a.t::after{content:"";position:absolute;inset:0;border-radius:var(--r);z-index:1}
+.card a.t:focus-visible{outline:0}
+.card:has(a.t:focus-visible){outline:3px solid var(--ink);outline-offset:3px}
+.card:has(a.t:hover){transform:translateY(-2px)}
+.card.later{background:transparent;box-shadow:none;border:1.5px dashed color-mix(in srgb,var(--soft) 50%,transparent)}
+.skip{position:relative;z-index:2;border:0;background:none;color:inherit;font-size:13px;font-weight:550;padding:10px 8px;margin:-10px -8px -10px 0;border-radius:99px}
+.skip:hover{text-decoration:underline}
+.chk{position:relative;z-index:2;flex:none;width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--soft);display:grid;place-items:center;padding:0}
+.chk:hover{border-color:var(--ink);color:var(--ink)}
+.chk[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--card)}
+.card.done>:not(.ft):not(.d),.card.done .lab,.card.skipped>:not(.d){opacity:.42}
+.card.done .d>span,.card.skipped .d>span{opacity:.42}
+@media (prefers-reduced-motion:no-preference){.card{transition:transform .2s ease}.chk{transition:background .15s,color .15s,border-color .15s}.chk[aria-pressed=true] svg{animation:pop .25s ease-out}@keyframes pop{from{transform:scale(.4)}}}
+
+/* shared pieces */
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:99px;border:0;background:var(--card);color:var(--ink);font-weight:550;font-size:15px;text-decoration:none;line-height:1.2;box-shadow:var(--sh)}
+.btn:hover{box-shadow:0 0 0 1.5px var(--ink)}
+.btn.p{background:var(--ink);color:var(--card)}
+.btn.sm{min-height:40px;padding:0 14px;font-size:14px}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.btn:disabled{opacity:.6;box-shadow:none}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:99px;border:0;background:var(--card);box-shadow:var(--sh);font-size:14px;font-weight:500;color:var(--ink)}
+button.chip:hover{box-shadow:0 0 0 1.5px var(--ink)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.chip .k{font-size:12px;color:var(--soft)}
+.xchip{padding:0 2px 0 14px}
+.xchip button{border:0;background:none;min-height:40px;padding:0;color:inherit}
+.xchip button.x{width:34px;color:var(--soft);font-size:18px;border-radius:50%}
+.xchip button.x:hover{color:var(--err)}
+.box{background:var(--card);border-radius:var(--r);padding:18px;margin:12px 0;box-shadow:var(--sh)}
+.box.warm{background:radial-gradient(90% 140% at 100% 0,var(--hl),transparent 70%),var(--card)}
+.box h3{margin-bottom:8px}
+.bh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ex{padding:0;margin:10px 0 0;list-style:none}
+.ex li{padding:8px 0 8px 14px;border-left:2px solid var(--line);margin-bottom:6px}
+.ok-msg{font-size:14px;color:var(--ok);font-weight:550;margin:8px 0 0}
+.known{opacity:.5}
+label.f{display:block;font-size:15px;font-weight:600;margin:0 0 6px}
+input[type=text],input[type=url],input[type=password],textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:16px var(--sans);background:var(--card);color:var(--ink);min-height:44px}
+textarea{font:19px/1.5 var(--serif);min-height:120px;resize:vertical;padding:12px 14px}
+input:focus-visible,textarea:focus-visible{outline:2px solid var(--ink);outline-offset:0}
+input:disabled{background:var(--wash);color:var(--soft)}
+::placeholder{color:var(--soft)}
+.form{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.form input{flex:1 1 220px}
+details{background:var(--card);border-radius:var(--r);margin:10px 0;box-shadow:var(--sh)}
+summary{cursor:pointer;font-weight:600;padding:12px 16px;min-height:50px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--soft);font:400 22px/1 var(--sans)}
+details[open] summary::after{content:"–"}
+details>:not(summary){margin-left:16px;margin-right:16px}
+details[open]{padding-bottom:16px}
+.list{list-style:none;padding:0;margin:8px 0;background:var(--card);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+.list li{display:grid;grid-template-columns:3.6em minmax(0,1fr) auto;gap:12px;padding:12px 16px;border-top:1px solid var(--line);align-items:baseline}
+.list li:first-child{border-top:0}
+.list b{font-weight:650}
+.list .src{font-size:13px;color:var(--soft)}
+.bars{list-style:none;padding:0;margin:14px 0}
+.bars li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em;gap:12px;align-items:center;padding:7px 0;font-size:15px}
+.bar{height:8px;background:color-mix(in srgb,var(--soft) 20%,transparent);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);border-radius:4px}
+.bars.err .bar i{background:var(--err)}
+.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.toast{position:fixed;left:50%;bottom:calc(74px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:8;background:var(--ink);color:var(--card);padding:10px 18px;border-radius:99px;font-size:15px;font-weight:550;width:max-content;max-width:calc(100vw - 32px);text-align:center;box-shadow:0 10px 30px -8px rgba(20,14,8,.4)}
+.toast:empty{display:none}
+.proto{margin-top:40px}
+
+/* reading */
+article{font-family:var(--serif);font-size:20px;line-height:1.62;max-width:34em}
+article p{margin:0 0 18px}
+.w{font:inherit;color:inherit;background:var(--hl);border:0;border-bottom:2px solid color-mix(in srgb,var(--ink) 70%,transparent);border-radius:3px 3px 0 0;padding:0 2px;margin:0;line-height:inherit;cursor:pointer}
+.w:hover{background:color-mix(in srgb,var(--glow) 70%,var(--card))}
+.w.kn{background:none;border-bottom:1.5px dotted var(--soft)}
+.w[aria-expanded=true]{background:var(--ink);color:var(--card)}
+.pop{position:fixed;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom,0px));max-width:460px;margin:0 auto;background:var(--card);border-radius:22px;padding:18px 18px 16px;z-index:9;box-shadow:0 30px 70px -18px rgba(20,14,8,.5),0 0 0 1px var(--line)}
+.pop .pw{font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:0 40px 4px 0}
+.pop .pd{margin:0}
+.pop .it{color:var(--mute);margin:10px 0 4px;font-size:18px}
+.pop .close{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;border-radius:50%;font-size:24px;color:var(--soft)}
+.pop .close:hover{background:var(--wash);color:var(--ink)}
+@media (prefers-reduced-motion:no-preference){.pop:not([hidden]){animation:rise .18s ease-out}@keyframes rise{from{transform:translateY(10px);opacity:0}}}
+
+/* quiz */
+.qz{background:var(--card);border-radius:var(--r);margin:12px 0;overflow:hidden;box-shadow:var(--sh)}
+.qh{font-family:var(--serif);font-size:20px;line-height:1.35;padding:14px 16px 8px;margin:0;display:grid;grid-template-columns:1.6em minmax(0,1fr)}
+.opts{padding:0 6px 6px}
+.qz button{display:grid;grid-template-columns:1.9em minmax(0,1fr) auto;align-items:center;width:100%;text-align:left;border:0;background:none;border-radius:12px;padding:9px 10px;min-height:44px;font-size:16px}
+.qz button:hover:not(:disabled){background:var(--wash)}
+.qz button .l{color:var(--soft);font-weight:600}
+.qz button.ok{background:var(--ok-w);color:var(--ok);font-weight:600}
+.qz button.ok::after{content:"✓"}
+.qz button.no{color:var(--err);text-decoration:line-through;text-decoration-thickness:2px}
+.qz button:disabled:not(.ok):not(.no){opacity:.5}
+.r{padding:0 16px 14px;font-size:15px;margin:0}
+.r:empty{display:none}
+.r.okc{color:var(--ok)}.r.noc{color:var(--err)}
+
+/* sentence builder */
+.build{min-height:60px;border:1.5px dashed color-mix(in srgb,var(--soft) 55%,transparent);border-radius:var(--r);padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0}
+.build:empty::before{content:"Tocca le parole qui sotto, nell'ordine giusto";color:var(--soft);font-size:14px;padding:0 8px}
+.word{font-family:var(--serif);font-size:19px;min-height:42px;padding:0 13px;border-radius:10px;border:0;background:var(--card);box-shadow:var(--sh)}
+.word:hover{box-shadow:0 0 0 1.5px var(--ink)}
+.build .word{background:var(--ink);color:var(--card)}
+.res{font-weight:600;margin:6px 0 10px;min-height:1.5em}
+.res.okc{color:var(--ok)}.res.noc{color:var(--err)}
+
+/* diary */
+.corr{font-family:var(--serif);font-size:20px;line-height:1.9;margin:0 0 12px}
+.corr del{color:var(--err);text-decoration-thickness:2px}
+.corr ins{color:var(--ok);text-decoration:none;font-style:italic}
+.why-list{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:15px}
+.why-list b{font-weight:650}
+
+/* flashcards */
+.flash{display:grid;place-items:center;align-content:center;gap:10px;width:100%;min-height:250px;text-align:center;padding:28px 20px;border:0;border-radius:24px;color:var(--ink);background:radial-gradient(70% 90% at 50% 0,var(--hl),transparent 70%),var(--card);box-shadow:var(--sh)}
+.flash:hover{box-shadow:0 0 0 1.5px var(--ink),var(--sh)}
+.flash .lab{font-size:14px;color:var(--soft);display:block}
+.flash .q{font-family:var(--serif);font-size:26px;line-height:1.3;display:block;max-width:22ch}
+.flash .a{font-size:clamp(26px,6.4vw,34px);font-weight:700;letter-spacing:-.03em;line-height:1.15;display:block;max-width:20ch}
+.flash .hint{font-size:14px;color:var(--soft);display:block}
+.grade{justify-content:center}
+
+/* speaking */
+.shadow{list-style:none;padding:0;margin:10px 0;background:var(--card);border-radius:var(--r);box-shadow:var(--sh)}
+.shadow li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-top:1px solid var(--line);flex-wrap:wrap}
+.shadow li:first-child{border-top:0}
+.shadow .btn{box-shadow:0 0 0 1px var(--line)}
+.timer{font-size:56px;font-weight:700;letter-spacing:-.04em;line-height:1;margin:16px 0 4px;font-variant-numeric:tabular-nums}
+
+@media(max-width:599px){
+  .card{padding:14px;min-height:210px}
+  .card .img{margin:-14px -14px 12px;height:108px}
+  .card.has-img .d{left:14px}
+  .card h3{font-size:18px}
+  .card .x{font-size:15.5px}
+  .bars li{grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 2.6em;gap:10px}
+  .list li{grid-template-columns:3.2em minmax(0,1fr)}
+  .list li>button{grid-column:2;justify-self:start}
+}
+@media(min-width:700px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.card .img{height:136px}}
+@media(min-width:900px){
+  .app{display:grid;grid-template-columns:var(--rail) minmax(0,1fr)}
+  nav.tabs{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:2px;padding:26px 14px;border-top:0;border-right:1px solid var(--line);background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}
+  nav.tabs a{flex-direction:row;justify-content:flex-start;gap:12px;font-size:15px;padding:0 12px;min-height:44px;border-radius:12px;color:var(--mute)}
+  nav.tabs a:hover{color:var(--ink);background:color-mix(in srgb,var(--card) 60%,transparent)}
+  nav.tabs a[aria-current=page]{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+  .brand{display:block;font-size:20px;font-weight:700;letter-spacing:-.03em;line-height:1.1;padding:2px 12px 26px}
+  nav.tabs .extra{display:flex}
+  nav .sep{display:block;height:1px;background:var(--line);margin:12px}
+  nav.tabs a.last{margin-top:auto}
+  main{padding-bottom:72px}
+  .gear{display:none}
+  .toast{bottom:28px;left:calc(50% + var(--rail) / 2)}
+  .pop{bottom:28px;left:calc(var(--rail) + 24px)}
+  .today{padding-top:24px}
+  .ahero{height:260px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<nav class="tabs" id="nav" aria-label="Sezioni">
+  <div class="brand">La mia vita in italiano</div>
+  <a href="#oggi" data-p="oggi"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>Oggi</a>
+  <a href="#notizie" data-p="notizie"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>Impara</a>
+  <a href="#kevin" data-p="kevin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Parla</a>
+  <a href="#diario" data-p="diario"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h11l2 2v16H6z"/><path d="M10 8h5M10 12h5"/></svg>Diario</a>
+  <a href="#parole" data-p="parole"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="6" width="14" height="14" rx="3"/><path d="M8 3h11a1 1 0 0 1 1 1v11"/></svg>Parole</a>
+  <div class="sep" aria-hidden="true"></div>
+  <a class="extra" href="#grammatica" data-p="grammatica"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19l6-14 6 14M6.5 14h7M17 9h4"/></svg>Grammatica</a>
+  <a class="extra" href="#voce" data-p="voce"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2"/></svg>Ad alta voce</a>
+  <a class="extra" href="#coraggio" data-p="coraggio"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 6 2 6 5"/></svg>Coraggio</a>
+  <a class="extra last" href="#impostazioni" data-p="impostazioni"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Impostazioni</a>
+</nav>
+<main>
+
+<!-- OGGI -->
+<section class="page" id="p-oggi">
+  <header class="today"><div class="wrap">
+    <div class="topline"><span><span id="today"></span><br><span class="ofl" id="offline"></span></span><a class="gear" href="#impostazioni" aria-label="Impostazioni"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></a></div>
+    <h1 class="hi" tabindex="-1">Buongiorno</h1>
+    <p class="lede" id="lede"></p>
+    <ul class="notes" id="notes"></ul>
+    <form class="comp" id="comp"><input id="cin" type="text" placeholder="Raccontami qualcosa della tua giornata…" aria-label="Raccontami qualcosa della tua giornata" autocomplete="off"><button type="submit">Invia</button></form>
+  </div></header>
+  <div class="wrap">
+    <div class="prog"><p class="big"><span id="mdone">0</span> <small>di <span id="mtot">81</span> minuti fatti</small></p><p class="meta">12 giorni di fila</p></div>
+    <div class="track" id="line" aria-hidden="true"></div>
+    <div class="segc" role="group" aria-label="Quanto tempo hai oggi"><button type="button" id="full" aria-pressed="true">Tutto, 81 min</button><button type="button" id="short" aria-pressed="false">Solo le 3 importanti, 26 min</button></div>
+    <div id="tasks"></div>
+    <p class="note proto" id="packinfo"></p>
+  </div>
+</section>
+
+<!-- NOTIZIE -->
+<section class="page" id="p-notizie">
+  <header class="band top"><div class="wrap">
+    <nav class="sw" aria-label="Impara"><a href="#notizie" aria-current="page">Notizie</a><a href="#grammatica">Grammatica di oggi</a></nav>
+    <div class="ahero" id="aimg" aria-hidden="true"></div>
+    <h1 id="atitle" tabindex="-1"></h1>
+    <p class="meta" id="ameta"></p>
+    <p class="why" id="awhy"></p>
+  </div></header>
+  <div class="wrap">
+    <p class="note" style="margin-top:20px">Tocca una parola evidenziata per vedere cosa vuol dire.</p>
+    <article id="art"></article>
+    <div id="aextra">
+      <h2>Vediamo cosa hai capito</h2>
+      <div id="quiz"></div>
+      <div class="box warm"><h3>Raccontalo a Kevin</h3><p class="serif" id="atell" style="margin:0;font-size:19px"></p></div>
+    </div>
+    <h2>Ti è piaciuto?</h2>
+    <div class="row" role="group" aria-label="Il tuo voto"><button type="button" class="btn" data-like="1" aria-pressed="false">Sì, più così</button><button type="button" class="btn" data-like="0" aria-pressed="false">No, meno così</button></div>
+    <div id="whyno" hidden><p class="note" style="margin:0">Cosa non andava? Scegli quanto vuoi.</p><div class="row" id="tags"><button type="button" class="chip" aria-pressed="false">Troppo lungo</button><button type="button" class="chip" aria-pressed="false">Troppo facile</button><button type="button" class="chip" aria-pressed="false">Argomento noioso</button><button type="button" class="chip" aria-pressed="false">Voglio più slang</button></div></div>
+    <p class="note" id="likemsg" role="status">Il tuo voto cambia le fonti e gli argomenti di domani.</p>
+    <h2>Gli altri pezzi di oggi</h2>
+    <ul class="cards" id="aothers"></ul>
+  </div>
+</section>
+
+<!-- GRAMMATICA -->
+<section class="page" id="p-grammatica">
+  <header class="band top"><div class="wrap">
+    <nav class="sw" aria-label="Impara"><a href="#notizie">Notizie</a><a href="#grammatica" aria-current="page">Grammatica di oggi</a></nav>
+    <h1 tabindex="-1" id="gtitle"></h1>
+    <p class="meta" id="gmeta"></p>
+    <p class="why" id="gwhy"></p>
+    <div class="row" style="margin-bottom:0"><button type="button" class="btn" id="gknown">Le so già tutte, salta la lezione</button></div>
+    <p class="ok-msg" id="gkmsg" role="status"></p>
+  </div></header>
+  <div class="wrap" id="glesson">
+    <div id="gparts"></div>
+    <h2>Costruisci la frase</h2>
+    <p class="note"><span id="bprompt"></span> Tocca una parola nella frase per toglierla.</p>
+    <div class="build" id="slot" aria-label="La tua frase"></div>
+    <div class="row" id="pool" aria-label="Parole da usare"></div>
+    <p class="res" id="bres" role="status"></p>
+    <button type="button" class="btn sm" id="breset">Ricomincia</button>
+    <h2>Le lezioni di questa settimana</h2>
+    <p class="note">Una al giorno, scelta in base ai tuoi errori e a quello che succede nella tua settimana. Restano salvate per ripassarle anche offline.</p>
+    <ul class="cards" id="lessons"></ul>
+  </div>
+</section>
+
+<!-- KEVIN -->
+<section class="page" id="p-kevin">
+  <header class="band top"><div class="wrap">
+    <p class="meta" style="margin-top:4px">Parliamone con Kevin, 15 minuti</p>
+    <h1 id="kq" tabindex="-1"></h1>
+    <p class="why" id="kwhy"></p>
+    <div class="row" style="margin-bottom:0"><button type="button" class="btn p" id="knext">Un altro argomento</button><a class="btn" href="#voce">Esercitati ad alta voce</a><a class="btn" href="#coraggio">Parla con altri</a></div>
+  </div></header>
+  <div class="wrap">
+    <div class="box"><h3>Frasi utili</h3><ul class="ex" id="kph"></ul></div>
+    <div class="box"><h3>Domande per continuare</h3><ul class="ex" id="kfu"></ul></div>
+    <details><summary>Sfida di prese in giro (versione affettuosa)</summary><ul class="ex" id="roast"></ul></details>
+    <h2>I tuoi argomenti</h2>
+    <p class="note">Tocca un argomento per avere un prompt. Quelli che aggiungi entrano anche nei pacchetti dei prossimi giorni.</p>
+    <div class="row" id="topics"></div>
+    <form class="form" id="tform"><input type="text" id="tnew" placeholder="es. il mio sogno di conquistare il mondo" aria-label="Nuovo argomento"><button class="btn" type="submit">Aggiungi argomento</button></form>
+    <p class="note" style="margin-top:28px">Dopo, scrivi nel diario com'è andata: domani il pacchetto userà le parole che ti sono mancate.</p>
+  </div>
+</section>
+
+<!-- VOCE -->
+<section class="page" id="p-voce">
+  <header class="band top"><div class="wrap">
+    <h1 tabindex="-1">Allena la bocca, non solo la testa</h1>
+    <p class="meta">Ad alta voce, 6 minuti. Niente viene registrato.</p>
+    <p class="why">Anche sottovoce in tram va bene. Parlare ad alta voce costruisce la fluidità molto più che pensare le frasi.</p>
+  </div></header>
+  <div class="wrap">
+    <h2>1. Ripeti dopo di me</h2>
+    <p class="note">Ascolta, poi ripeti subito copiando ritmo e intonazione, non solo le parole.</p>
+    <ul class="shadow" id="shadow"></ul>
+    <h2>2. Rispondi in 30 secondi</h2>
+    <div class="box warm"><p class="serif" id="vq" style="font-size:22px;line-height:1.35;margin-bottom:8px"></p><p class="note" style="margin:0">Usa almeno una di queste: <span id="vuse" class="serif" style="color:var(--ink);font-size:17px"></span></p>
+      <p class="timer" id="vt">0:30</p>
+      <div class="row" style="margin-bottom:0"><button type="button" class="btn p" id="vgo">Avvia 30 secondi</button><button type="button" class="btn" id="vnext">Altra domanda</button></div></div>
+    <p class="note">Ti sei bloccata su una parola? Scrivila nel diario: domani diventa una frase da ripassare.</p>
+  </div>
+</section>
+
+<!-- CORAGGIO -->
+<section class="page" id="p-coraggio">
+  <header class="band top"><div class="wrap">
+    <h1 tabindex="-1">Parla con una persona nuova oggi</h1>
+    <p class="meta">Coraggio sociale: missioni piccole, una frase basta.</p>
+  </div></header>
+  <div class="wrap">
+    <div id="miss" style="margin-top:12px"></div>
+    <div class="box warm"><h3>Se ti blocchi</h3><ul class="ex"><li><span class="it">Aspetta, come si dice…</span></li><li><span class="it">Scusa, il mio italiano oggi è in pigiama.</span></li><li><span class="it">In pratica, volevo dire che…</span></li></ul><p style="margin:12px 0 0">Gli italiani apprezzano lo sforzo. Nessuno ti sta dando un voto.</p></div>
+  </div>
+</section>
+
+<!-- DIARIO -->
+<section class="page" id="p-diario">
+  <header class="band top"><div class="wrap">
+    <h1 tabindex="-1">Com'è la giornata?</h1>
+    <p class="meta">Check-in, piani e diario</p>
+    <div class="row" id="mood" role="group" aria-label="Il tuo umore" style="margin-bottom:0"><button type="button" class="chip" aria-pressed="false">Stanca</button><button type="button" class="chip" aria-pressed="false">Carica</button><button type="button" class="chip" aria-pressed="false">Voglia di festa</button><button type="button" class="chip" aria-pressed="false">Lavoro tossico</button><button type="button" class="chip" aria-pressed="false">Divano e Kevin</button></div>
+  </div></header>
+  <div class="wrap">
+    <label for="ci" class="f" style="margin-top:20px">Check-in <span class="note" style="font-weight:400">in italiano o inglese, un minuto</span></label>
+    <textarea id="ci" placeholder="Oggi è festa, Kevin dorme, io vorrei andare in palestra e poi cucinare…"></textarea>
+    <div class="row"><button type="button" class="btn p" id="cisave">Salva check-in</button><span class="ok-msg" id="cimsg" role="status" style="margin:0"></span></div>
+    <h2>Questa settimana</h2>
+    <ul class="list" id="plans"></ul>
+    <form class="form" id="pform"><input type="text" id="pnew" placeholder="es. Ven: aperitivo con i colleghi" aria-label="Nuovo piano, con il giorno davanti"><button class="btn" type="submit">Aggiungi piano</button></form>
+    <h2>La tua storia</h2>
+    <p class="note">Ogni giorno riassumo quello che mi racconti. Evidenziate, le cose che userò nei prossimi pacchetti.</p>
+    <ul class="cards" id="story"></ul>
+    <h2>Correzione di ieri</h2>
+    <div class="box" id="corrbox"><p class="corr" id="corr"></p><ul class="why-list" id="corrwhy"></ul></div>
+    <h2>Diario di oggi</h2>
+    <label for="jr" class="f">Scrivi 3–5 frasi su oggi</label>
+    <textarea id="jr" placeholder="Stamattina sono andata in palestra mentre Kevin…"></textarea>
+    <div class="row"><button type="button" class="btn p" id="jcopy">Copia per Claude</button><button type="button" class="btn" id="jsave">Salva, correggi domattina</button></div>
+    <p class="note" id="jmsg" role="status">Con «Copia per Claude» incolli il testo nell'app Claude e ricevi subito la correzione. Con «Salva» la trovi qui domattina.</p>
+    <textarea id="jfall" readonly hidden style="min-height:80px;font:14px/1.5 var(--sans)" aria-label="Testo da copiare"></textarea>
+  </div>
+</section>
+
+<!-- PAROLE -->
+<section class="page" id="p-parole">
+  <header class="band top"><div class="wrap">
+    <h1 tabindex="-1">I tuoi errori ricorrenti</h1>
+    <p class="meta">Presi dalle correzioni del diario e del check-in. Quando un errore sparisce per 3 settimane, esce dalla lista.</p>
+  </div></header>
+  <div class="wrap">
+    <ul class="bars err" id="errbars"></ul>
+    <h2>Esercizi sui tuoi errori</h2>
+    <div id="drill"></div>
+    <h2>Ripasso frasi</h2>
+    <p class="note"><span id="dleft"></span>. Prima prova a dirla tu in italiano, poi gira la carta.</p>
+    <button type="button" class="flash" id="card"></button>
+    <div class="row grade" id="grade" role="group" aria-label="Com'è andata?" hidden><button type="button" class="btn" data-g="0">Non mi veniva</button><button type="button" class="btn" data-g="1">Quasi</button><button type="button" class="btn p" data-g="2">Detta giusta</button></div>
+    <div class="row grade"><button type="button" class="btn sm" id="fknown">Lo sapevo già, toglila</button></div>
+    <p class="ok-msg" id="fkmsg" role="status" style="text-align:center"></p>
+    <h2>Le tue parole salvate</h2>
+    <p class="note">Quelle che aggiungi dagli articoli. Entrano nel ripasso dei prossimi giorni.</p>
+    <div class="row" id="mywords"></div>
+  </div>
+</section>
+
+<!-- IMPOSTAZIONI -->
+<section class="page" id="p-impostazioni">
+  <header class="band top"><div class="wrap">
+    <h1 tabindex="-1">La tua vita, i tuoi gusti</h1>
+    <p class="meta">Impostazioni. Tutto quello che so di te sta qui, e puoi toglierlo.</p>
+  </div></header>
+  <div class="wrap">
+    <h2>Di te</h2>
+    <div class="row" id="me"></div>
+    <form class="form" id="meform"><input type="text" id="menew" placeholder="es. Yoga, Serie tv, Montagna" aria-label="Aggiungi qualcosa di te"><button class="btn" type="submit">Aggiungi</button></form>
+    <h2>Cosa ho imparato su di te</h2>
+    <p class="note">Si aggiorna ogni mattina da check-in, diario, piani e messaggi. Se qualcosa è sbagliato, toglilo.</p>
+    <ul class="list" id="learned"></ul>
+    <h2>Cosa ho imparato dai tuoi voti</h2>
+    <ul class="bars" id="prefbars"></ul>
+    <h2>Fonti</h2>
+    <p class="note">Set iniziale nello stile di Mina Le (moda, film, cultura pop), in italiano. I tuoi voti decidono chi resta.</p>
+    <div class="row" id="srcs"></div>
+    <form class="form" id="sform"><label class="f" for="sub" style="flex-basis:100%">Aggiungi una fonte: incolla il link di una newsletter, un canale YouTube, un podcast o un sito</label><input type="url" id="sub" placeholder="https://…" inputmode="url"><button class="btn" type="submit">Aggiungi fonte</button></form>
+    <p class="note" id="smsg" role="status">Video e podcast diventano testi da leggere, con le parole nuove. Instagram e TikTok non si possono leggere in automatico.</p>
+    <h2>Tempo al giorno</h2>
+    <div class="segc" role="group" aria-label="Tempo al giorno" id="time"><button type="button" data-v="15">15 min</button><button type="button" data-v="30">30 min</button><button type="button" data-v="60">1 ora e più, salto quello che voglio</button></div>
+    <p class="ok-msg" id="timemsg" role="status"></p>
+    <h2>Aspetto</h2>
+    <div class="segc" role="group" aria-label="Aspetto" id="theme"><button type="button" data-v="">Come il telefono</button><button type="button" data-v="light">Chiaro</button><button type="button" data-v="dark">Scuro</button></div>
+    <h2>Correzioni immediate</h2>
+    <p>Ora le correzioni arrivano col pacchetto del mattino, senza costi. Con una chiave API le avrai subito (circa 1–4 $ al mese).</p>
+    <label class="f" for="api">Chiave API <span class="note" style="font-weight:400">disponibile in una prossima versione</span></label>
+    <input type="password" id="api" placeholder="sk-…" disabled>
+    <h2>Offline</h2>
+    <p id="offinfo"></p>
+    <h2>Per il pacchetto di domani</h2>
+    <p class="note">Check-in, diario, voti, parole e piani restano sul telefono. Copiali e incollali nel progetto Claude che prepara i pacchetti: domani mattina li userà.</p>
+    <div class="row"><button type="button" class="btn p" id="export">Copia i miei dati di oggi</button></div>
+    <textarea id="expfall" readonly hidden style="min-height:120px;font:13px/1.5 var(--sans)" aria-label="Dati da copiare"></textarea>
+    <p class="ok-msg" id="expmsg" role="status"></p>
+    <h2>Installa sul telefono</h2>
+    <p>iPhone: apri questa pagina in Safari, tocca Condividi e poi «Aggiungi alla schermata Home». Android: in Chrome, menu ⋮ e «Installa app».</p>
+  </div>
+</section>
+
+</main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="pop" id="pop" role="dialog" aria-labelledby="popw" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>
