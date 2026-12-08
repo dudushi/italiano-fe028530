@@ -345,14 +345,22 @@ function initDiary() {
 /* Dictation: speech-to-text into the diary (nothing is recorded or stored as audio) */
 function dictation() {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition, btn = $('#jmic'), ta = $('#jr'), live = $('#jlive');
-  if (!SR) return; // button stays hidden where the browser can't do it
   btn.hidden = false;
-  let rec = null, base = '';
+  let rec = null, base = '', useKeyboard = !SR;
   const label = t => { btn.querySelector('span').textContent = t; };
   const stop = () => { if (rec) rec.stop(); };
+  // iPhone home-screen apps often lack (or block) web speech: use the keyboard's own mic instead
+  const keyboard = () => {
+    useKeyboard = true; st.jrv = true; save();
+    ta.focus(); const n = ta.value.length; ta.setSelectionRange(n, n);
+    live.textContent = /iPhone|iPad|iPod/.test(navigator.userAgent)
+      ? 'Tocca il microfono 🎤 in basso sulla tastiera e parla. Per l\'italiano usa la tastiera italiana (tasto 🌐).'
+      : 'Tocca il microfono 🎤 sulla tastiera e parla in italiano.';
+  };
   btn.onclick = () => {
     if (rec) return stop();
-    if (!navigator.onLine) { live.textContent = 'Per dettare serve internet. Intanto puoi scrivere.'; return; }
+    if (useKeyboard) return keyboard();
+    if (!navigator.onLine) return keyboard();
     rec = new SR(); rec.lang = 'it-IT'; rec.continuous = true; rec.interimResults = true;
     base = ta.value.replace(/\s+$/, '');
     rec.onresult = e => {
@@ -364,12 +372,13 @@ function dictation() {
       st.jr = ta.value.trim(); st.jrv = true; save();
     };
     rec.onerror = e => {
-      live.textContent = e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'Il microfono è bloccato: permettilo nelle impostazioni del browser.'
+      if (e.error === 'service-not-allowed' || e.error === 'audio-capture') { rec.onend = null; rec = null; press(btn, false); label('Detta a voce'); return keyboard(); }
+      live.textContent = e.error === 'not-allowed' ? 'Il microfono è bloccato: permettilo nelle impostazioni, oppure usa il 🎤 della tastiera.'
         : e.error === 'network' ? 'Per dettare serve internet. Intanto puoi scrivere.'
         : e.error === 'no-speech' ? 'Non ti ho sentita. Riprova un po\' più vicina al telefono.' : 'La dettatura si è fermata. Riprova.';
     };
     rec.onend = () => { rec = null; press(btn, false); label('Detta a voce'); if (/^Ti ascolto/.test(live.textContent)) live.textContent = 'Fatto. Rileggi e correggi le parole capite male, poi salva.'; };
-    try { rec.start(); } catch (err) { rec = null; live.textContent = 'La dettatura non è partita. Riprova.'; return; }
+    try { rec.start(); } catch (err) { rec = null; return keyboard(); }
     press(btn, true); label('Ferma'); live.textContent = 'Ti ascolto… parla in italiano.';
   };
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
