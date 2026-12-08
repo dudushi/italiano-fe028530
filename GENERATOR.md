@@ -46,6 +46,9 @@ Then publish the folder (commit and push, or redeploy). The app picks the newest
   used in `grammar.sources` as `[name, url]`; the app shows them as "Verificata su: …". Never cite a page you did not
   open. If no suitable source covers the topic, choose a different topic. The same applies to `errors.drill` explanations.
 - Correction: her latest journal with `[wrong>right]` marks, plus a short reason for each. Omit `correction` if she wrote nothing.
+  If `journalSpoken` is true she dictated it (speech-to-text): don't correct punctuation or capitals, and when a word
+  looks like a mishearing (sounds like the right word, e.g. "a" vs "ha", "anno" vs "hanno"), fix it silently instead of
+  counting it as her error. Do correct real spoken mistakes: wrong prepositions, agreement, tenses, word choice.
 - Errors: count mistakes she repeats across corrections; `bars` = top 3 with counts, `drill` = one a/b/c question each.
   An error that hasn't appeared for 3 weeks leaves the list.
 - `story`: one card per recent day (newest first), key things in `*asterisks*`.

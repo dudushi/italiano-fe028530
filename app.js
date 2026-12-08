@@ -68,12 +68,12 @@ function newDay(date) {
   if (st.day === date) return;
   if (st.day) {
     st.hist.unshift(dayData()); st.hist = st.hist.slice(0, 7);
-    st.t = {}; st.ci = ''; st.jr = ''; st.mood = []; st.likes = {}; st.notes = []; st.missions = {};
+    st.t = {}; st.ci = ''; st.jr = ''; st.jrv = false; st.mood = []; st.likes = {}; st.notes = []; st.missions = {};
   }
   st.day = date; save();
 }
 function dayData() {
-  return {date: st.day, tasks: st.t, checkin: st.ci || '', journal: st.jr || '', mood: st.mood, notes: st.notes, likes: st.likes, missions: Object.keys(st.missions).filter(k => st.missions[k])};
+  return {date: st.day, tasks: st.t, checkin: st.ci || '', journal: st.jr || '', journalSpoken: !!st.jrv, mood: st.mood, notes: st.notes, likes: st.likes, missions: Object.keys(st.missions).filter(k => st.missions[k])};
 }
 
 /* ---------- Oggi ---------- */
@@ -340,6 +340,40 @@ function initDiary() {
   $('#corrbox').previousElementSibling.hidden = $('#corrbox').hidden = !C;
   if (C) { $('#corr').innerHTML = corr(C.text); $('#corrwhy').innerHTML = (C.why || []).map(w => `<li><b>${esc(w[0])}</b>: ${esc(w[1])}</li>`).join(''); }
   plans();
+  dictation();
+}
+/* Dictation: speech-to-text into the diary (nothing is recorded or stored as audio) */
+function dictation() {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition, btn = $('#jmic'), ta = $('#jr'), live = $('#jlive');
+  if (!SR) return; // button stays hidden where the browser can't do it
+  btn.hidden = false;
+  let rec = null, base = '';
+  const label = t => { btn.querySelector('span').textContent = t; };
+  const stop = () => { if (rec) rec.stop(); };
+  btn.onclick = () => {
+    if (rec) return stop();
+    if (!navigator.onLine) { live.textContent = 'Per dettare serve internet. Intanto puoi scrivere.'; return; }
+    rec = new SR(); rec.lang = 'it-IT'; rec.continuous = true; rec.interimResults = true;
+    base = ta.value.replace(/\s+$/, '');
+    rec.onresult = e => {
+      let fin = '', mid = '';
+      for (let i = 0; i < e.results.length; i++) (e.results[i].isFinal ? (fin += e.results[i][0].transcript) : (mid += e.results[i][0].transcript));
+      let said = (fin + mid).trim();
+      if (!base || /[.!?]$/.test(base)) said = said.charAt(0).toUpperCase() + said.slice(1);
+      ta.value = base + (base && said ? ' ' : '') + said;
+      st.jr = ta.value.trim(); st.jrv = true; save();
+    };
+    rec.onerror = e => {
+      live.textContent = e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'Il microfono è bloccato: permettilo nelle impostazioni del browser.'
+        : e.error === 'network' ? 'Per dettare serve internet. Intanto puoi scrivere.'
+        : e.error === 'no-speech' ? 'Non ti ho sentita. Riprova un po\' più vicina al telefono.' : 'La dettatura si è fermata. Riprova.';
+    };
+    rec.onend = () => { rec = null; press(btn, false); label('Detta a voce'); if (/^Ti ascolto/.test(live.textContent)) live.textContent = 'Fatto. Rileggi e correggi le parole capite male, poi salva.'; };
+    try { rec.start(); } catch (err) { rec = null; live.textContent = 'La dettatura non è partita. Riprova.'; return; }
+    press(btn, true); label('Ferma'); live.textContent = 'Ti ascolto… parla in italiano.';
+  };
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
+  window.addEventListener('hashchange', stop);
 }
 async function copyText(txt, fall, msg, okMsg) {
   try { await navigator.clipboard.writeText(txt); msg.textContent = okMsg; fall.hidden = true; }
