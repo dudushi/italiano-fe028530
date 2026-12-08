@@ -325,6 +325,8 @@ function initDiary() {
     st.mood = st.mood.filter(x => x !== b.textContent); if (on) st.mood.push(b.textContent); save();
   });
   $('#ci').value = st.ci || ''; $('#jr').value = st.jr || '';
+  $('#ci').addEventListener('input', () => { st.ci = $('#ci').value; save(); });
+  $('#jr').addEventListener('input', () => { st.jr = $('#jr').value; save(); });
   $('#cisave').onclick = () => { const v = $('#ci').value.trim(); if (!v) { $('#cimsg').textContent = 'Scrivi prima una frase, anche corta.'; $('#ci').focus(); return; } st.ci = v; save(); doneTask('ci'); $('#cimsg').textContent = 'Check-in salvato. Lo uso per il pacchetto di domani.'; };
   $('#jsave').onclick = () => { const v = $('#jr').value.trim(); if (!v) { $('#jmsg').textContent = 'Scrivi prima qualche frase.'; $('#jr').focus(); return; } st.jr = v; save(); doneTask('jr'); $('#jmsg').textContent = 'Diario salvato. La correzione arriva domattina.'; };
   $('#jcopy').onclick = async () => {
@@ -458,6 +460,14 @@ function initSettings() {
   seg('time', st.time || '60'); seg('theme', TH);
   $('#time').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.time = b.dataset.v; save(); seg('time', st.time); setShort(st.time !== '60'); $('#timemsg').textContent = 'Da domani il pacchetto dura circa ' + TM[st.time] + '.'; });
   $('#theme').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.theme = b.dataset.v; save(); seg('theme', st.theme); if (st.theme) document.documentElement.dataset.theme = st.theme; else delete document.documentElement.dataset.theme; });
+  // Force-refresh the saved app (keeps progress: only the app files are re-downloaded)
+  $('#upd').onclick = async () => {
+    if (!navigator.onLine) { $('#ver').textContent = 'Serve internet per aggiornare.'; return; }
+    $('#ver').textContent = 'Aggiorno…';
+    try { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
+      for (const k of await caches.keys()) if (k !== 'mvi-packs') await caches.delete(k); } catch (e) {}
+    location.reload();
+  };
   $('#export').onclick = () => copyText(JSON.stringify(exportData(), null, 1), $('#expfall'), $('#expmsg'), 'Copiato. Incollalo nel progetto Claude che prepara i pacchetti.');
 }
 async function offInfo() {
@@ -485,7 +495,13 @@ function net() { const o = $('#offline'); o.textContent = navigator.onLine ? 'Pr
 /* ---------- Start ---------- */
 async function start() {
   net(); addEventListener('online', net); addEventListener('offline', net);
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    // When a new version takes over, reload once so it shows right away (home-screen apps rarely reload by themselves)
+    const hadSW = !!navigator.serviceWorker.controller; let reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadSW && !reloaded) { reloaded = true; location.reload(); } });
+    navigator.serviceWorker.register('sw.js').then(r => r.update()).catch(() => {});
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) navigator.serviceWorker.getRegistration().then(r => r && r.update()).catch(() => {}); });
+  }
   P = await loadPack();
   if (!P) {
     $('.page#p-oggi').classList.add('on');

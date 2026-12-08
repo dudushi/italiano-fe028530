@@ -1,11 +1,11 @@
 /* Offline support: app shell cached on install, daily packs network-first (last 7 kept). */
-const SHELL = 'mvi-shell-v5', PACKS = 'mvi-packs';
+const SHELL = 'mvi-shell-v6', PACKS = 'mvi-packs';
 const FILES = ['./', 'index.html', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
     const c = await caches.open(SHELL);
-    await c.addAll(FILES);
+    await c.addAll(FILES.map(f => new Request(f, {cache: 'reload'}))); // skip the browser's HTTP cache
     // Also grab today's pack so the very first offline open works
     try {
       const idx = await fetch('packs/index.json', {cache: 'no-cache'});
@@ -49,7 +49,7 @@ self.addEventListener('fetch', e => {
   // App shell: cache first, refresh in the background
   e.respondWith((async () => {
     const c = await caches.open(SHELL), hit = await c.match(e.request, {ignoreSearch: true});
-    const net = fetch(e.request).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => null);
+    const net = fetch(e.request, {cache: 'no-cache'}).then(r => { if (r.ok) c.put(e.request, r.clone()); return r; }).catch(() => null);
     if (hit) { e.waitUntil(net); return hit; }
     return (await net) || (e.request.mode === 'navigate' ? c.match('index.html') : Response.error());
   })());
