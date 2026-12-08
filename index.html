@@ -242,6 +242,10 @@ article p{margin:0 0 18px}
 .corr ins{color:var(--ok);text-decoration:none;font-style:italic}
 .why-list{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:15px}
 .why-list b{font-weight:650}
+.mic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.mic[aria-pressed=true] svg{animation:rec 1.2s ease-in-out infinite}
+@keyframes rec{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.mic[aria-pressed=true] svg{animation:none}}
 
 /* flashcards */
 .flash{display:grid;place-items:center;align-content:center;gap:10px;width:100%;min-height:250px;text-align:center;padding:28px 20px;border:0;border-radius:24px;color:var(--ink);background:radial-gradient(70% 90% at 50% 0,var(--hl),transparent 70%),var(--card);box-shadow:var(--sh)}
@@ -447,6 +451,7 @@ article p{margin:0 0 18px}
     <h2>Diario di oggi</h2>
     <label for="jr" class="f">Scrivi 3–5 frasi su oggi</label>
     <textarea id="jr" placeholder="Stamattina sono andata in palestra mentre Kevin…"></textarea>
+    <div class="row"><button type="button" class="btn mic" id="jmic" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Detta a voce</span></button><span class="note" id="jlive" role="status" style="margin:0"></span></div>
     <div class="row"><button type="button" class="btn p" id="jcopy">Copia per Claude</button><button type="button" class="btn" id="jsave">Salva, correggi domattina</button></div>
     <p class="note" id="jmsg" role="status">Con «Copia per Claude» incolli il testo nell'app Claude e ricevi subito la correzione. Con «Salva» la trovi qui domattina.</p>
     <textarea id="jfall" readonly hidden style="min-height:80px;font:14px/1.5 var(--sans)" aria-label="Testo da copiare"></textarea>
