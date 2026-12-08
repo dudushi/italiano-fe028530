@@ -30,6 +30,21 @@ Then publish the folder (commit and push, or redeploy). The app picks the newest
   First article gets a 3-question `quiz` and `tellKevin`.
 - Grammar: one spoken-Italian topic, 3 parts, every example from her life. `build` = a sentence to rebuild:
   `words` in correct order, `shuffle` = the display order (a permutation of indexes).
+- **Grammar must come from real, human-written sources, never purely AI-generated ones.** Before writing the lesson,
+  open (WebFetch) at least one page that covers the topic. Good sources:
+  - Reference: Accademia della Crusca (accademiadellacrusca.it, "Consulenza linguistica"), Treccani (treccani.it:
+    Enciclopedia dell'Italiano, La grammatica italiana, Vocabolario, magazine "Lingua italiana"), university or
+    publisher grammar pages (Zanichelli, Loescher, Hoepli).
+  - Real usage: Reddit threads where native speakers discuss the expression (e.g. r/italianlearning, r/italy,
+    r/Italian; if reddit.com blocks the fetch, try old.reddit.com or the thread URL + `.json`), Italian newspapers and
+    magazines, and blogs, videos or newsletters by named Italian teachers or linguists.
+  - Not allowed: content that is purely AI-generated (AI content farms, auto-generated "grammar" sites, unsigned pages
+    that read as machine-written).
+  For Reddit, rely on answers that native speakers agree on (upvoted, not disputed). When possible, pair a usage source
+  with a reference source; if they disagree on a rule, follow the reference and mention the colloquial use.
+  Check that every rule and every "this is how Italians say it" claim is supported by what you read. Put each page you
+  used in `grammar.sources` as `[name, url]`; the app shows them as "Verificata su: …". Never cite a page you did not
+  open. If no suitable source covers the topic, choose a different topic. The same applies to `errors.drill` explanations.
 - Correction: her latest journal with `[wrong>right]` marks, plus a short reason for each. Omit `correction` if she wrote nothing.
 - Errors: count mistakes she repeats across corrections; `bars` = top 3 with counts, `drill` = one a/b/c question each.
   An error that hasn't appeared for 3 weeks leaves the list.
@@ -47,7 +62,7 @@ Then publish the folder (commit and push, or redeploy). The app picks the newest
   "greeting": {"lede": "…", "notes": [["question about her day", "page"]]},
   "tasks": [{"id","title","desc","min","link","cat","imp"?,"img"?}],
   "articles": [{"title","img"?,"meta","min","desc","source","url","why","paragraphs":[…],"words":[[it,en,example]],"quiz"?:[[q,[a,b,c],correctIndex,explanation]],"tellKevin"?}],
-  "grammar": {"id","title","meta","why","parts":[{"h","gloss","ex":[[it,en]]}],"build":{"prompt","words","shuffle","hint"},"week":[[id,day,title,examples]],"next":[title,desc]},
+  "grammar": {"id","title","meta","why","sources":[[name,url]],"parts":[{"h","gloss","ex":[[it,en]]}],"build":{"prompt","words","shuffle","hint"},"week":[[id,day,title,examples]],"next":[title,desc]},
   "kevin": {"prompts":[{"q","why","phrases":[[it,en]],"followups":[…]}],"roast":[[it,en]]},
   "voice": {"shadow":[…], "questions":[[question, "words to use"]]},
   "missions": [[place, task, [phrases]]],

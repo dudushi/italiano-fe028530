@@ -233,6 +233,13 @@ function lessons() {
 function initGrammar() {
   const G = P.grammar;
   $('#gtitle').textContent = G.title; $('#gmeta').textContent = G.meta || ''; $('#gwhy').textContent = G.why || '';
+  // Where the explanation was checked (Crusca, Treccani...)
+  const src = (G.sources || []).filter(s => /^https:\/\//.test(s[1] || ''));
+  if (src.length) {
+    const p = document.createElement('p'); p.className = 'meta'; p.id = 'gsrc';
+    p.innerHTML = 'Verificata su: ' + src.map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(', ');
+    $('#gwhy').after(p);
+  }
   $('#gparts').innerHTML = G.parts.map((p, i) => {
     const k = G.id + ':' + i, on = st.gk.includes(k);
     return `<div class="box${on ? ' known' : ''}" data-gk="${esc(k)}"><div class="bh"><h3>${esc(p.h)} <span class="meta" lang="en">${esc(p.gloss)}</span></h3><button type="button" class="btn sm" aria-pressed="${on}">${on ? 'Segnata come nota' : 'Lo sapevo già'}</button></div><ul class="ex">${p.ex.map(x => `<li><span class="it">${esc(x[0])}</span>${x[1] ? `<span class="en" lang="en">${esc(x[1])}</span>` : ''}</li>`).join('')}</ul></div>`;

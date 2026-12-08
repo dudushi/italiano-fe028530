@@ -89,6 +89,10 @@
     "title": "Mica, dai, magari: tre parole che salvano una conversazione",
     "meta": "Grammatica parlata, 6 minuti",
     "why": "Non sono grammatica da libro, ma gli italiani le usano ogni cinque minuti. Ti fanno sembrare naturale e ti danno tempo per pensare.",
+    "sources": [
+      ["Accademia della Crusca, «Mica e manco»", "https://accademiadellacrusca.it/it/consulenza/mica-e-manco-due-avverbi-delluso-parlato-e-popolare/160"],
+      ["Treccani, «Segnali discorsivi»", "https://www.treccani.it/enciclopedia/segnali-discorsivi_(Enciclopedia-dell'Italiano)/"]
+    ],
     "parts": [
       {"h": "Mica", "gloss": "“not exactly / it's not like…”", "ex": [["Mica vorrai stare a letto tutto il giorno?", "You're not seriously going to stay in bed all day?"], ["Non è mica colpa mia se il capo è così.", "It's not like it's my fault the boss is like that."]]},
       {"h": "Dai", "gloss": "“come on / no way / let's go”", "ex": [["Dai, alzati, andiamo a fare brunch!", "Come on, get up, let's go to brunch!"], ["Dai! Davvero hai pagato solo venti euro?", "No way! You really paid only twenty euros?"]]},

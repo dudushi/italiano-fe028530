@@ -1,5 +1,5 @@
 /* Offline support: app shell cached on install, daily packs network-first (last 7 kept). */
-const SHELL = 'mvi-shell-v2', PACKS = 'mvi-packs';
+const SHELL = 'mvi-shell-v3', PACKS = 'mvi-packs';
 const FILES = ['./', 'index.html', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
