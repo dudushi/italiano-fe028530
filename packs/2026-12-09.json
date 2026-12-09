@@ -1,0 +1,693 @@
+{
+ "version": 1,
+ "date": "2026-12-09",
+ "dateLabel": "Mercoledì 9 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi parliamo di folletti sul mobile, di vetrate a Parigi e di un beat che ha fatto la storia. In più, il congiuntivo che eviti: ti dico quando serve davvero.",
+  "notes": [
+   [
+    "Com'è la giornata? Cosa ti aspetta oggi, al lavoro e dopo?",
+    "diario"
+   ],
+   [
+    "Cosa hai fatto ieri che vale la pena raccontare a Kevin?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi 3 errori della settimana",
+   "desc": "Andata/andato, «a» o «in», il congiuntivo che eviti. 5 minuti di esercizi.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Racconta a Kevin la storia dell'elfo",
+   "desc": "Prompt di coppia, frasi utili e una sfida di prese in giro.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "Ripeti 5 frasi e rispondi a voce in 30 secondi. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è la giornata? Cosa ti aspetta?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "L'elfo che ti guarda dalla libreria",
+   "desc": "Elf on the Shelf: la tradizione americana arriva in Italia.",
+   "min": 9,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "night"
+  },
+  {
+   "id": "gr",
+   "title": "«Penso che sia»: il congiuntivo che eviti",
+   "desc": "Quando serve il congiuntivo e quando l'indicativo basta.",
+   "min": 8,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Una frase sola, in un posto dove ti senti a tuo agio.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Notre-Dame, vetrate nuove e polemiche",
+   "desc": "L'arte contemporanea in una cattedrale antica.",
+   "min": 8,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "art"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "La base più famosa dell'hip hop italiano",
+   "desc": "Come è nato «Quelli che benpensano».",
+   "min": 7,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "music"
+  }
+ ],
+ "articles": [
+  {
+   "title": "L'elfo che ti guarda dalla libreria",
+   "img": "night",
+   "meta": "Da Il Post Cultura, 9 minuti",
+   "min": 9,
+   "desc": "Elf on the Shelf: la tradizione americana arriva in Italia.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/06/elf-on-the-shelf/",
+   "why": "Cultura e lifestyle di stagione: è Natale, ed è una buona scusa per scherzare con Kevin.",
+   "paragraphs": [
+    "In molte case italiane, a dicembre, è arrivato un ospite nuovo: un {elfo|0} di peluche. Si chiama Elf on the Shelf, viene dagli Stati Uniti ed è diventato famoso soprattutto grazie ai social. Ai bambini lo presentano come un aiutante di Babbo Natale che racconta come si sono comportati.",
+    "Ogni notte i genitori lo spostano e {mettono in scena|1} qualche scenetta: l'elfo con la testa in un sacchetto di caramelle, lo zucchero rovesciato, la carta igienica srotolata. L'idea è nata una ventina di anni fa da una scrittrice americana, Carol Aebersold. All'inizio le vendite erano {scarse|2}, poi sono arrivate le foto delle celebrità e il successo.",
+    "Non tutti sono contenti. Alcuni educatori dicono che i bambini si sentono {giudicati|3} ogni giorno, e che i genitori sono sotto pressione per creare scene sempre più elaborate da mostrare online. Qualcuno ha {esagerato|4}, arrivando a tagliare i vestiti dei figli per dare la colpa all'elfo."
+   ],
+   "words": [
+    [
+     "l'elfo",
+     "the elf",
+     "Un elfo ci guarda dalla libreria."
+    ],
+    [
+     "mettere in scena",
+     "to stage, to set up a scene",
+     "Ho messo in scena uno scherzo per Kevin."
+    ],
+    [
+     "scarso",
+     "scarce, poor, low",
+     "Le vendite erano scarse all'inizio."
+    ],
+    [
+     "giudicato",
+     "judged",
+     "Mi sento giudicata quando parlo con gli sconosciuti."
+    ],
+    [
+     "esagerare",
+     "to go too far, overdo it",
+     "Non esagerare con il panettone!"
+    ]
+   ],
+   "quiz": [
+    [
+     "Cosa fanno i genitori ogni notte?",
+     [
+      "Nascondono i regali",
+      "Spostano l'elfo e creano una scenetta",
+      "Scrivono una lettera a Babbo Natale"
+     ],
+     1,
+     ""
+    ],
+    [
+     "Perché alcuni educatori criticano la tradizione?",
+     [
+      "Costa troppo poco",
+      "I bambini si sentono giudicati e i genitori sono sotto pressione",
+      "È una tradizione italiana antica"
+     ],
+     1,
+     ""
+    ],
+    [
+     "Cosa vuol dire «esagerare» nel testo?",
+     [
+      "Andare troppo oltre",
+      "Dimenticare",
+      "Regalare"
+     ],
+     0,
+     "Qualcuno è andato troppo oltre con gli scherzi."
+    ]
+   ],
+   "tellKevin": "«Se avessimo un elfo, cosa combinerebbe in casa nostra?» Fate a gara a chi inventa la scena più assurda, e usa «mettere in scena» ed «esagerare»."
+  },
+  {
+   "title": "Notre-Dame, vetrate nuove e polemiche",
+   "img": "art",
+   "meta": "Da Il Post Cultura, 8 minuti",
+   "min": 8,
+   "desc": "L'arte contemporanea in una cattedrale antica.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/08/nuove-vetrate-notre-dame-controversia-claire-tabouret/",
+   "why": "Arte e design ti interessano, e questa è una discussione su cosa si può cambiare e cosa no.",
+   "paragraphs": [
+    "Sono state presentate le nuove {vetrate|0} di Notre-Dame, a Parigi, dopo anni di discussioni. Le ha disegnate l'artista Claire Tabouret e raccontano la Pentecoste con uno stile moderno, ma con colori vicini a quelli originali. Il progetto è costato quattro milioni di euro.",
+    "La polemica è stata {accesa|1}. Il presidente Macron voleva un elemento contemporaneo nella cattedrale, mentre molti esperti hanno parlato di una {ferita|2} al patrimonio storico. Due cause legali per fermare il progetto sono state {respinte|3}.",
+    "Le vetrate dell'Ottocento non sono state distrutte dall'incendio del 2019 e adesso vengono restaurate: quattro andranno in un castello, due in un museo. Chi ha ragione? Forse è questione di {gusti|4}, ma la discussione è già un pezzo di storia."
+   ],
+   "words": [
+    [
+     "la vetrata",
+     "stained-glass window",
+     "Le vetrate colorate cambiano la luce della chiesa."
+    ],
+    [
+     "acceso",
+     "heated, fierce (of a debate)",
+     "Ieri a lavoro c'è stata una discussione accesa."
+    ],
+    [
+     "una ferita",
+     "a wound",
+     "Per alcuni è una ferita, per altri un'idea coraggiosa."
+    ],
+    [
+     "respingere",
+     "to reject, to dismiss",
+     "Il tribunale ha respinto il ricorso."
+    ],
+    [
+     "questione di gusti",
+     "a matter of taste",
+     "A me piace, a Kevin no: questione di gusti."
+    ]
+   ]
+  },
+  {
+   "title": "La base più famosa dell'hip hop italiano",
+   "img": "music",
+   "meta": "Da Il Post Cultura, 7 minuti",
+   "min": 7,
+   "desc": "Come è nato «Quelli che benpensano».",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/07/beat-quelli-che-benpensano/",
+   "why": "La musica ti piace, e questa è una storia di come nasce una canzone.",
+   "paragraphs": [
+    "Nel 1992 Ice One, produttore romano, {trovò|0} per caso un disco raro in un negozio di Roma. Conteneva la colonna sonora di un film francese quasi sconosciuto. Lo colpirono le voci femminili e gli archi {malinconici|1}.",
+    "Mise insieme quel pezzo con un breve assolo di tromba e lo registrò con un campionatore. Per anni il beat girò tra gli appassionati, ma nessuno lo conosceva davvero. Nel 1997 la canzone {prese forma|2} nel secondo album di Frankie hi-nrg: «Quelli che benpensano», una critica all'ipocrisia e al conformismo.",
+    "Il video, girato su un taxi per Roma, strizza l'occhio a film come «Il tassinaro». Nel 2012 Fiorella Mannoia ne ha fatto una cover e nel 2019 Marracash ha {riusato|3} la base. Ice One è morto in questi giorni, a sessant'anni, e la sua base {vive ancora|4}."
+   ],
+   "words": [
+    [
+     "trovare per caso",
+     "to find by chance",
+     "Ho trovato per caso un vecchio disco da mia madre."
+    ],
+    [
+     "malinconico",
+     "melancholic",
+     "Questa canzone è molto malinconica."
+    ],
+    [
+     "prendere forma",
+     "to take shape",
+     "Il progetto sta prendendo forma."
+    ],
+    [
+     "riusare",
+     "to reuse",
+     "Riuso le scarpe vecchie su Vinted."
+    ],
+    [
+     "vivere ancora",
+     "to live on",
+     "La sua musica vive ancora."
+    ]
+   ]
+  }
+ ],
+ "grammar": {
+  "id": "penso-che-sia",
+  "title": "«Penso che sia»: quando il congiuntivo serve davvero",
+  "meta": "Grammatica parlata, 8 minuti",
+  "why": "È l'errore che eviti di più. La buona notizia: nel parlato l'indicativo è molto diffuso, ma sapere quando il congiuntivo è giusto ti fa sembrare sicura, soprattutto al lavoro e quando scrivi.",
+  "sources": [
+   [
+    "Treccani, Enciclopedia dell'Italiano, «Congiuntivo» (Michele Prandi)",
+    "https://www.treccani.it/enciclopedia/congiuntivo_(Enciclopedia-dell'Italiano)/"
+   ],
+   [
+    "Il Post, «Italiano: regole grammaticali» (intervista a Francesco Sabatini)",
+    "https://www.ilpost.it/2016/12/12/italiano-regole-grammaticali/"
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Ipotesi, opinione: congiuntivo",
+    "gloss": "credo che… non ne sono sicura",
+    "ex": [
+     [
+      "Credo che Kevin sia ancora a letto.",
+      "I think Kevin is still in bed (I'm guessing)."
+     ],
+     [
+      "Penso che il capo abbia sbagliato.",
+      "I think the boss made a mistake."
+     ]
+    ]
+   },
+   {
+    "h": "Certezza: indicativo",
+    "gloss": "so che… ne sono sicura",
+    "ex": [
+     [
+      "So che Kevin è ancora a letto: l'ho visto.",
+      "I know Kevin is still in bed: I saw him."
+     ],
+     [
+      "Sono sicura che il treno parte alle otto.",
+      "I'm sure the train leaves at eight."
+     ]
+    ]
+   },
+   {
+    "h": "Nel parlato",
+    "gloss": "l'indicativo è comune, ma ha un registro più basso",
+    "ex": [
+     [
+      "Temo che è partito.",
+      "(colloquial) I'm afraid he's left."
+     ],
+     [
+      "Temo che sia partito.",
+      "(standard) I'm afraid he's left."
+     ]
+    ]
+   }
+  ],
+  "build": {
+   "prompt": "Dillo a un'amica: non sei sicura che Kevin sia già sveglio.",
+   "words": [
+    "Credo",
+    "che",
+    "Kevin",
+    "sia",
+    "ancora",
+    "a",
+    "letto"
+   ],
+   "shuffle": [
+    3,
+    5,
+    0,
+    6,
+    2,
+    4,
+    1
+   ],
+   "hint": "Dopo «che» arriva il congiuntivo: «sia»."
+  },
+  "week": [
+   [
+    "mica-dai-magari",
+    "Ieri, martedì",
+    "Mica, dai, magari",
+    "Tre parole che gli italiani dicono ogni cinque minuti."
+   ],
+   [
+    "ci-ne",
+    "Lunedì",
+    "«Ci» e «ne» come li usano davvero",
+    "«Ci vado dopo la palestra», «Ne ho comprati tre su Vinted»."
+   ],
+   [
+    "lavoro",
+    "Domenica",
+    "Lamentarsi del lavoro con stile",
+    "«Non ce la faccio più», «Ma dai, ancora una riunione?»"
+   ]
+  ],
+  "next": [
+   "Fare e ricevere complimenti senza imbarazzo",
+   "Frasi naturali per rispondere a un complimento e per farne uno a una persona nuova."
+  ]
+ },
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Racconta a Kevin dell'elfo: cosa combinerebbe in casa vostra?",
+    "why": "Dall'articolo di oggi su Elf on the Shelf.",
+    "phrases": [
+     [
+      "Se avessimo un elfo, ci spierebbe tutta la notte.",
+      "If we had an elf, it would spy on us all night."
+     ],
+     [
+      "Credo che saresti tu l'elfo pigro.",
+      "I think you'd be the lazy elf."
+     ],
+     [
+      "Non esagerare con gli scherzi!",
+      "Don't overdo the pranks!"
+     ]
+    ],
+    "followups": [
+     "Che scena metteresti in piedi?",
+     "Cosa direbbe l'elfo di noi?",
+     "Chi si sveglia per primo e trova l'elfo?"
+    ]
+   },
+   {
+    "q": "Vetrate moderne in una cattedrale antica: sì o no? Convinci Kevin.",
+    "why": "Dall'articolo su Notre-Dame.",
+    "phrases": [
+     [
+      "Secondo me è questione di gusti.",
+      "I think it's a matter of taste."
+     ],
+     [
+      "Mica è un crimine cambiare qualcosa.",
+      "It's not like it's a crime to change something."
+     ],
+     [
+      "Penso che sia coraggioso.",
+      "I think it's brave."
+     ]
+    ],
+    "followups": [
+     "Cosa non cambieresti mai a Torino?",
+     "Hai un posto del cuore che resta com'è?",
+     "Quale opera moderna ti ha colpito?"
+    ]
+   },
+   {
+    "q": "Fate la playlist perfetta per la serata: tre canzoni a testa.",
+    "why": "La musica è tra le tue passioni.",
+    "phrases": [
+     [
+      "Questa mi fa tornare indietro di dieci anni.",
+      "This takes me back ten years."
+     ],
+     [
+      "Credo che questa canzone sia fantastica.",
+      "I think this song is great."
+     ],
+     [
+      "Dai, mettila ancora una volta!",
+      "Come on, play it one more time!"
+     ]
+    ],
+    "followups": [
+     "Qual è la tua canzone malinconica?",
+     "Quale base riconosceresti ovunque?",
+     "Chi sceglie la prima?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Sei così pigro che anche l'elfo ti chiede di spostarti.",
+    "You're so lazy even the elf asks you to move."
+   ],
+   [
+    "Fai più scene tu per il divano che un elfo in dicembre.",
+    "You stage more scenes for the sofa than an elf in December."
+   ],
+   [
+    "Lui risponderà: «Senti chi parla, la regina del mercatino.»",
+    "He'll say: look who's talking, the queen of the market."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Credo che sia una buona idea.",
+   "Penso che abbia ragione lui.",
+   "Secondo me è questione di gusti.",
+   "Non esagerare, dai!",
+   "Boh, vediamo come va."
+  ],
+  "questions": [
+   [
+    "Racconta l'elfo come se fosse un film.",
+    "credo che, mettere in scena, esagerare"
+   ],
+   [
+    "Difendi un'idea moderna davanti a chi ama la tradizione.",
+    "secondo me, penso che sia, questione di gusti"
+   ],
+   [
+    "Descrivi una canzone che ti fa tornare indietro nel tempo.",
+    "malinconica, mi ricorda, prendere forma"
+   ],
+   [
+    "Se comandassi il mondo, cosa cambieresti subito?",
+    "se fossi, farei, credo che sia"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In palestra",
+   "Chiedi a qualcuno se ha finito con un attrezzo, poi aggiungi una frase.",
+   [
+    "Scusa, hai finito qui?",
+    "Ci alterniamo?",
+    "Vieni sempre a quest'ora?"
+   ]
+  ],
+  [
+   "Al bar",
+   "Ordina e fai un commento al barista.",
+   [
+    "Un cappuccino e un cornetto vuoto, grazie.",
+    "Che freddo oggi, eh?",
+    "Il solito, grazie!"
+   ]
+  ],
+  [
+   "Alla festa",
+   "Presentati a una persona che non conosci.",
+   [
+    "Piacere! Tu come conosci il festeggiato?",
+    "Bella questa canzone, chi è?",
+    "Sono serba, ma vivo qui da un po'."
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Tratta il prezzo di un capo con un messaggio.",
+   [
+    "Ciao! Faresti 25 con spedizione?",
+    "È ancora disponibile?",
+    "Se prendo due capi mi fai uno sconto?"
+   ]
+  ],
+  [
+   "Pausa caffè al lavoro",
+   "Fai una domanda leggera a un collega.",
+   [
+    "Che fai per il ponte?",
+    "Hai visto qualche bel film ultimamente?",
+    "Sopravvissuto alla riunione?"
+   ]
+  ]
+ ],
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ]
+  ],
+  "drill": [
+   [
+    "Ieri ___ in palestra alle sette.",
+    [
+     "sono andato",
+     "sono andata",
+     "ho andato"
+    ],
+    1,
+    "Sei tu il soggetto: participio femminile, «andata»."
+   ],
+   [
+    "Sabato andiamo ___ San Salvario e poi ___ discoteca.",
+    [
+     "a … in",
+     "in … a",
+     "a … a"
+    ],
+    0,
+    "Quartieri e città: «a». Luoghi chiusi come discoteca, palestra, ufficio: «in»."
+   ],
+   [
+    "Credo che Kevin ___ ancora a letto (è solo un'ipotesi).",
+    [
+     "è",
+     "sia",
+     "sarà"
+    ],
+    1,
+    "Per un'ipotesi o un'opinione si usa il congiuntivo: «sia». Per una certezza («so che…») si usa l'indicativo (Treccani, Prandi)."
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "I think Kevin is still in bed (a guess)",
+   "Credo che Kevin sia ancora a letto."
+  ],
+  [
+   "It's a matter of taste",
+   "È questione di gusti."
+  ],
+  [
+   "Don't overdo it!",
+   "Non esagerare!"
+  ],
+  [
+   "I found it by chance",
+   "L'ho trovato per caso."
+  ],
+  [
+   "It's not like it's a crime",
+   "Mica è un crimine."
+  ],
+  [
+   "The debate was heated",
+   "La discussione è stata accesa."
+  ],
+  [
+   "It's slowly taking shape",
+   "Sta prendendo forma."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ]
+}
