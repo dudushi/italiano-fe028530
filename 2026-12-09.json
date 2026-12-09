@@ -1,0 +1,275 @@
+{
+  "version": 2,
+  "date": "2026-12-09",
+  "dateLabel": "Mercoledì 9 dicembre",
+  "greeting": {
+    "lede": "Giornata da trattative: l'amministratore vuole cambiare tutto il pannello dell'ascensore, e ieri sera con Kevin non è andata benissimo. Oggi ti do le parole per entrambe le cose.",
+    "notes": [
+      ["Hai già un'idea da proporre all'amministratore?", "coraggio"],
+      ["Con Kevin avete fatto pace o se ne riparla stasera?", "kevin"]
+    ]
+  },
+  "tasks": [
+    {"id": "er", "title": "I tuoi errori di oggi", "desc": "Dall', nell', «a me è sembrato», una soluzione alternativa. 5 minuti.", "min": 5, "link": "parole", "cat": "Errori", "imp": true},
+    {"id": "kv", "title": "Riparlate della lite, con calma", "desc": "Frasi per dire cosa ti ha dato fastidio senza attaccare.", "min": 15, "link": "kevin", "cat": "Kevin", "imp": true, "img": "bed"},
+    {"id": "av", "title": "Prova la trattativa ad alta voce", "desc": "Ripeti 5 frasi e convinci l'amministratore in 30 secondi.", "min": 6, "link": "voce", "cat": "Ad alta voce", "imp": true},
+    {"id": "ci", "title": "Check-in", "desc": "Com'è finita con l'amministratore?", "min": 2, "link": "diario", "cat": "Diario"},
+    {"id": "n1", "title": "Tutti cercano il loro gemello musicale", "desc": "Il nuovo Wrapped di Spotify e la caccia all'«Audio Twin».", "min": 8, "link": "notizie", "cat": "Notizia", "img": "music"},
+    {"id": "gr", "title": "Che, cui, il quale: le frasi relative", "desc": "Perché «una soluzione in cui» e non «dove». 12 minuti, con esercizi.", "min": 12, "link": "grammatica", "cat": "Grammatica"},
+    {"id": "n2", "title": "Germania: il primo governo dell'estrema destra", "desc": "Cosa è successo in Sassonia-Anhalt.", "min": 7, "link": "notizie/2", "cat": "Notizia"},
+    {"id": "cg", "title": "Trattare con l'amministratore", "desc": "Una proposta, gentile ma decisa.", "min": 8, "link": "coraggio", "cat": "Coraggio"},
+    {"id": "n3", "title": "Il rapper diciottenne di Dublino", "desc": "Earfzilla e il cloud rap irlandese, da Dazed.", "min": 6, "link": "notizie/3", "cat": "Notizia", "img": "night"},
+    {"id": "jr", "title": "Diario: com'è andata a finire?", "desc": "Usa almeno una frase con «in cui» o «quello che».", "min": 8, "link": "diario", "cat": "Diario"},
+    {"id": "pr", "title": "Ripasso frasi", "desc": "Le frasi per trattare e per fare pace.", "min": 6, "link": "parole", "cat": "Frasi"}
+  ],
+  "articles": [
+    {
+      "title": "Tantissimi utenti di Spotify cercano il loro «gemello musicale»", "img": "music", "meta": "Il Post, Tecnologia · riassunto, 8 minuti", "min": 8,
+      "desc": "Il nuovo Wrapped e la caccia all'«Audio Twin».", "source": "Il Post", "url": "https://www.ilpost.it/2026/12/09/spotify-anima-gemella-musicale-ricerca/",
+      "why": "L'hai chiesto tu, e la musica è tra i temi che voti di più. Questo è un riassunto: l'articolo completo lo trovi su Il Post con «Leggi l'originale».",
+      "paragraphs": [
+        "Quest'anno il Wrapped di Spotify, il riepilogo degli ascolti di fine anno, ha una novità che sta facendo impazzire mezzo internet: l'«Audio Twin», cioè il tuo {gemello musicale|0}. È una persona {sconosciuta|1} che vive in un altro paese e ascolta musica molto simile alla tua. Spotify ti dice la sua città, l'età, il segno zodiacale, da quando usa l'app e una canzone che le piace, ma non il nome.",
+        "Così migliaia di utenti si sono messi a cercarlo. Sono nati siti come Where Is My Twin e Find My Audio Twin, dove si lasciano i propri dati [[sperando che il gemello faccia lo stesso|gerundio]]. Non c'è modo di {verificare|2} gli abbinamenti, che tra l'altro non sono sempre {reciproci|3}: il tuo gemello potrebbe averne un altro. Un post su X che se ne lamentava ha superato i due milioni di visualizzazioni.",
+        "Secondo Lauren Saunders, che a Spotify si occupa di personalizzazione, i gemelli sono tutte persone reali, e l'azienda evita apposta di abbinare utenti dello stesso paese. Perché allora non metterli in contatto? Per la {riservatezza|4}, dice Spotify. E infatti c'è chi teme di essere {rintracciato|5} da sconosciuti senza averlo voluto."
+      ],
+      "words": [
+        ["il gemello musicale", "musical twin", "Il mio gemello musicale vive a Lisbona e ascolta solo techno."],
+        ["sconosciuto", "unknown; a stranger", "Parlare con gli sconosciuti alle feste mi blocca ancora."],
+        ["verificare", "to check, verify", "Prima di pagare voglio verificare il preventivo."],
+        ["reciproco", "mutual", "La simpatia con la mia collega non è reciproca."],
+        ["la riservatezza", "privacy", "Per riservatezza non mi hanno detto chi ha fatto la segnalazione."],
+        ["rintracciare", "to track down", "Ho rintracciato il venditore di Vinted dopo una settimana."]
+      ],
+      "gloss": {
+        "riepilogo": ["recap, summary"], "ascolti": ["listens, plays", "da «ascolto»"], "novità": ["new feature, news"], "impazzire": ["to go crazy"],
+        "mezzo": ["half"], "cioè": ["that is, i.e."], "segno": ["sign"], "zodiacale": ["zodiac (adj.)"], "migliaia": ["thousands"],
+        "nati": ["born, created", "da «nascere»"], "lasciano": ["leave", "da «lasciare»"], "propri": ["their own"], "sperando": ["hoping", "gerundio di «sperare»"],
+        "abbinamenti": ["matches, pairings"], "tra": ["between, among", "«tra l'altro» = by the way, what's more"], "potrebbe": ["could, might"],
+        "averne": ["to have one (of them)", "avere + ne"], "lamentava": ["complained", "da «lamentarsi»"], "superato": ["exceeded, gone past"],
+        "visualizzazioni": ["views"], "secondo": ["according to"], "occupa": ["deals with, is in charge of", "«occuparsi di»"], "azienda": ["company"],
+        "evita": ["avoids"], "apposta": ["on purpose"], "abbinare": ["to pair, match"], "allora": ["then, so"], "contatto": ["contact"],
+        "infatti": ["indeed, in fact"], "teme": ["fears", "da «temere»"], "voluto": ["wanted", "da «volere»"], "persone": ["people"], "reali": ["real"]
+      },
+      "quiz": [
+        ["Cosa non ti dice Spotify del tuo «Audio Twin»?", ["La città", "Il nome", "Il segno zodiacale"], 1, "Spotify mostra città, età, segno e una canzone, ma non il nome."],
+        ["Perché Spotify non mette in contatto i gemelli?", ["Per motivi di riservatezza", "Perché costa troppo", "Perché i gemelli non sono reali"], 0, "Spotify dice che lo fa per la privacy."],
+        ["«Si lasciano i propri dati sperando che il gemello faccia lo stesso»: perché «faccia»?", ["È un errore, si dice «fa»", "Dopo «sperare che» serve il congiuntivo", "È un passato remoto"], 1, "«Sperare che» esprime un desiderio: congiuntivo presente."]
+      ],
+      "tellKevin": "«Secondo te, il mio gemello musicale chi è? E il tuo?» Fate a gara a indovinare città ed età, poi usate «abbinare» e «reciproco»."
+    },
+    {
+      "title": "In Germania governa per la prima volta l'estrema destra", "meta": "Il Post, Esteri · riassunto, 7 minuti", "min": 7,
+      "desc": "L'elezione di Ulrich Siegmund in Sassonia-Anhalt.", "source": "Il Post", "url": "https://www.ilpost.it/2026/12/09/cosa-significa-elezione-siegmund-afd-politica-tedesca/",
+      "why": "Una delle notizie più importanti di oggi in Europa. Riassunto: l'articolo completo è su Il Post.",
+      "paragraphs": [
+        "Per la prima volta dalla Seconda guerra mondiale, in Germania uno stato è governato dall'estrema destra. Martedì Ulrich Siegmund, leader di Alternative für Deutschland (AfD), è diventato presidente della Sassonia-Anhalt, nell'est del paese. Da sola l'AfD non aveva abbastanza {seggi|0}: nel voto segreto almeno cinque deputati di altri partiti devono averlo votato. I sospetti cadono sulla CDU e sul BSW, che però [[dice di essersi astenuto|inf-pass]].",
+        "Si è rotto così il «{cordone sanitario|1}», l'accordo non scritto per tenere l'AfD lontana dal governo. Il cancelliere Friedrich Merz ha parlato di una frattura profonda per il paese, e il presidente Steinmeier ha ricordato che la Costituzione federale viene prima di tutto.",
+        "Nel nuovo governo ci sono otto ministri, nessuna donna, e due membri hanno avuto legami con un gruppo giovanile neonazista. È un governo di {minoranza|2}: [[per far passare|fare-inf]] le sue leggi dovrà trovare voti in altri partiti. L'AfD lo considera un primo passo verso il potere nazionale, in vista delle elezioni del 2029."
+      ],
+      "words": [
+        ["il seggio", "seat (in parliament)", "Il partito ha perso tre seggi."],
+        ["il cordone sanitario", "cordon sanitaire (keeping a party out of power)", "Il cordone sanitario ha resistito per anni."],
+        ["la minoranza", "minority", "In riunione ero in minoranza, come sempre."]
+      ],
+      "gloss": {
+        "governato": ["governed"], "estrema": ["extreme"], "destra": ["right (politics)"], "diventato": ["become"], "abbastanza": ["enough"],
+        "segreto": ["secret"], "deputati": ["members of parliament"], "partiti": ["parties"], "sospetti": ["suspicions"], "cadono": ["fall", "«i sospetti cadono su» = suspicion falls on"],
+        "astenuto": ["abstained", "da «astenersi»"], "rotto": ["broken"], "accordo": ["agreement"], "scritto": ["written"], "lontana": ["far"],
+        "cancelliere": ["chancellor"], "frattura": ["rift, break"], "profonda": ["deep"], "ricordato": ["reminded"], "costituzione": ["constitution"],
+        "federale": ["federal"], "ministri": ["ministers"], "membri": ["members"], "legami": ["ties, links"], "giovanile": ["youth (adj.)"],
+        "neonazista": ["neo-Nazi"], "leggi": ["laws"], "dovrà": ["will have to"], "passo": ["step"], "potere": ["power"], "vista": ["view", "«in vista di» = ahead of"]
+      }
+    },
+    {
+      "title": "Earfzilla, il rapper diciottenne dell'underground irlandese", "img": "night", "meta": "Dazed, Musica · riassunto in italiano, 6 minuti", "min": 6,
+      "desc": "Cloud rap, slang di Dublino e un video da dieci sterline.", "source": "Dazed", "url": "https://www.dazeddigital.com/music/article/71428/1/earfzilla-is-the-irish-underground-s-cloud-rap-prodigy-ug-music",
+      "why": "Dazed, come hai chiesto. Per leggerlo tutto in italiano: apri l'originale e usa «Traduci» del browser.",
+      "paragraphs": [
+        "Si chiama Tyler Williams, ha 18 anni, viene da Dublino e come rapper [[si fa chiamare|fare-inf]] Earfzilla. Fa cloud rap: basi elettroniche, voci {accelerate|0}, slang irlandese e storie di {periferia|1}. Il suo pezzo più famoso, «vintage vuitton», [[l'ha registrato|accordo-part]] in circa mezz'ora in uno studio di Londra, e oggi ha circa cinque milioni di ascolti su Spotify. Il video gli è costato una decina di sterline.",
+        "Prima della musica dipingeva e disegnava fumetti, e tra i suoi modelli c'è Rejjie Snow, che compare nell'ultimo brano del suo primo progetto, «the after glow». Prima del tour europeo, però, deve ancora {sostenere|2} gli esami di scuola. Dazed lo racconta come uno dei volti di una scena underground irlandese che sta crescendo in fretta, anche grazie agli amici che lo {sostengono|3}."
+      ],
+      "words": [
+        ["accelerato", "sped up (here: pitched-up vocals)", "Le voci accelerate mi ricordano TikTok."],
+        ["la periferia", "the suburbs, outskirts", "Sono cresciuta in periferia, non in centro."],
+        ["sostenere un esame", "to sit an exam", "A giugno sostengo l'esame CILS."],
+        ["sostenere", "to support", "Kevin mi sostiene sempre, quando non dorme."]
+      ],
+      "gloss": {
+        "chiama": ["calls", "«si chiama» = his name is"], "basi": ["beats, backing tracks"], "voci": ["voices, vocals"], "storie": ["stories"],
+        "pezzo": ["track, piece"], "registrato": ["recorded"], "circa": ["about"], "costato": ["cost"], "decina": ["about ten"], "sterline": ["pounds (£)"],
+        "dipingeva": ["he used to paint", "imperfetto di «dipingere»"], "disegnava": ["he used to draw"], "fumetti": ["comics"], "modelli": ["role models"],
+        "compare": ["appears", "da «comparire»"], "brano": ["track"], "progetto": ["project"], "però": ["however"], "ancora": ["still"],
+        "racconta": ["portrays, tells"], "volti": ["faces"], "scena": ["scene"], "crescendo": ["growing"], "fretta": ["hurry", "«in fretta» = fast"], "grazie": ["thanks", "«grazie a» = thanks to"]
+      }
+    },
+    {
+      "title": "Gli Houthi hanno colpito un grattacielo di Riad", "meta": "Il Post, Esteri · riassunto, 5 minuti", "min": 5,
+      "desc": "L'attacco alla Kingdom Tower e la guerra con l'Arabia Saudita.", "source": "Il Post", "url": "https://www.ilpost.it/2026/12/09/houthi-attacco-kingdom-tower-riyad/",
+      "why": "Notizia importante dal Medio Oriente. Riassunto: l'articolo completo è su Il Post.",
+      "paragraphs": [
+        "Nella notte tra martedì e mercoledì gli Houthi, il gruppo armato che controlla gran parte dello Yemen, hanno colpito la Kingdom Tower di Riad, in Arabia Saudita: un {grattacielo|0} di 99 piani e circa 300 metri, con un centro commerciale, un hotel di lusso e un ufficio del Fondo monetario internazionale. La coalizione guidata dai sauditi dice di aver {intercettato|1} due missili diretti sulla città.",
+        "I feriti sono 13. [[Non è chiaro se la torre sia stata colpita|cong-quando]] direttamente o dai {detriti|2}, ma alcuni testimoni hanno visto del fumo. Tre giorni prima [[era stata attaccata|trapass]] un'altra torre della città.",
+        "La guerra tra gli Houthi e l'Arabia Saudita è {ripresa|3} a luglio, dopo anni di relativa calma. Secondo il ministero della Salute controllato dagli Houthi, un bombardamento su Sana'a, di cui accusano i sauditi, ha fatto otto morti."
+      ],
+      "words": [
+        ["il grattacielo", "skyscraper", "Da Torino non si vedono grattacieli, a parte uno."],
+        ["intercettare", "to intercept", "Il portiere ha intercettato il pacco di Vinted."],
+        ["i detriti", "debris", "Dopo la festa c'erano detriti ovunque."],
+        ["riprendere", "to resume, start again", "Le riunioni infinite sono riprese lunedì."]
+      ],
+      "gloss": {
+        "colpito": ["hit, struck"], "armato": ["armed"], "controlla": ["controls"], "piani": ["floors"], "commerciale": ["commercial", "«centro commerciale» = mall"],
+        "lusso": ["luxury"], "fondo": ["fund"], "monetario": ["monetary"], "guidata": ["led"], "diretti": ["aimed, headed"], "feriti": ["injured"],
+        "torre": ["tower"], "testimoni": ["witnesses"], "fumo": ["smoke"], "attaccata": ["attacked"], "guerra": ["war"], "relativa": ["relative"],
+        "calma": ["calm"], "bombardamento": ["bombing"], "accusano": ["accuse"], "morti": ["dead (people)"]
+      }
+    }
+  ],
+  "grammar": {
+    "id": "relativi-1",
+    "b2": "relativi",
+    "title": "Che, cui, il quale: le frasi relative",
+    "meta": "Programma B2 · Pronomi e particelle · 12 minuti",
+    "why": "Nel diario di oggi hai scritto «una soluzione dove potrei pagare meno». Con «in cui» la frase è corretta e suona molto più B2. Le relative servono ovunque: per trattare, spiegare, lamentarsi.",
+    "sources": [],
+    "theory": [
+      ["La regola", "*Che* sostituisce il soggetto o l'oggetto, senza preposizione: «l'amministratore *che* vuole cambiare tutto». Se serve una preposizione, usi *cui*: *in cui, di cui, con cui, a cui, per cui, da cui*. «La persona *con cui* ho parlato» (parlare *con* qualcuno)."],
+      ["Come si costruisce la frase", "Guarda il verbo della relativa e chiediti che preposizione vuole: parlare *di* → *di cui*; pensare *a* → *a cui*; uscire *con* → *con cui*. La preposizione va *prima* di cui, mai alla fine della frase come in inglese («the person I talked to» → «la persona *con cui* ho parlato»)."],
+      ["Dove o in cui?", "*Dove* va bene per i luoghi veri: «il palazzo *dove* abito». Per situazioni, momenti e idee astratte si usa *in cui*: «una soluzione *in cui* pago meno», «il giorno *in cui* ho portato su il divano». Nel parlato senti anche «dove» per le situazioni, ma nello scritto B2 scegli *in cui*."],
+      ["Il quale, chi, quello che", "*Il quale / la quale / i quali / le quali* può sostituire che o cui, si accorda con il nome ed è più formale. Serve a evitare confusione: «Ho parlato con la moglie dell'amministratore, *la quale* mi ha dato ragione» (lei, non lui). *Chi* = la persona che: «*Chi* rompe paga». *Quello che* (o *ciò che*) = la cosa che: «*Quello che* mi dà fastidio è il prezzo»."]
+    ],
+    "forms": {
+      "cap": "Preposizione + cui",
+      "head": ["Verbo", "Relativo", "Esempio"],
+      "rows": [
+        ["parlare di", "di cui", "È il danno di cui ti ho parlato."],
+        ["parlare con", "con cui / con il quale", "L'amministratore con cui ho parlato è gentile."],
+        ["pensare a", "a cui", "È una soluzione a cui non avevo pensato."],
+        ["(situazione) in", "in cui", "Cerco un accordo in cui paghiamo metà per uno."],
+        ["(motivo) per", "per cui", "Ecco il motivo per cui ero arrabbiata."],
+        ["possesso", "il cui / la cui", "La vicina il cui cane abbaia sempre."]
+      ]
+    },
+    "traps": [
+      ["una soluzione dove potrei pagare meno", "una soluzione in cui potrei pagare meno", "Una soluzione non è un luogo: in cui."],
+      ["la persona che ho parlato", "la persona con cui ho parlato", "Parlare con qualcuno → con cui."],
+      ["Che mi dà fastidio è il prezzo.", "Quello che mi dà fastidio è il prezzo.", "Per dire «the thing that» serve «quello che» o «ciò che»."]
+    ],
+    "parts": [
+      {"h": "Nella tua settimana", "gloss": "", "ex": [
+        ["Stiamo cercando una soluzione [[in cui|relativi]] io paghi meno.", "We're looking for a solution in which I pay less."],
+        ["[[Quello che|relativi]] mi ha dato fastidio ieri sera è che non mi ascoltavi.", "What annoyed me last night is that you weren't listening."],
+        ["Il divano [[con cui|relativi]] ho graffiato l'ascensore ormai non mi piace neanche più.", "The sofa I scratched the lift with — I don't even like it anymore."]
+      ]}
+    ],
+    "exercises": [
+      {"type": "coniuga", "label": "Completa", "q": "L'amministratore è la persona ___ devo parlare del danno.", "ans": ["con cui", "con la quale"], "why": "Parlare con qualcuno → con cui (o con la quale)."},
+      {"type": "coniuga", "label": "Completa", "q": "Il giorno ___ ho portato su il divano, ho graffiato l'ascensore.", "ans": ["in cui", "nel quale"], "why": "Un momento nel tempo: in cui (o nel quale)."},
+      {"type": "coniuga", "label": "Completa", "q": "___ graffia l'ascensore, paga.", "ans": ["chi"], "why": "Chi = la persona che, senza un nome davanti."},
+      {"type": "coniuga", "label": "Completa", "q": "Kevin non capisce ___ mi fa arrabbiare.", "ans": ["quello che", "ciò che", "cosa"], "why": "«Quello che / ciò che» = the thing that. Qui va bene anche «cosa», come domanda indiretta."},
+      {"type": "trasforma", "q": "Unisci con un pronome relativo: Ho parlato con l'amministratore. L'amministratore vuole cambiare tutto il pannello.", "ans": ["Ho parlato con l'amministratore, che vuole cambiare tutto il pannello", "Ho parlato con l'amministratore che vuole cambiare tutto il pannello", "L'amministratore con cui ho parlato vuole cambiare tutto il pannello", "L'amministratore con il quale ho parlato vuole cambiare tutto il pannello", "L'amministratore, con cui ho parlato, vuole cambiare tutto il pannello"], "why": "Puoi usare «che» (soggetto) oppure «con cui» (parlare con)."},
+      {"type": "trasforma", "b2": "il-cui", "q": "Unisci con «il cui»: Ho una vicina. Il suo cane abbaia sempre.", "ans": ["Ho una vicina il cui cane abbaia sempre"], "why": "Il cui + nome = whose. L'articolo si accorda con la cosa posseduta: il cui cane."},
+      {"type": "scegli", "q": "È un problema ___ non voglio più parlare.", "opts": ["che", "di cui", "dove"], "correct": 1, "why": "Parlare di qualcosa → di cui."},
+      {"type": "tocca", "q": "Scrivi 2 frasi sul danno all'ascensore o sulla lite con Kevin: una con «in cui» e una con «quello che»."}
+    ],
+    "week": [
+      ["cong-cong-1", "Ieri, martedì", "Benché, purché, prima che", "«Benché fossi stanca…», «Vengo, purché Kevin si alzi»."],
+      ["ci-ne", "Lunedì", "«Ci» e «ne» come li usano davvero", "«Ci vado dopo la palestra», «Ne ho comprati tre su Vinted»."]
+    ],
+    "next": ["«A me è sembrato»: essere o avere?", "Dal tuo diario: i verbi come sembrare, piacere e succedere, che vogliono «essere» e «a me»."]
+  },
+  "review": [],
+  "kevin": {
+    "prompts": [
+      {"q": "Riparlate con calma della lite di ieri sera. Cosa ti ha fatto pensare che fosse un po' egoista?", "why": "Dal tuo diario di oggi. Non per ricominciare a litigare: per dirlo bene, in italiano, senza attaccare.",
+       "phrases": [["Ci ho ripensato e…", "I thought about it again and…"], ["[[Quello che|relativi]] mi ha dato fastidio è che…", "What bothered me is that…"], ["[[Non dico che tu sia|cong-quando]] egoista, ma ieri sera…", "I'm not saying you're selfish, but last night…"], ["[[Me la sono presa|pronominali]] perché mi sentivo sola.", "I got upset because I felt alone."]],
+       "followups": ["Tu come l'hai vissuta?", "Cosa avresti fatto al mio posto?", "Come facciamo la prossima volta?"]},
+      {"q": "Chiedi a Kevin un consiglio su come trattare con l'amministratore.", "why": "Dal diario: vogliono sostituire tutto il pannello per un piccolo graffio.",
+       "phrases": [["Secondo te, [[è giusto che io paghi|cong-impers]] tutto il pannello?", "Do you think it's fair that I pay for the whole panel?"], ["Non si può riparare invece di sostituire?", "Can't it be repaired instead of replaced?"], ["[[Se fossi in me|ipot-2]], cosa proporresti?", "If you were me, what would you suggest?"]],
+       "followups": ["Ti è mai capitato con un padrone di casa?", "Quanto saresti disposto a pagare tu?", "Vieni con me la prossima volta?"]},
+      {"q": "Indovinate chi è il vostro gemello musicale su Spotify.", "why": "Dall'articolo di oggi: un modo leggero per fare pace.",
+       "phrases": [["Scommetto che il tuo gemello vive in Islanda.", "I bet your twin lives in Iceland."], ["[[Chi|relativi]] ascolta quella roba non può essere normale.", "Whoever listens to that stuff can't be normal."], ["Facciamo cambio di playlist per un giorno?", "Shall we swap playlists for a day?"]],
+       "followups": ["Qual è la canzone che ti vergogni di ascoltare?", "Quale artista ti ricorda me?", "Che canzone metteresti per fare pace?"]}
+    ],
+    "roast": [["Sei così egoista che dividi la pizza in una fetta sola.", "You're so selfish you cut the pizza into one slice."], ["Il tuo gemello musicale è il materasso.", "Your musical twin is the mattress."], ["Lui risponderà: «Senti chi parla, quella che graffia gli ascensori.»", "Look who's talking, the one who scratches lifts."]]
+  },
+  "voice": {
+    "shadow": [
+      "Sarebbe possibile riparare solo la parte graffiata?",
+      "Mi sembra un po' esagerato cambiare tutto il pannello.",
+      "Cerchiamo una soluzione [[in cui|relativi]] siamo contenti tutti e due.",
+      "[[Benché sia colpa mia|cong-cong]], il prezzo mi pare alto.",
+      "Ci ho ripensato: ieri sera me la sono presa troppo."
+    ],
+    "questions": [
+      ["Convinci l'amministratore a riparare invece di sostituire.", "in cui, a me sembra, sarebbe possibile"],
+      ["Racconta la lite di ieri sera dal punto di vista di Kevin.", "secondo lui, quello che, egoista"],
+      ["[[Se il tuo gemello musicale vivesse a Torino|ipot-2]], cosa fareste insieme?", "se, andremmo, quello che"],
+      ["Spiega a un'amica perché in Germania è successa una cosa storica.", "per la prima volta, estrema destra, governo"]
+    ]
+  },
+  "missions": [
+    ["Con l'amministratore", "Proponi una soluzione alternativa, con gentilezza ma senza mollare.", ["Sarebbe possibile riparare solo la parte graffiata?", "[[Nel caso in cui|conn-cons]] serva un preventivo, posso chiederne un secondo?", "Mi può mandare il preventivo per email, per favore?"]],
+    ["In ascensore", "Saluta un vicino e fai una battuta sull'ascensore.", ["Speriamo che oggi funzioni!", "Questo ascensore ne ha viste di tutti i colori.", "Buongiorno! Che freddo, eh?"]],
+    ["In palestra", "Chiedi a qualcuno che musica ascolta mentre si allena.", ["Scusa, cosa ascolti? Sembra carica!", "Hai una playlist da consigliarmi?", "Io senza musica non riesco ad allenarmi."]],
+    ["Al lavoro", "Racconta a un collega la storia dell'ascensore in una frase.", ["Non sai [[quello che|relativi]] mi è successo col condominio…", "Pagare un pannello intero per un graffio, ti sembra normale?", "Alla fine vediamo, ma non mollo."]]
+  ],
+  "corrections": {
+    "2026-12-09": {
+      "text": "Oggi sono andata [dal amministratore>dall'amministratore] del condominio per parlare [di danno di ascensore>del danno all'ascensore]. Un anno fa ho fatto [le grafie nel ascensore>dei graffi nell'ascensore] quando ho provato a [mettere un divano dietro>farci entrare un divano], e adesso devo pagare questo danno. Il problema è che [loro vogliono>vogliono] sostituire tutto il [panelo>pannello] per un [picolo grafio>piccolo graffio], e [per me questo ha sembrato>a me è sembrato] un [po essagerato>po' esagerato]. Stiamo provando a trovare [un soluzione alternativo, dove potrebbe>una soluzione alternativa in cui potrei] pagare meno… Vediamo. [Anche ho litigato>Ho anche litigato] con Kevin ieri [notte>sera]: [lui è a volte un po…>a volte è un po'…] egoista?",
+      "why": [
+        ["dall'amministratore, nell'ascensore", "davanti a vocale «dal» e «nel» diventano «dall'» e «nell'»."],
+        ["del danno all'ascensore", "serve l'articolo («del danno»), e il danno è fatto «a» qualcosa: «all'ascensore»."],
+        ["dei graffi", "«la grafia» è il modo di scrivere a mano; un segno su una superficie è «un graffio», plurale «graffi»."],
+        ["farci entrare un divano", "«dietro» vuol dire behind; per dire «dentro l'ascensore» si dice «farci entrare» o «metterci dentro»."],
+        ["vogliono", "«loro» non serve: il verbo dice già chi è il soggetto."],
+        ["pannello, piccolo, graffio, esagerato", "attenzione alle doppie: pannello, piccolo, graffio hanno le doppie; esagerato ha una s sola."],
+        ["a me è sembrato", "«sembrare» vuole l'ausiliare «essere», e la persona a cui sembra va con «a»: a me è sembrato, a Kevin è sembrato."],
+        ["po'", "«un po'» è l'abbreviazione di «un poco»: serve l'apostrofo."],
+        ["una soluzione alternativa", "«soluzione» è femminile, quindi «una» e «alternativa»."],
+        ["in cui potrei", "per una situazione si usa «in cui», non «dove»; e «potrei» perché sei tu che pagheresti."],
+        ["Ho anche litigato", "«anche» va dopo l'ausiliare: ho anche litigato, sono anche uscita."],
+        ["ieri sera", "se era prima di mezzanotte gli italiani dicono «ieri sera»; «ieri notte» è per la notte fonda."],
+        ["a volte è un po'", "«lui» non serve, e «a volte» suona meglio all'inizio."]
+      ],
+      "try": [
+        ["[[Benché si tratti solo di un piccolo graffio|cong-cong]], vogliono sostituire tutto il pannello.", "Benché + congiuntivo: per dire «anche se» in modo più preciso.", "cong-cong"],
+        ["Secondo loro il pannello [[va cambiato|passivo-andare]] tutto.", "Andare + participio = deve essere: più breve di «deve essere cambiato».", "passivo-andare"],
+        ["[[Se avessi chiesto aiuto a Kevin|ipot-3]], non avrei graffiato l'ascensore.", "Periodo ipotetico dell'irrealtà: per parlare di un passato che non si può cambiare.", "ipot-3"],
+        ["Ieri sera [[me la sono presa|pronominali]] con Kevin perché mi è sembrato un po' egoista.", "Prendersela = arrabbiarsi, offendersi. Molto naturale nel parlato.", "pronominali"]
+      ]
+    }
+  },
+  "errors": {
+    "bars": [["andato → andata", 9], ["Preposizioni + articolo (dall', del, all')", 7], ["Genere dei nomi (una soluzione)", 3]],
+    "drill": [
+      ["Domani vado ___ amministratore e poi ___ ufficio.", ["dal … nel", "dall' … in", "dal … in"], 1, "Davanti a vocale: dall'amministratore. Luoghi come ufficio, palestra: «in».", "elisione-preposizioni"],
+      ["Stiamo cercando ___ per il danno.", ["un soluzione alternativo", "una soluzione alternativa", "una soluzione alternativo"], 1, "Le parole in -zione sono femminili: una soluzione alternativa.", "genere-nomi"],
+      ["Il prezzo ___ un po' esagerato.", ["mi ha sembrato", "per me ha sembrato", "mi è sembrato"], 2, "Sembrare vuole «essere»: mi è sembrato.", "sembrare-essere"],
+      ["Spero che l'amministratore ___ ragionevole.", ["è", "sia", "sarà"], 1, "Dopo «spero che»: congiuntivo, «sia».", "congiuntivo-evitato"],
+      ["Ieri ___ dall'amministratore da sola.", ["sono andato", "sono andata", "ho andato"], 1, "Sei tu il soggetto: andata.", "andato-andata"]
+    ]
+  },
+  "phrases": [
+    ["Would it be possible to repair just the scratched part?", "Sarebbe possibile riparare solo la parte graffiata?"],
+    ["It seemed a bit over the top to me", "Mi è sembrato un po' esagerato."],
+    ["We're looking for a solution where I pay less", "Stiamo cercando una soluzione in cui pago meno."],
+    ["I got upset with Kevin", "Me la sono presa con Kevin."],
+    ["What bothered me is that you weren't listening", "Quello che mi ha dato fastidio è che non mi ascoltavi."],
+    ["Can you send me the quote by email?", "Mi può mandare il preventivo per email?"],
+    ["Let's see how it ends", "Vediamo come va a finire."]
+  ],
+  "story": [
+    ["Mercoledì 9 dicembre", "Il graffio da un pannello intero", "Dall'*amministratore* per il *danno all'ascensore*: vogliono cambiare tutto il pannello per un graffio. E ieri sera una *lite con Kevin*.", "Dal diario", ""],
+    ["Lunedì 7 dicembre", "Riunione infinita", "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.", "Dal diario", ""],
+    ["Domenica 6 dicembre", "Il cappotto da 40 euro", "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.", "Dal check-in", "rack"]
+  ],
+  "learned": [
+    ["3 dic", "Kevin non si alza mai prima delle 11 nel weekend", "dal diario"],
+    ["4 dic", "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso", "dal check-in"],
+    ["6 dic", "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici", "dal diario"],
+    ["9 dic", "Un anno fa hai graffiato l'ascensore portando su un divano, e ora il condominio ti chiede di pagare", "dal diario"],
+    ["9 dic", "Ieri sera hai litigato con Kevin: a volte ti sembra un po' egoista", "dal diario"]
+  ],
+  "prefs": [["Moda e vintage", 88], ["Musica", 80], ["Vita notturna", 76], ["Cinema", 64], ["Cucina", 55]]
+}
