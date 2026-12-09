@@ -77,7 +77,7 @@ main{padding-bottom:calc(88px + env(safe-area-inset-bottom,0px))}
 .band{padding:28px 0 8px}
 .band h1{margin:16px 0 8px}
 .sw{display:inline-flex;padding:3px;border-radius:99px;background:var(--card);box-shadow:var(--sh)}
-.sw a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:99px;font-size:14px;font-weight:550;color:var(--mute);text-decoration:none}
+.sw a{white-space:nowrap;display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:99px;font-size:14px;font-weight:550;color:var(--mute);text-decoration:none}
 .sw a[aria-current=page]{background:var(--ink);color:var(--card)}
 .why{background:var(--card);border-radius:14px;padding:12px 14px;margin:16px 0 0;font-size:15px;max-width:60ch;box-shadow:var(--sh)}
 .why b{font-weight:650}
@@ -203,6 +203,14 @@ article p{margin:0 0 18px}
 .w{font:inherit;color:inherit;background:var(--hl);border:0;border-bottom:2px solid color-mix(in srgb,var(--ink) 70%,transparent);border-radius:3px 3px 0 0;padding:0 2px;margin:0;line-height:inherit;cursor:pointer}
 .w:hover{background:color-mix(in srgb,var(--glow) 70%,var(--card))}
 .w.kn{background:none;border-bottom:1.5px dotted var(--soft)}
+.tw{cursor:pointer;border-radius:3px}
+.tw:hover{background:var(--wash)}
+.tw.u{background:color-mix(in srgb,#c98a3a 22%,transparent);border-bottom:2px solid #c98a3a}
+.tw.on{background:var(--ink);color:var(--card)}
+.b2m{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;line-height:inherit;cursor:pointer;text-decoration:underline wavy color-mix(in srgb,#5a6fb0 70%,transparent);text-decoration-thickness:1.5px;text-underline-offset:4px}
+.b2c{display:inline-flex;align-items:center;min-height:30px;padding:0 10px;border-radius:99px;border:0;background:color-mix(in srgb,#5a6fb0 14%,var(--card));color:var(--ink);font:550 13px var(--sans);cursor:pointer;vertical-align:middle}
+.b2c:hover{box-shadow:0 0 0 1.5px var(--ink)}
+.pop .lk{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin:8px 0 0}
 .w[aria-expanded=true]{background:var(--ink);color:var(--card)}
 .pop{position:fixed;left:12px;right:12px;bottom:calc(70px + env(safe-area-inset-bottom,0px));max-width:460px;margin:0 auto;background:var(--card);border-radius:22px;padding:18px 18px 16px;z-index:9;box-shadow:0 30px 70px -18px rgba(20,14,8,.5),0 0 0 1px var(--line)}
 .pop .pw{font-size:28px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:0 40px 4px 0}
@@ -227,6 +235,38 @@ article p{margin:0 0 18px}
 .r:empty{display:none}
 .r.okc{color:var(--ok)}.r.noc{color:var(--err)}
 
+/* grammar */
+.b2prog{margin:16px 0 0;max-width:520px}
+.b2n{font-size:15px;margin:0 0 8px}
+.b2n b{font-weight:700;font-variant-numeric:tabular-nums}
+.b2bar{display:flex;height:8px;border-radius:4px;overflow:hidden;background:color-mix(in srgb,var(--soft) 20%,transparent)}
+.b2bar i{display:block;height:100%;background:var(--ink)}
+.b2bar i.s{background:color-mix(in srgb,var(--ink) 40%,transparent)}
+.th{font-size:18px;line-height:1.55;margin:0}
+.th em{font-style:normal;background:var(--hl);border-radius:3px;padding:0 2px}
+.tbl{overflow-x:auto}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px}
+.tbl th{text-align:left;font-weight:650;color:var(--soft);font-size:13px;padding:6px 10px 6px 0;border-bottom:1px solid var(--line)}
+.tbl td{padding:8px 10px 8px 0;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:17px}
+.gx .qh>span:first-child{grid-column:1/-1;font:650 12px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin-bottom:4px}
+.gx .qh{grid-template-columns:minmax(0,1fr)}
+.gxb{padding:0 16px 12px}
+.gxb input{font:19px var(--serif)}
+.gxb textarea{min-height:90px}
+.rev>div{margin-top:0}
+.b2list{list-style:none;padding:0;margin:10px 0;background:var(--card);border-radius:var(--r);box-shadow:var(--sh);overflow:hidden}
+.b2list li{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 16px;border-top:1px solid var(--line)}
+.b2list li:first-child{border-top:0}
+.b2list li:target{background:var(--hl)}
+.b2list li>div:first-child{flex:1 1 260px}
+.b2list b{display:block;font-weight:650}
+.b2list .meta{display:block;font-size:14px}
+.ex1{display:block;font-size:16px;color:var(--mute);margin-top:2px}
+.segc.sm{margin:0;box-shadow:0 0 0 1px var(--line)}
+.segc.sm button{min-height:36px;padding:0 11px;font-size:13px}
+.savewarn{position:sticky;top:0;z-index:20;background:var(--err);color:#fff;padding:10px 16px;font-size:15px;font-weight:550;text-align:center}
+.savewarn a{color:#fff}
+
 /* sentence builder */
 .build{min-height:60px;border:1.5px dashed color-mix(in srgb,var(--soft) 55%,transparent);border-radius:var(--r);padding:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0}
 .build:empty::before{content:"Tocca le parole qui sotto, nell'ordine giusto";color:var(--soft);font-size:14px;padding:0 8px}
@@ -242,6 +282,28 @@ article p{margin:0 0 18px}
 .corr ins{color:var(--ok);text-decoration:none;font-style:italic}
 .why-list{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:15px}
 .why-list b{font-weight:650}
+.dtext{font-size:19px;line-height:1.55;margin:0;white-space:pre-wrap}
+.card.pend .lab{color:var(--soft)}
+.cal{padding:14px}
+.calh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.calh h3{margin:0;text-transform:none}
+.calg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.cw{font-size:12px;color:var(--soft);font-weight:600;padding:4px 0}
+.cd{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:48px;border:0;border-radius:12px;background:none;font-size:15px;font-variant-numeric:tabular-nums}
+.cd:hover{background:var(--wash)}
+.cd.past>span{color:var(--mute)}
+.cd.td>span{font-weight:750;text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
+.cd[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.cd[aria-pressed=true]>span{color:var(--card)}
+.cd i{display:flex;gap:3px;height:6px}
+.cd b,.callg b{display:inline-block;width:6px;height:6px;border-radius:50%}
+.dj{background:var(--ink)}.dt{background:var(--ok)}.dp{background:#c98a3a}
+.cd[aria-pressed=true] .dj{background:var(--card)}
+.callg{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:13px;color:var(--soft);margin:10px 0 0}
+.callg span{display:inline-flex;align-items:center;gap:5px}
+.callg .btn{margin-left:auto}
+.plist{list-style:none;padding:0;margin:8px 0}
+.plist li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-top:1px solid var(--line)}
 .mic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
 .mic[aria-pressed=true] svg{animation:rec 1.2s ease-in-out infinite}
 @keyframes rec{50%{opacity:.35}}
@@ -294,6 +356,7 @@ article p{margin:0 0 18px}
 </style>
 </head>
 <body>
+<div class="savewarn" id="savewarn" role="alert" hidden>Non riesco a salvare su questo dispositivo: quello che scrivi potrebbe andare perso. <a href="#impostazioni">Scarica un backup</a> e apri l'app fuori dalla navigazione privata.</div>
 <div class="app">
 <nav class="tabs" id="nav" aria-label="Sezioni">
   <div class="brand">La mia vita in italiano</div>
@@ -331,14 +394,15 @@ article p{margin:0 0 18px}
 <!-- NOTIZIE -->
 <section class="page" id="p-notizie">
   <header class="band top"><div class="wrap">
-    <nav class="sw" aria-label="Impara"><a href="#notizie" aria-current="page">Notizie</a><a href="#grammatica">Grammatica di oggi</a></nav>
+    <nav class="sw" aria-label="Impara"><a href="#notizie" aria-current="page">Notizie</a><a href="#grammatica">Grammatica</a><a href="#programma">Programma B2</a></nav>
     <div class="ahero" id="aimg" aria-hidden="true"></div>
     <h1 id="atitle" tabindex="-1"></h1>
     <p class="meta" id="ameta"></p>
     <p class="why" id="awhy"></p>
+    <div class="row" style="margin-bottom:0"><button type="button" class="btn sm" id="aswap">Non mi va, cambia articolo</button><span class="note" id="aswapmsg" role="status" style="margin:0"></span></div>
   </div></header>
   <div class="wrap">
-    <p class="note" style="margin-top:20px">Tocca una parola evidenziata per vedere cosa vuol dire.</p>
+    <p class="note" style="margin-top:20px">Tocca <b>qualsiasi parola</b> che non conosci: quelle evidenziate le ho scelte io, le altre le scegli tu.</p>
     <article id="art"></article>
     <div id="aextra">
       <h2>Vediamo cosa hai capito</h2>
@@ -347,7 +411,8 @@ article p{margin:0 0 18px}
     </div>
     <h2>Ti è piaciuto?</h2>
     <div class="row" role="group" aria-label="Il tuo voto"><button type="button" class="btn" data-like="1" aria-pressed="false">Sì, più così</button><button type="button" class="btn" data-like="0" aria-pressed="false">No, meno così</button></div>
-    <div id="whyno" hidden><p class="note" style="margin:0">Cosa non andava? Scegli quanto vuoi.</p><div class="row" id="tags"><button type="button" class="chip" aria-pressed="false">Troppo lungo</button><button type="button" class="chip" aria-pressed="false">Troppo facile</button><button type="button" class="chip" aria-pressed="false">Argomento noioso</button><button type="button" class="chip" aria-pressed="false">Voglio più slang</button></div></div>
+    <div id="whyno" hidden><p class="note" style="margin:0">Cosa non andava? Scegli quanto vuoi.</p><div class="row" id="tags"><button type="button" class="chip" aria-pressed="false">Troppo lungo</button><button type="button" class="chip" aria-pressed="false">Troppo facile</button><button type="button" class="chip" aria-pressed="false">Argomento noioso</button><button type="button" class="chip" aria-pressed="false">Voglio più slang</button><button type="button" class="chip" aria-pressed="false">Non mi interessa</button><button type="button" class="chip" aria-pressed="false">Troppo difficile</button><button type="button" class="chip" aria-pressed="false">Sembra un libro di scuola</button><button type="button" class="chip" id="tagother" aria-pressed="false" aria-controls="whyother">Altro…</button></div>
+      <div id="whyotherbox" hidden><label class="f" for="whyother">Dimmi con parole tue cosa non andava</label><textarea id="whyother" style="min-height:80px" placeholder="es. Mi interessano di più musica e internet, non le tradizioni di Natale"></textarea></div></div>
     <p class="note" id="likemsg" role="status">Il tuo voto cambia le fonti e gli argomenti di domani.</p>
     <h2>Gli altri pezzi di oggi</h2>
     <ul class="cards" id="aothers"></ul>
@@ -357,21 +422,25 @@ article p{margin:0 0 18px}
 <!-- GRAMMATICA -->
 <section class="page" id="p-grammatica">
   <header class="band top"><div class="wrap">
-    <nav class="sw" aria-label="Impara"><a href="#notizie">Notizie</a><a href="#grammatica" aria-current="page">Grammatica di oggi</a></nav>
+    <nav class="sw" aria-label="Impara"><a href="#notizie">Notizie</a><a href="#grammatica" aria-current="page">Grammatica</a><a href="#programma">Programma B2</a></nav>
+    <div class="b2prog" id="gprog"></div>
     <h1 tabindex="-1" id="gtitle"></h1>
     <p class="meta" id="gmeta"></p>
+    <p class="note" id="gtopic" style="margin:8px 0 0"></p>
     <p class="why" id="gwhy"></p>
-    <div class="row" style="margin-bottom:0"><button type="button" class="btn" id="gknown">Le so già tutte, salta la lezione</button></div>
+    <div class="row" style="margin-bottom:0"><button type="button" class="btn" id="gknown">La so già, segnala come sicura</button></div>
     <p class="ok-msg" id="gkmsg" role="status"></p>
   </div></header>
   <div class="wrap" id="glesson">
+    <div id="gtheory" style="margin-top:12px"></div>
+    <h2>Esempi dalla tua vita</h2>
     <div id="gparts"></div>
-    <h2>Costruisci la frase</h2>
-    <p class="note"><span id="bprompt"></span> Tocca una parola nella frase per toglierla.</p>
-    <div class="build" id="slot" aria-label="La tua frase"></div>
-    <div class="row" id="pool" aria-label="Parole da usare"></div>
-    <p class="res" id="bres" role="status"></p>
-    <button type="button" class="btn sm" id="breset">Ricomincia</button>
+    <h2 id="gexh">Ora tocca a te</h2>
+    <p class="note">Scrivi tu la risposta: niente scelte facili. Se sbagli, riprova o guarda la soluzione.</p>
+    <div id="gex"></div>
+    <h2>Da ripassare oggi</h2>
+    <p class="note">Argomenti già fatti che tornano, sempre più di rado. Anche quelli «sicuri».</p>
+    <div id="grev"></div>
     <h2>Le lezioni di questa settimana</h2>
     <p class="note">Una al giorno, scelta in base ai tuoi errori e a quello che succede nella tua settimana. Restano salvate per ripassarle anche offline.</p>
     <ul class="cards" id="lessons"></ul>
@@ -440,22 +509,51 @@ article p{margin:0 0 18px}
     <label for="ci" class="f" style="margin-top:20px">Check-in <span class="note" style="font-weight:400">in italiano o inglese, un minuto</span></label>
     <textarea id="ci" placeholder="Oggi è festa, Kevin dorme, io vorrei andare in palestra e poi cucinare…"></textarea>
     <div class="row"><button type="button" class="btn p" id="cisave">Salva check-in</button><span class="ok-msg" id="cimsg" role="status" style="margin:0"></span></div>
-    <h2>Questa settimana</h2>
-    <ul class="list" id="plans"></ul>
-    <form class="form" id="pform"><input type="text" id="pnew" placeholder="es. Ven: aperitivo con i colleghi" aria-label="Nuovo piano, con il giorno davanti"><button class="btn" type="submit">Aggiungi piano</button></form>
-    <h2>La tua storia</h2>
-    <p class="note">Ogni giorno riassumo quello che mi racconti. Evidenziate, le cose che userò nei prossimi pacchetti.</p>
-    <ul class="cards" id="story"></ul>
-    <h2>Correzione di ieri</h2>
-    <div class="box" id="corrbox"><p class="corr" id="corr"></p><ul class="why-list" id="corrwhy"></ul></div>
     <h2>Diario di oggi</h2>
     <label for="jr" class="f">Scrivi 3–5 frasi su oggi</label>
+    <p class="note" id="jhint"></p>
     <textarea id="jr" placeholder="Stamattina sono andata in palestra mentre Kevin…"></textarea>
     <div class="row"><button type="button" class="btn mic" id="jmic" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Detta a voce</span></button><span class="note" id="jlive" role="status" style="margin:0"></span></div>
     <div class="row"><button type="button" class="btn p" id="jcopy">Copia per Claude</button><button type="button" class="btn" id="jsave">Salva, correggi domattina</button></div>
     <p class="note" id="jmsg" role="status">Con «Copia per Claude» incolli il testo nell'app Claude e ricevi subito la correzione. Con «Salva» la trovi qui domattina.</p>
     <textarea id="jfall" readonly hidden style="min-height:80px;font:14px/1.5 var(--sans)" aria-label="Testo da copiare"></textarea>
+    <h2>Il mio diario</h2>
+    <p class="note">Ogni giorno ha la sua scheda: aprila per vedere errori corretti, costruzioni suggerite e spiegazioni.</p>
+    <ul class="cards" id="dcards"></ul>
+    <div class="row"><button type="button" class="btn sm" id="dmore" hidden>Mostra tutti</button></div>
+    <h2>Calendario</h2>
+    <p class="note">Vai indietro per rileggere, avanti per i piani. Tocca un giorno per vederlo o aggiungere qualcosa.</p>
+    <div class="box cal">
+      <div class="calh"><button type="button" class="btn sm" id="calprev" aria-label="Mese precedente">‹</button><h3 id="calm" aria-live="polite"></h3><button type="button" class="btn sm" id="calnext" aria-label="Mese successivo">›</button></div>
+      <div class="calg" id="calg"></div>
+      <p class="callg"><span><b class="dj"></b>diario</span><span><b class="dt"></b>attività fatte</span><span><b class="dp"></b>piani</span><button type="button" class="btn sm" id="caltoday">Oggi</button></p>
+    </div>
+    <div class="box" id="calday" hidden></div>
+    <h2>La tua storia</h2>
+    <p class="note">Ogni giorno riassumo quello che mi racconti. Evidenziate, le cose che userò nei prossimi pacchetti.</p>
+    <ul class="cards" id="story"></ul>
   </div>
+</section>
+
+<!-- UN GIORNO DEL DIARIO -->
+<section class="page" id="p-giorno">
+  <header class="band top"><div class="wrap">
+    <nav class="sw" aria-label="Diario"><a href="#diario">‹ Diario</a></nav>
+    <h1 tabindex="-1" id="gdate"></h1>
+    <p class="meta" id="gdmeta"></p>
+  </div></header>
+  <div class="wrap" id="gbody" style="padding-top:12px"></div>
+</section>
+
+<!-- PROGRAMMA B2 -->
+<section class="page" id="p-programma">
+  <header class="band top"><div class="wrap">
+    <nav class="sw" aria-label="Impara"><a href="#notizie">Notizie</a><a href="#grammatica">Grammatica</a><a href="#programma" aria-current="page">Programma B2</a></nav>
+    <h1 tabindex="-1">Programma B2</h1>
+    <p class="meta">Quello che un B2 (CILS Due / CELI 3) deve usare con sicurezza. Niente è mai «finito»: anche quello che sai torna, sempre più di rado e in forme diverse.</p>
+    <div class="b2prog" id="pprog"></div>
+  </div></header>
+  <div class="wrap" id="plist"></div>
 </section>
 
 <!-- PAROLE -->
@@ -467,6 +565,7 @@ article p{margin:0 0 18px}
   <div class="wrap">
     <ul class="bars err" id="errbars"></ul>
     <h2>Esercizi sui tuoi errori</h2>
+    <p class="note" id="drillnote"></p>
     <div id="drill"></div>
     <h2>Ripasso frasi</h2>
     <p class="note"><span id="dleft"></span>. Prima prova a dirla tu in italiano, poi gira la carta.</p>
@@ -475,7 +574,7 @@ article p{margin:0 0 18px}
     <div class="row grade"><button type="button" class="btn sm" id="fknown">Lo sapevo già, toglila</button></div>
     <p class="ok-msg" id="fkmsg" role="status" style="text-align:center"></p>
     <h2>Le tue parole salvate</h2>
-    <p class="note">Quelle che aggiungi dagli articoli. Entrano nel ripasso dei prossimi giorni.</p>
+    <p class="note">Quelle che salvi dagli articoli, anche quelle che tocchi tu. Entrano nel ripasso dei prossimi giorni.</p>
     <div class="row" id="mywords"></div>
   </div>
 </section>
@@ -511,10 +610,15 @@ article p{margin:0 0 18px}
     <input type="password" id="api" placeholder="sk-…" disabled>
     <h2>Offline</h2>
     <p id="offinfo"></p>
-    <div class="row"><button type="button" class="btn" id="upd">Aggiorna l'app</button><span class="note" id="ver" style="margin:0">Versione 6</span></div>
+    <div class="row"><button type="button" class="btn" id="upd">Aggiorna l'app</button><span class="note" id="ver" style="margin:0">Versione 7</span></div>
+    <h2>I tuoi dati</h2>
+    <p id="persist" class="note"></p>
+    <p class="note">Diario, calendario, parole e progressi stanno solo su questo dispositivo, e Safari e l'icona sulla schermata Home li tengono separati. Ogni tanto scarica un backup: con «Ripristina» li riporti qui o su un altro telefono.</p>
+    <div class="row"><button type="button" class="btn" id="bkdown">Scarica backup</button><label class="btn" for="bkfile" style="cursor:pointer">Ripristina backup</label><input type="file" id="bkfile" accept="application/json,.json" hidden></div>
+    <p class="ok-msg" id="bkmsg" role="status"></p>
     <h2>Per il pacchetto di domani</h2>
-    <p class="note">Check-in, diario, voti, parole e piani restano sul telefono. Copiali e incollali nel progetto Claude che prepara i pacchetti: domani mattina li userà.</p>
-    <div class="row"><button type="button" class="btn p" id="export">Copia i miei dati di oggi</button></div>
+    <p class="note">Copia e incolla nel progetto Claude che prepara i pacchetti. Dentro ci sono tutti i diari ancora da correggere (anche dei giorni passati), le parole che non conosci, i voti, il calendario e cosa ripassare.</p>
+    <div class="row"><button type="button" class="btn p" id="export">Copia i miei dati</button></div>
     <textarea id="expfall" readonly hidden style="min-height:120px;font:13px/1.5 var(--sans)" aria-label="Dati da copiare"></textarea>
     <p class="ok-msg" id="expmsg" role="status"></p>
     <h2>Installa sul telefono</h2>

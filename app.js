@@ -6,16 +6,69 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const press = (b, on) => b.setAttribute('aria-pressed', on ? 'true' : 'false');
 const isoToday = () => { const d = new Date(); return new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10); };
 
+/* ---------- Dates ---------- */
+const iso = d => new Date(d - d.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+const addDays = (k, n) => { const d = new Date(k + 'T12:00:00'); d.setDate(d.getDate() + n); return iso(d); };
+const dLabel = (k, o) => new Date(k + 'T12:00:00').toLocaleDateString('it-IT', o || {weekday: 'long', day: 'numeric', month: 'long'});
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+
 /* ---------- Saved state ---------- */
-let st = {}; try { st = JSON.parse(localStorage.getItem('mvi') || '{}'); } catch (e) {}
-const save = () => { try { localStorage.setItem('mvi', JSON.stringify(st)); } catch (e) {} };
+// Everything lives on this device in localStorage['mvi']. Past days are kept forever in st.diary.
+let st = {}; try { st = JSON.parse(localStorage.getItem('mvi') || '{}') || {}; } catch (e) {}
+let saveOk = true;
+const save = () => {
+  syncDay();
+  try { localStorage.setItem('mvi', JSON.stringify(st)); saveOk = true; $('#savewarn').hidden = true; return true; }
+  catch (e) { saveOk = false; $('#savewarn').hidden = false; return false; }
+};
+const saved = (okMsg) => save() ? okMsg : 'Attenzione: NON salvato su questo dispositivo. Scarica un backup da Impostazioni.';
 const def = (k, v) => { if (st[k] === undefined) st[k] = v; };
 def('t', {}); def('notes', []); def('known', []); def('mine', []); def('lk', {}); def('likes', {}); def('gk', []);
-def('pk', []); def('lx', []); def('missions', {}); def('mood', []); def('hist', []); def('days', []);
+def('pk', []); def('lx', []); def('missions', {}); def('mood', []); def('days', []);
+def('diary', {}); def('b2', {}); def('drill', {}); def('unknown', []);
 def('plans', [['Gio', 'Consegna del report di ricerca (capo nervoso, io calma)'], ['Sab', 'Festa a San Salvario, Kevin deve uscire dal letto'], ['Dom', 'Pranzo dalla mamma di Kevin']]);
 def('me', ['UX researcher', 'Torino', 'Kevin', 'Palestra', 'Cucina', 'Feste', 'Musica', 'Cinema', 'Vinted', 'Conquistare il mondo']);
 def('topics', ['La mia infanzia in Serbia', 'Ricette che voglio provare', 'Il film che ci ha fatto litigare']);
 def('srcs', [['General Mix · Giulia Torelli', 'Newsletter', ''], ['Vintage Italian Fashion', 'Newsletter', ''], ['Il colore verde', 'Newsletter', ''], ['Violetta Rovetto', 'YouTube', ''], ['Altre/storie', 'Newsletter', ''], ['Il Post, Cultura', 'Sito', 'https://www.ilpost.it/cultura/']]);
+
+/* One-time upgrades of older saved data (nothing is thrown away) */
+(function migrate() {
+  // v6 kept only 7 past days in st.hist: move them into the permanent diary
+  (st.hist || []).forEach(h => {
+    if (!h || !h.date || st.diary[h.date]) return;
+    st.diary[h.date] = {checkin: h.checkin || '', journal: h.journal || '', jrv: !!h.journalSpoken, mood: h.mood || [], notes: h.notes || [],
+      missions: h.missions || [], tasksDone: Object.keys(h.tasks || {}).filter(k => h.tasks[k] === 'done'), pending: !!(h.journal || h.checkin)};
+  });
+  delete st.hist;
+  // Plans used to be ["Gio", text]: give each a real date (the next matching weekday)
+  const WD = {dom: 0, lun: 1, mar: 2, mer: 3, gio: 4, ven: 5, sab: 6};
+  st.plans = st.plans.map(p => {
+    if (!Array.isArray(p)) return p;
+    const today = iso(new Date()), w = WD[String(p[0]).toLowerCase().slice(0, 3)];
+    let k = today;
+    if (w !== undefined) { const d = new Date(today + 'T12:00:00'); d.setDate(d.getDate() + (w - d.getDay() + 7) % 7); k = iso(d); }
+    return {d: k, t: p[1]};
+  });
+  // New reading sources (added once; you can still remove them)
+  if (!st.srcsV7) {
+    [['Dazed', 'Sito', 'https://www.dazeddigital.com/'], ['i-D', 'Sito', 'https://i-d.co/'], ['The Face', 'Sito', 'https://theface.com/'],
+     ['Highsnobiety', 'Sito', 'https://www.highsnobiety.com/'], ['Il Post', 'Sito', 'https://www.ilpost.it/'], ['Rivista Studio', 'Sito', 'https://www.rivistastudio.com/']]
+      .forEach(s => { if (!st.srcs.some(x => x[0] === s[0])) st.srcs.push(s); });
+    st.srcsV7 = true;
+  }
+})();
+
+/* Today's entry is copied into the permanent diary on every save */
+function syncDay() {
+  if (!st.day) return;
+  const done = Object.keys(st.t).filter(k => st.t[k] === 'done'), mis = Object.keys(st.missions).filter(k => st.missions[k]);
+  const has = st.ci || st.jr || st.mood.length || st.notes.length || done.length || mis.length;
+  const e = st.diary[st.day];
+  if (!e && !has) return;
+  const x = e || (st.diary[st.day] = {});
+  if ((x.journal || '') !== (st.jr || '') || (x.checkin || '') !== (st.ci || '')) x.pending = true;
+  Object.assign(x, {checkin: st.ci || '', journal: st.jr || '', jrv: !!st.jrv, mood: [...st.mood], notes: [...st.notes], missions: mis, tasksDone: done});
+}
 const TH = st.theme === undefined ? 'light' : st.theme;
 if (TH) document.documentElement.dataset.theme = TH;
 
@@ -40,10 +93,23 @@ const img = k => IMG[k] || '';
 // *word* → <em>, [wrong>right] → <del>/<ins>, {text|n} → tappable word n
 const em = s => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
 const corr = s => esc(s).replace(/\[([^\]>]*)&gt;([^\]]*)\]/g, '<del>$1</del> <ins>$2</ins>');
-const words = (s, list) => esc(s).replace(/\{([^|}]+)\|(\d+)\}/g, (_, txt, n) => {
-  const w = list[+n]; if (!w) return txt;
-  return `<button type="button" class="w${st.known.includes(w[0]) ? ' kn' : ''}" data-w="${n}" aria-haspopup="dialog" aria-expanded="false">${txt}</button>`;
-});
+// [[text|b2-topic-id]] → a marked B2 structure (tap to see which one)
+const b2btn = (txt, id) => `<button type="button" class="b2m" data-b2="${esc(id)}" aria-haspopup="dialog">${esc(txt)}</button>`;
+const b2mark = s => String(s ?? '').split(/(\[\[[^|\]]+\|[\w-]+\]\])/).map((x, i) => { const m = i % 2 && x.match(/^\[\[([^|\]]+)\|([\w-]+)\]\]$/); return m ? b2btn(m[1], m[2]) : esc(x); }).join('');
+const b2plain = s => String(s ?? '').replace(/\[\[([^|\]]+)\|[\w-]+\]\]/g, '$1');
+// Article text: every word can be tapped (.tw); {text|n} = a word picked by the pack; [[text|id]] = a B2 structure
+const isMine = w => st.mine.some(x => x[0].toLowerCase() === w.toLowerCase());
+const plainWords = t => t.split(/(\p{L}+)/u).map((x, i) => i % 2 ? `<span class="tw${isMine(x) ? ' u' : ''}">${esc(x)}</span>` : esc(x)).join('');
+const words = (s, list) => {
+  let out = '', last = 0, m; const re = /\{([^|}]+)\|(\d+)\}|\[\[([^|\]]+)\|([\w-]+)\]\]/g;
+  while ((m = re.exec(s))) {
+    out += plainWords(s.slice(last, m.index)); last = re.lastIndex;
+    if (m[3]) { out += b2btn(m[3], m[4]); continue; }
+    const w = list[+m[2]];
+    out += w ? `<button type="button" class="w${st.known.includes(w[0]) ? ' kn' : ''}" data-w="${m[2]}" aria-haspopup="dialog" aria-expanded="false">${esc(m[1])}</button>` : esc(m[1]);
+  }
+  return out + plainWords(s.slice(last));
+};
 const CK = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 // Memory card. Fields that end in "h" are already-safe HTML.
 function mcard(c) {
@@ -63,17 +129,32 @@ async function loadPack() {
   if (st.lastPack && st.lastPack !== want) { try { return await getJSON(`packs/${st.lastPack}.json`); } catch (e) {} }
   return null;
 }
-// A new pack starts a new day: keep yesterday's answers for the export, then clear the daily ones.
+// A new calendar day: yesterday is already in st.diary, so only today's input fields are emptied.
 function newDay(date) {
   if (st.day === date) return;
   if (st.day) {
-    st.hist.unshift(dayData()); st.hist = st.hist.slice(0, 7);
-    st.t = {}; st.ci = ''; st.jr = ''; st.jrv = false; st.mood = []; st.likes = {}; st.notes = []; st.missions = {};
+    syncDay();
+    st.t = {}; st.ci = ''; st.jr = ''; st.jrv = false; st.mood = []; st.notes = []; st.missions = {};
+    // Article votes are kept for 14 days so the generator still sees them
+    for (const k in st.likes) if ((st.likes[k].date || '') < addDays(date, -14)) delete st.likes[k];
   }
   st.day = date; save();
 }
+// Corrections from the morning pack are copied into the diary, so they stay after the pack changes
+function applyCorrections() {
+  const C = Object.assign({}, P.corrections || {});
+  if (P.correction && !Object.keys(C).length) {
+    // Old pack format: one correction for the latest journal written before the pack's date
+    const k = Object.keys(st.diary).filter(d => d < P.date && st.diary[d].journal).sort().pop();
+    if (k) C[k] = P.correction;
+  }
+  for (const k in C) {
+    const e = st.diary[k]; if (!e || e.corrPack === P.date) continue;
+    e.correction = C[k]; e.corrPack = P.date; e.pending = false;
+  }
+}
 function dayData() {
-  return {date: st.day, tasks: st.t, checkin: st.ci || '', journal: st.jr || '', journalSpoken: !!st.jrv, mood: st.mood, notes: st.notes, likes: st.likes, missions: Object.keys(st.missions).filter(k => st.missions[k])};
+  return {date: st.day, tasks: st.t, checkin: st.ci || '', journal: st.jr || '', journalSpoken: !!st.jrv, mood: st.mood, notes: st.notes, missions: Object.keys(st.missions).filter(k => st.missions[k])};
 }
 
 /* ---------- Oggi ---------- */
@@ -164,27 +245,58 @@ function showArt(i) {
   $$('[data-like]').forEach(b => press(b, lk.v !== undefined && String(lk.v) === b.dataset.like));
   $('#whyno').hidden = lk.v !== 0;
   $$('#tags .chip').forEach(b => press(b, (lk.tags || []).includes(b.textContent)));
+  $('#whyother').value = lk.other || ''; $('#whyotherbox').hidden = !(lk.tags || []).includes('Altro…');
   $('#likemsg').textContent = 'Il tuo voto cambia le fonti e gli argomenti di domani.';
+  $('#aswap').hidden = P.articles.length < 2; $('#aswapmsg').textContent = '';
+}
+// Sentence of a paragraph that contains the word, used as the example for saved words
+function sentenceWith(w) {
+  const a = P.articles[ai], txt = a.paragraphs.map(p => b2plain(p).replace(/\{([^|}]+)\|\d+\}/g, '$1')).join(' ');
+  return (txt.split(/(?<=[.!?»])\s+/).find(s => new RegExp('(^|[^\\p{L}])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '([^\\p{L}]|$)', 'iu').test(s)) || '').trim();
+}
+function openPop(html, from) {
+  const p = $('#pop'); if (popFrom && popFrom !== from) { popFrom.setAttribute('aria-expanded', 'false'); popFrom.classList.remove('on'); }
+  popFrom = from; from.setAttribute('aria-expanded', 'true'); if (from.classList.contains('tw')) from.classList.add('on');
+  p.innerHTML = html + '<button type="button" class="close" id="closew" aria-label="Chiudi">×</button>'; p.hidden = false;
+  $('#closew').onclick = closePop; (p.querySelector('.btn') || $('#closew')).focus();
+}
+function wordPop(m) {
+  const w = m.textContent, a = P.articles[ai], g = a.gloss || {}, low = w.toLowerCase();
+  const gl = g[w] || g[low] || null, en = gl ? (Array.isArray(gl) ? gl[0] : gl) : '', note = gl && Array.isArray(gl) ? gl[1] || '' : '';
+  const mine = isMine(w), q = encodeURIComponent(low);
+  openPop(`<p class="pw" id="popw">${esc(w)}</p>${en ? `<p class="pd" lang="en">${esc(en)}</p>` : '<p class="pd note" style="margin:0">Non ho la traduzione offline: cercala qui sotto, e domani te la spiego nel pacchetto.</p>'}${note ? `<p class="it">${esc(note)}</p>` : ''}
+    <p class="lk"><a href="https://www.wordreference.com/iten/${q}" target="_blank" rel="noopener">WordReference</a><a href="https://www.treccani.it/vocabolario/ricerca/${q}/" target="_blank" rel="noopener">Treccani</a></p>
+    <div class="row" style="margin-bottom:0"><button type="button" class="btn p" id="unk"${mine ? ' disabled' : ''}>${mine ? 'Nelle tue parole ✓' : 'Non la conosco, salvala'}</button></div>`, m);
+  $('#unk').onclick = () => {
+    const ex = sentenceWith(w); st.mine.push([w, en, ex]); st.unknown.push({w, en, ex, art: a.title, date: isoToday()}); save(); mywords();
+    $$('#art .tw').forEach(x => { if (x.textContent.toLowerCase() === low) x.classList.add('u'); });
+    $('#unk').textContent = 'Nelle tue parole ✓'; $('#unk').disabled = true; cheer('Salvata: domani te la spiego e la ripassi.');
+  };
 }
 // Reaching the end of an article counts as doing its task
 function readArt() { if (cur !== 'notizie') return; const t = P.tasks.find(t => t.link === artHref(ai).slice(1)); if (t && !st.t[t.id]) { setTask(t.id, 'done'); tasks(); cheer('Articolo letto. Fatto!'); } }
-function closePop() { const p = $('#pop'); if (p.hidden) return; p.hidden = true; if (popFrom) { popFrom.setAttribute('aria-expanded', 'false'); popFrom.focus({preventScroll: true}); popFrom = null; } }
+function closePop() { const p = $('#pop'); if (p.hidden) return; p.hidden = true; if (popFrom) { popFrom.setAttribute('aria-expanded', 'false'); popFrom.classList.remove('on'); if (popFrom.focus && !popFrom.classList.contains('tw')) popFrom.focus({preventScroll: true}); popFrom = null; } }
 function initNews() {
   $('#art').addEventListener('click', e => {
-    const m = e.target.closest('.w'); if (!m) return;
+    const m = e.target.closest('.w, .tw'); if (!m) return;
     if (popFrom === m) { closePop(); return; }
-    if (popFrom) popFrom.setAttribute('aria-expanded', 'false');
-    const w = P.articles[ai].words[+m.dataset.w], p = $('#pop'), added = st.mine.some(x => x[0] === w[0]); popFrom = m; m.setAttribute('aria-expanded', 'true');
-    p.innerHTML = `<p class="pw" id="popw">${esc(w[0])}</p><p class="pd" lang="en">${esc(w[1])}</p><p class="it">«${esc(w[2])}»</p><div class="row" style="margin-bottom:0"><button type="button" class="btn p" id="addw"${added ? ' disabled' : ''}>${added ? 'Nelle tue parole ✓' : 'Aggiungi alle mie parole'}</button><button type="button" class="btn" id="knw">Lo sapevo già</button></div><button type="button" class="close" id="closew" aria-label="Chiudi">×</button>`;
-    p.hidden = false; $('#addw').focus();
+    if (m.classList.contains('tw')) { wordPop(m); return; }
+    const w = P.articles[ai].words[+m.dataset.w], added = isMine(w[0]);
+    openPop(`<p class="pw" id="popw">${esc(w[0])}</p><p class="pd" lang="en">${esc(w[1])}</p><p class="it">«${esc(w[2])}»</p><div class="row" style="margin-bottom:0"><button type="button" class="btn p" id="addw"${added ? ' disabled' : ''}>${added ? 'Nelle tue parole ✓' : 'Aggiungi alle mie parole'}</button><button type="button" class="btn" id="knw">Lo sapevo già</button></div>`, m);
     $('#addw').onclick = () => { st.mine.push(w); save(); mywords(); $('#addw').textContent = 'Nelle tue parole ✓'; $('#addw').disabled = true; $('#knw').focus(); cheer('Aggiunta alle tue parole: la ripassi domani.'); };
     $('#knw').onclick = () => { if (!st.known.includes(w[0])) st.known.push(w[0]); save(); m.classList.add('kn'); closePop(); cheer('Segnata come già nota. Alzo un po\' il livello delle parole.'); };
-    $('#closew').onclick = closePop;
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closePop(); });
-  document.addEventListener('click', e => { if (!$('#pop').hidden && !e.target.closest('#pop') && !e.target.closest('.w')) closePop(); });
+  document.addEventListener('click', e => { if (!$('#pop').hidden && !e.target.closest('#pop') && !e.target.closest('.w, .tw, .b2m, .b2c')) closePop(); });
   if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(x => x.isIntersecting && readArt())).observe($('#likemsg'));
-  const like = () => st.likes[P.articles[ai].title] ||= {};
+  const like = () => { const l = st.likes[P.articles[ai].title] ||= {}; l.date = isoToday(); l.source = P.articles[ai].source; l.url = P.articles[ai].url; return l; };
+  // Swap to another of today's articles (the pack carries several)
+  $('#aswap').onclick = () => {
+    const n = P.articles.length, l = like(); l.swapped = true; if (l.v === undefined) l.v = 0; save();
+    let j = (ai + 1) % n; for (let k = 0; k < n && st.likes[P.articles[j].title]?.swapped; k++) j = (j + 1) % n;
+    location.hash = artHref(j); setTimeout(() => { $('#aswapmsg').textContent = 'Ok, ecco un altro pezzo. Domani meno come quello di prima.'; }, 50);
+  };
+  $('#whyother').addEventListener('input', () => { like().other = $('#whyother').value; save(); });
   $$('[data-like]').forEach(b => b.onclick = () => {
     const yes = b.dataset.like === '1', l = like(); l.v = yes ? 1 : 0; if (yes) l.tags = []; save();
     $$('[data-like]').forEach(x => press(x, x === b)); $('#whyno').hidden = yes;
@@ -194,14 +306,16 @@ function initNews() {
   $('#tags').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return; const on = b.getAttribute('aria-pressed') !== 'true'; press(b, on);
     const l = like(); l.tags = (l.tags || []).filter(x => x !== b.textContent); if (on) l.tags.push(b.textContent); save();
+    if (b.id === 'tagother') { $('#whyotherbox').hidden = !on; if (on) $('#whyother').focus(); }
   });
 }
 
-function quiz(el, Q, mode) {
+function quiz(el, Q, mode, onAnswer) {
   el.innerHTML = Q.map((q, i) => `<div class="qz" role="group" aria-labelledby="${el.id}q${i}"><p class="qh" id="${el.id}q${i}"><span>${i + 1}.</span><span>${esc(q[0])}</span></p><div class="opts">${q[1].map((o, j) => `<button type="button" data-q="${i}" data-o="${j}"><span class="l">${'abcd'[j]}</span><span>${esc(o)}</span></button>`).join('')}</div><p class="r" id="${el.id}r${i}" aria-live="polite"></p></div>`).join('');
   el.onclick = e => {
     const b = e.target.closest('button[data-q]'); if (!b || b.disabled) return;
     const i = +b.dataset.q, q = Q[i], ok = +b.dataset.o === q[2], box = b.closest('.qz'), r = $('#' + el.id + 'r' + i), all = [...box.querySelectorAll('button')];
+    if (onAnswer && !box.dataset.tried) { box.dataset.tried = '1'; onAnswer(i, ok); }
     if (ok) { b.classList.add('ok'); all.forEach(x => x.disabled = true); r.className = 'r okc'; r.textContent = 'Giusto! ' + (q[3] || ''); }
     else if (mode === 'retry') { b.classList.add('no'); b.disabled = true; r.className = 'r noc'; r.textContent = 'Non proprio, riprova.'; }
     else { b.classList.add('no'); all.forEach((x, j) => { x.disabled = true; if (j === q[2]) x.classList.add('ok'); }); r.className = 'r noc'; r.textContent = 'Non proprio. ' + (q[3] || ''); }
@@ -209,18 +323,155 @@ function quiz(el, Q, mode) {
   };
 }
 
-/* ---------- Grammatica ---------- */
-let built = [];
-function bld() {
-  const B = P.grammar.build, S = B.words;
-  $('#slot').innerHTML = built.map((i, k) => `<button type="button" class="word" data-k="${k}" aria-label="Togli ${esc(S[i])}">${esc(S[i])}</button>`).join('');
-  $('#pool').innerHTML = B.shuffle.filter(i => !built.includes(i)).map(i => `<button type="button" class="word" data-i="${i}">${esc(S[i])}</button>`).join('');
-  const r = $('#bres');
-  if (built.length === S.length) {
-    const ok = built.map(i => S[i]).join(' ') === S.join(' ');
-    r.className = 'res ' + (ok ? 'okc' : 'noc'); r.textContent = ok ? 'Perfetto! Ora diglielo davvero.' : 'Quasi. ' + (B.hint || 'Riprova.');
-    if (ok) doneTask('grammatica');
-  } else r.textContent = '';
+/* ---------- Programma B2 (CILS Due / CELI 3) ---------- */
+const B2G = ['Verbi e tempi', 'Pronomi e particelle', 'Struttura della frase'];
+const B2 = [
+  ['cong-pres', 0, 'Congiuntivo presente e passato', 'Penso che sia / che sia stato', 'Penso che Kevin sia ancora a letto.'],
+  ['cong-imp', 0, 'Congiuntivo imperfetto e trapassato', 'Volevo che venisse / che fosse venuto', 'Speravo che il capo fosse di buon umore.'],
+  ['cong-quando', 0, 'Quando serve il congiuntivo', 'Opinione, dubbio, desiderio, emozione', 'Mi dispiace che tu debba lavorare sabato.'],
+  ['cong-cong', 0, 'Congiuntivo dopo benché, affinché, prima che…', 'Anche a meno che, purché, senza che', 'Benché fossi stanca, sono andata in palestra.'],
+  ['cong-impers', 0, 'Congiuntivo dopo le espressioni impersonali', 'È necessario che, bisogna che, è meglio che', 'È meglio che tu ti alzi adesso.'],
+  ['cong-rel', 0, 'Congiuntivo nelle frasi relative', 'Cerco qualcuno che sappia…', 'Cerco un collega che capisca il mio umorismo.'],
+  ['concordanza', 0, 'Concordanza dei tempi', 'Credo che venga / credevo che venisse / che fosse venuto', 'Credevo che Kevin fosse già uscito.'],
+  ['ipot-1', 0, 'Periodo ipotetico della realtà', 'Se piove, resto a casa', 'Se Kevin si alza presto, facciamo brunch.'],
+  ['ipot-2', 0, 'Periodo ipotetico della possibilità', 'Se avessi tempo, farei…', 'Se avessi un giorno libero, andrei al mare.'],
+  ['ipot-3', 0, 'Periodo ipotetico dell\'irrealtà', 'Se avessi saputo, avrei fatto…', 'Se avessi saputo della festa, sarei venuta.'],
+  ['ipot-misto', 0, 'Periodo ipotetico misto', 'Se avessi studiato, ora saprei…', 'Se fossi andata a letto prima, ora non sarei così stanca.'],
+  ['cond-pass', 0, 'Condizionale passato', 'Anche il futuro nel passato: disse che sarebbe venuto', 'Kevin ha detto che avrebbe cucinato lui.'],
+  ['fut-ant', 0, 'Futuro anteriore', 'Anche per le supposizioni: sarà già partito', 'Avrà dimenticato le chiavi un\'altra volta.'],
+  ['pass-rem', 0, 'Passato remoto (riconoscerlo)', 'Nei testi scritti: fu, ebbe, disse, nacque', 'Nel 1961 Mina cantò a Sanremo.'],
+  ['trapass', 0, 'Trapassato prossimo', 'Con passato prossimo e imperfetto', 'Quando sono arrivata, Kevin aveva già mangiato tutto.'],
+  ['gerundio', 0, 'Gerundio semplice e composto', 'Tornando a casa… / Avendo finito…', 'Avendo finito il report, sono uscita prima.'],
+  ['part-ass', 0, 'Participio passato assoluto', 'Finito il lavoro, uscì', 'Finita la riunione, sono scappata in palestra.'],
+  ['inf-pass', 0, 'Infinito passato', 'Dopo aver mangiato / dopo essere uscita', 'Dopo aver litigato, abbiamo ordinato una pizza.'],
+  ['passivo', 0, 'Passivo con essere e venire', 'Il report viene letto da tutti', 'La riunione è stata spostata a venerdì.'],
+  ['passivo-andare', 0, 'Andare + participio', 'Va fatto = deve essere fatto', 'Questo report va consegnato entro giovedì.'],
+  ['si-pass', 0, 'Si passivante', 'Si vendono biciclette', 'Su Vinted si trovano cappotti incredibili.'],
+  ['si-impers', 0, 'Si impersonale', 'Anche: ci si alza, si è stanchi', 'La domenica ci si alza tardi.'],
+  ['indiretto', 0, 'Discorso indiretto', 'Cambiano tempi, pronomi e parole di tempo', 'Mi ha detto che il giorno dopo sarebbe venuto.'],
+  ['imperativo', 0, 'Imperativo con pronomi e forma Lei', 'Dimmelo, me lo dica, si accomodi', 'Dammelo, dai! / Me lo dica pure.'],
+  ['combinati', 1, 'Pronomi combinati', 'Glielo, me ne, ce li…', 'Gliel\'ho detto mille volte.'],
+  ['ci-ne', 1, 'Ci e ne in tutti gli usi', 'Ci vado, ne ho tre, ci penso io', 'Ne ho comprati tre su Vinted.'],
+  ['pronominali', 1, 'Verbi pronominali', 'Volerci, metterci, farcela, andarsene, prendersela', 'Non ce la faccio più con queste riunioni.'],
+  ['relativi', 1, 'Pronomi relativi', 'Cui, il quale, chi, quello che', 'È l\'amica di cui ti ho parlato.'],
+  ['il-cui', 1, 'Il cui (possessivo)', 'La ragazza il cui fratello…', 'Il collega il cui capo urla sempre.'],
+  ['accordo-part', 1, 'Accordo del participio', 'Con i pronomi diretti e con ne', 'Le ho viste ieri. Ne ho mangiate tre.'],
+  ['conn-conc', 2, 'Connettivi concessivi', 'Sebbene, nonostante, anche se', 'Nonostante piovesse, siamo uscite.'],
+  ['conn-caus', 2, 'Connettivi causali e finali', 'Poiché, dato che, siccome, affinché, per', 'Siccome era tardi, abbiamo preso un taxi.'],
+  ['conn-cons', 2, 'Connettivi consecutivi e condizionali', 'Così… che, tanto che, qualora, nel caso in cui', 'Ero così stanca che mi sono addormentata sul divano.'],
+  ['comparativi', 2, 'Comparativi e superlativi', 'Migliore, ottimo, peggiore, pessimo; di o che', 'È più bello ballare che stare a casa.'],
+  ['fare-inf', 2, 'Fare e lasciare + infinito', 'L\'ho fatto riparare, lasciami parlare', 'Mi sono fatta tagliare i capelli.'],
+  ['indefiniti', 2, 'Qualunque, chiunque, dovunque', 'Con il congiuntivo', 'Chiunque tu sia, benvenuto alla festa.']
+].map(([id, g, t, d, ex]) => ({id, g, t, d, ex}));
+const B2by = id => B2.find(t => t.id === id);
+const INT = [1, 2, 5, 12, 30, 60];
+const b2rec = id => st.b2[id];
+const b2status = id => { const r = b2rec(id); return !r ? 'todo' : (r.sure || r.lvl >= 3) ? 'sure' : 'doing'; };
+const b2Due = () => B2.filter(t => b2rec(t.id) && b2rec(t.id).due <= isoToday()).sort((a, b) => b2rec(a.id).due < b2rec(b.id).due ? -1 : 1);
+const b2chip = id => { const t = B2by(id); return t ? `<button type="button" class="b2c" data-b2="${esc(id)}" aria-haspopup="dialog">${esc(t.t)}</button>` : ''; };
+function b2touch(id) { if (!B2by(id)) return null; const t = isoToday(); return st.b2[id] ||= {seen: t, last: t, due: addDays(t, 1), lvl: 0, r: 0, w: 0}; }
+// One attempt at an exercise on a topic. When every exercise of the topic is answered today, schedule the next review.
+function b2answer(id, ok, total) {
+  const r = b2touch(id); if (!r) return; const t = isoToday();
+  if (r.dayD !== t) { r.dayD = t; r.dayR = 0; r.dayW = 0; r.dayDone = false; }
+  ok ? (r.r++, r.dayR++) : (r.w++, r.dayW++); r.last = t;
+  if (!r.dayDone && r.dayR + r.dayW >= total) {
+    r.dayDone = true; r.lvl = r.dayR / (r.dayR + r.dayW) >= .75 ? Math.min(r.lvl + 1, INT.length - 1) : Math.max(r.lvl - 1, 0);
+    r.due = addDays(t, INT[r.lvl]);
+  }
+  save(); b2prog();
+}
+function setB2(id, s) {
+  const t = isoToday();
+  if (s === 'todo') delete st.b2[id];
+  else { const r = b2touch(id);
+    if (s === 'sure') { r.sure = true; r.lvl = Math.max(r.lvl, 3); r.due = addDays(t, INT[r.lvl]); }
+    else { r.sure = false; r.lvl = Math.min(r.lvl, 2); if (r.due > addDays(t, 2)) r.due = addDays(t, 2); } }
+  save(); b2prog();
+}
+function b2prog() {
+  const seen = B2.filter(t => b2rec(t.id)).length, sure = B2.filter(t => b2status(t.id) === 'sure').length, due = b2Due().length;
+  const h = `<p class="b2n"><b>${seen} / ${B2.length}</b> argomenti affrontati · <b>${sure}</b> sicuri${due ? ` · <b>${due}</b> da ripassare oggi` : ''}</p><div class="b2bar" aria-hidden="true"><i style="width:${sure / B2.length * 100}%"></i><i class="s" style="width:${(seen - sure) / B2.length * 100}%"></i></div>`;
+  $('#gprog').innerHTML = h + '<p class="note" style="margin:8px 0 0"><a href="#programma">Apri il programma B2 completo</a></p>'; $('#pprog').innerHTML = h;
+}
+const fmtShort = k => dLabel(k, {day: 'numeric', month: 'short'});
+function program() {
+  b2prog(); const today = isoToday(), L = {todo: 'Da fare', doing: 'In corso', sure: 'Sicura'};
+  $('#plist').innerHTML = B2G.map((g, gi) => `<h2>${g}</h2><ul class="b2list">${B2.filter(t => t.g === gi).map(t => {
+    const r = b2rec(t.id), s = b2status(t.id);
+    const when = r ? `Ultima volta: ${fmtShort(r.last)} · ${r.due <= today ? '<b>da ripassare oggi</b>' : 'torna il ' + fmtShort(r.due)}` : 'Non ancora affrontato';
+    return `<li id="b2-${t.id}"><div><b>${esc(t.t)}</b><span class="meta">${esc(t.d)}</span><span class="serif ex1">${esc(t.ex)}</span><span class="note" style="display:block;margin:4px 0 0">${when}</span></div><div class="segc sm" role="group" aria-label="Stato: ${esc(t.t)}">${['todo', 'doing', 'sure'].map(k => `<button type="button" data-b2s="${k}" data-id="${t.id}" aria-pressed="${s === k}">${L[k]}</button>`).join('')}</div></li>`;
+  }).join('')}</ul>`).join('');
+}
+function initProgram() {
+  $('#plist').addEventListener('click', e => { const b = e.target.closest('[data-b2s]'); if (!b) return; setB2(b.dataset.id, b.dataset.b2s); program(); $(`[data-id="${b.dataset.id}"][data-b2s="${b.dataset.b2s}"]`)?.focus();
+    cheer(b.dataset.b2s === 'sure' ? 'Segnata come sicura: torna più di rado, ma torna.' : b.dataset.b2s === 'doing' ? 'In corso: la ripassi presto.' : 'Rimessa tra le cose da fare.'); });
+}
+// Tap any marked structure (or topic chip) anywhere in the app to see what it is
+function initB2Marks() {
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.b2m, .b2c'); if (!b) return; const t = B2by(b.dataset.b2); if (!t) return;
+    if (popFrom === b) { closePop(); return; }
+    const L = {todo: 'Non ancora affrontato', doing: 'In corso', sure: 'Sicura'};
+    openPop(`<p class="meta">Struttura B2 · ${B2G[t.g]}</p><p class="pw" id="popw">${esc(t.t)}</p><p class="pd">${esc(t.d)}</p><p class="it">«${esc(t.ex)}»</p><p class="note" style="margin:6px 0 0">${L[b2status(t.id)]}</p><div class="row" style="margin-bottom:0"><a class="btn p" href="#programma/${t.id}">Apri nel programma</a></div>`, b);
+  });
+}
+
+/* ---------- Grammatica: theory and exercises that make you think ---------- */
+const norm = s => String(s || '').toLowerCase().replace(/[’`´]/g, "'").replace(/[.!?;:,«»"“”()]/g, '').replace(/\s+/g, ' ').trim();
+const noAcc = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '');
+function exHTML(x, k) {
+  const head = `<p class="qh"><span>${esc(x.label || {coniuga: 'Coniuga', trasforma: 'Trasforma', scegli: 'Scegli', tocca: 'Tocca a te'}[x.type] || '')}</span><span>${b2mark(x.q)}</span></p>`;
+  if (x.type === 'scegli') return `<div class="qz gx" data-k="${k}">${head}<div class="opts">${x.opts.map((o, j) => `<button type="button" data-o="${j}"><span class="l">${'abcd'[j]}</span><span>${esc(o)}</span></button>`).join('')}</div><p class="r" aria-live="polite"></p></div>`;
+  if (x.type === 'tocca') return `<div class="qz gx" data-k="${k}">${head}<div class="gxb"><textarea aria-label="La tua risposta" placeholder="Scrivi qui, con frasi tue…">${esc(x._saved || '')}</textarea><div class="row" style="margin:8px 0 0"><button type="button" class="btn p sm" data-a="send">Salva, correggi domattina</button></div></div><p class="r" aria-live="polite"></p></div>`;
+  return `<div class="qz gx" data-k="${k}">${head}<div class="gxb"><input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="La tua risposta" placeholder="${x.type === 'trasforma' ? 'Riscrivi la frase…' : 'La forma giusta…'}"><div class="row" style="margin:8px 0 0"><button type="button" class="btn p sm" data-a="check">Controlla</button><button type="button" class="btn sm" data-a="show">Mostra soluzione</button></div></div><p class="r" aria-live="polite"></p></div>`;
+}
+// Render a set of exercises; onFirst(ok) is called once per exercise, at the first answer
+function exercises(el, list, topic, onAll) {
+  const seen = {};
+  el.innerHTML = list.map((x, i) => exHTML(x, i)).join('');
+  const total = list.filter(x => x.type !== 'tocca').length;
+  const first = (i, ok) => { if (seen[i] !== undefined) return; seen[i] = ok; b2answer(list[i].b2 || topic, ok, total); if (Object.keys(seen).length >= total && onAll) onAll(); };
+  el.onclick = e => {
+    const box = e.target.closest('.gx'); if (!box) return; const i = +box.dataset.k, x = list[i], r = box.querySelector('.r');
+    const o = e.target.closest('button[data-o]');
+    if (o && !o.disabled) {
+      const ok = +o.dataset.o === x.correct, all = [...box.querySelectorAll('button[data-o]')];
+      all.forEach((b, j) => { b.disabled = true; if (j === x.correct) b.classList.add('ok'); }); if (!ok) o.classList.add('no');
+      r.className = 'r ' + (ok ? 'okc' : 'noc'); r.textContent = (ok ? 'Giusto! ' : 'Non proprio. ') + (x.why || ''); first(i, ok); return;
+    }
+    const a = e.target.closest('button[data-a]'); if (!a) return;
+    if (a.dataset.a === 'send') {
+      const v = box.querySelector('textarea').value.trim(); if (!v) { r.className = 'r noc'; r.textContent = 'Scrivi prima qualcosa.'; return; }
+      const d = st.diary[isoToday()] ||= {}; d.gram = (d.gram || []).filter(g => g.prompt !== x.q); d.gram.push({topic: x.b2 || topic, prompt: b2plain(x.q), text: v}); d.pending = true;
+      b2touch(x.b2 || topic); r.className = 'r okc'; r.textContent = saved('Salvato nel diario di oggi: domattina trovi la correzione lì.'); return;
+    }
+    const inp = box.querySelector('input'), v = norm(inp.value), ans = (x.ans || []).map(norm);
+    if (a.dataset.a === 'show') { r.className = 'r'; r.innerHTML = `Soluzione: <b>${esc((x.ans || [])[0] || '')}</b>${x.model ? `<br>${esc(x.model)}` : ''}${x.why ? `<br>${esc(x.why)}` : ''}`; first(i, false); return; }
+    if (!v) { inp.focus(); return; }
+    const ok = ans.includes(v), close = !ok && ans.map(noAcc).includes(noAcc(v));
+    if (ok || close) { inp.disabled = true; box.querySelectorAll('button[data-a]').forEach(b => b.disabled = true); r.className = 'r okc'; r.textContent = (close ? 'Giusto, ma occhio agli accenti: ' + x.ans[ans.map(noAcc).indexOf(noAcc(v))] + '. ' : 'Giusto! ') + (x.why || ''); first(i, true); }
+    else { r.className = 'r noc'; r.textContent = 'Non ancora. Rileggi la regola e riprova, oppure guarda la soluzione.'; first(i, false); }
+  };
+  el.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.matches('.gx input')) e.target.closest('.gx').querySelector('[data-a="check"]').click(); });
+}
+function theory(G) {
+  let h = '';
+  (G.theory || []).forEach(t => { h += `<div class="box"><h3>${esc(t[0])}</h3><p class="serif th">${em(t[1])}</p></div>`; });
+  if (G.forms && G.forms.rows) h += `<div class="box"><h3>${esc(G.forms.cap || 'Le forme')}</h3><div class="tbl"><table><thead><tr>${G.forms.head.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${G.forms.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+  if ((G.traps || []).length) h += `<div class="box warm"><h3>Trappole</h3><ul class="why-list">${G.traps.map(t => `<li><span class="corr" style="font-size:18px;line-height:1.5"><del>${esc(t[0])}</del> <ins>${esc(t[1])}</ins></span><br>${esc(t[2] || '')}</li>`).join('')}</ul></div>`;
+  return h;
+}
+function review() {
+  const due = b2Due().filter(t => t.id !== P.grammar.b2), R = P.review || [];
+  if (!due.length && !R.length) { $('#grev').innerHTML = '<p class="note">Niente da ripassare oggi. Gli argomenti che hai già fatto tornano da soli, sempre più di rado.</p>'; return; }
+  const ids = [...new Set([...R.map(r => r.b2), ...due.map(t => t.id)])];
+  $('#grev').innerHTML = ids.map(id => { const t = B2by(id); return t ? `<details class="rev"><summary><span>${esc(t.t)} <span class="meta" style="display:block;font-weight:400">${esc(t.d)}</span></span></summary><div id="rv-${id}"></div></details>` : ''; }).join('');
+  ids.forEach(id => {
+    const r = R.find(x => x.b2 === id), el = $('#rv-' + id); if (!el) return;
+    if (r && (r.exercises || []).length) { const w = document.createElement('div'); el.append(w); if (r.why) el.insertAdjacentHTML('afterbegin', `<p class="note" style="margin:0">${esc(r.why)}</p>`); exercises(w, r.exercises, id); }
+    else el.innerHTML = `<p class="note">Esempio: <span class="serif">${esc(B2by(id).ex)}</span>. Gli esercizi nuovi su questo arrivano nel pacchetto di domani. Intanto prova a usarlo nel diario di oggi.</p>`;
+  });
 }
 function lessons() {
   const G = P.grammar;
@@ -240,9 +491,9 @@ function initGrammar() {
     p.innerHTML = 'Verificata su: ' + src.map(s => `<a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a>`).join(', ');
     $('#gwhy').after(p);
   }
-  $('#gparts').innerHTML = G.parts.map((p, i) => {
+  $('#gparts').innerHTML = (G.parts || []).map((p, i) => {
     const k = G.id + ':' + i, on = st.gk.includes(k);
-    return `<div class="box${on ? ' known' : ''}" data-gk="${esc(k)}"><div class="bh"><h3>${esc(p.h)} <span class="meta" lang="en">${esc(p.gloss)}</span></h3><button type="button" class="btn sm" aria-pressed="${on}">${on ? 'Segnata come nota' : 'Lo sapevo già'}</button></div><ul class="ex">${p.ex.map(x => `<li><span class="it">${esc(x[0])}</span>${x[1] ? `<span class="en" lang="en">${esc(x[1])}</span>` : ''}</li>`).join('')}</ul></div>`;
+    return `<div class="box${on ? ' known' : ''}" data-gk="${esc(k)}"><div class="bh"><h3>${esc(p.h)} <span class="meta" lang="en">${esc(p.gloss)}</span></h3><button type="button" class="btn sm" aria-pressed="${on}">${on ? 'Segnata come nota' : 'Lo sapevo già'}</button></div><ul class="ex">${p.ex.map(x => `<li><span class="it">${b2mark(x[0])}</span>${x[1] ? `<span class="en" lang="en">${esc(x[1])}</span>` : ''}</li>`).join('')}</ul></div>`;
   }).join('');
   $('#gparts').addEventListener('click', e => {
     const b = e.target.closest('.bh button'); if (!b) return; const box = b.closest('.box'), k = box.dataset.gk, on = b.getAttribute('aria-pressed') !== 'true';
@@ -250,24 +501,27 @@ function initGrammar() {
     st.gk = st.gk.filter(x => x !== k); if (on) st.gk.push(k); save();
   });
   $('#gknown').onclick = () => {
-    G.parts.forEach((_, i) => { const k = G.id + ':' + i; if (!st.gk.includes(k)) st.gk.push(k); });
-    st.lk[G.id] = true; doneTask('grammatica'); save();
+    (G.parts || []).forEach((_, i) => { const k = G.id + ':' + i; if (!st.gk.includes(k)) st.gk.push(k); });
+    st.lk[G.id] = true; if (G.b2) setB2(G.b2, 'sure'); doneTask('grammatica'); save();
     $$('#gparts .box').forEach(b => { b.classList.add('known'); const x = b.querySelector('.bh button'); press(x, true); x.textContent = 'Segnata come nota'; });
-    $('#gknown').disabled = true; $('#gkmsg').textContent = 'Lezione segnata come nota. Domani te ne do una più avanzata su questo tema.';
+    const r = G.b2 && b2rec(G.b2);
+    $('#gknown').disabled = true; $('#gkmsg').textContent = 'Segnata come sicura. ' + (r ? `Non sparisce: torna il ${fmtShort(r.due)}, in un'altra forma.` : 'Domani te ne do una più avanzata.');
   };
   if (st.lk[G.id]) $('#gknown').disabled = true;
-  $('#bprompt').textContent = G.build.prompt;
-  $('#pool').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; built.push(+b.dataset.i); bld(); ($('#pool button') || $('#breset')).focus(); });
-  $('#slot').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; built.splice(+b.dataset.k, 1); bld(); });
-  $('#breset').onclick = () => { built = []; bld(); };
+  if (G.b2 && B2by(G.b2)) $('#gtopic').innerHTML = 'Argomento del programma: ' + b2chip(G.b2);
+  $('#gtheory').innerHTML = theory(G);
+  $('#gparts').previousElementSibling.hidden = !(G.parts || []).length;
+  const EX = G.exercises || [];
+  $('#gexh').hidden = !EX.length;
+  exercises($('#gex'), EX, G.b2, () => { doneTask('grammatica'); cheer('Esercizi finiti! Il prossimo ripasso lo fisso io.'); });
   $('#lessons').addEventListener('click', e => { const b = e.target.closest('[data-lk]'); if (!b) return; const k = b.dataset.lk; st.lk[k] = !st.lk[k]; save(); lessons(); $(`[data-lk="${k}"]`)?.focus(); });
-  bld(); lessons();
+  b2prog(); review(); lessons(); initProgram();
 }
 
 /* ---------- Kevin ---------- */
 let ki = 0;
-const phr = p => `<li><span class="it">${esc(p[0])}</span>${p[1] ? `<span class="en" lang="en">${esc(p[1])}</span>` : ''}</li>`;
-function kv() { const k = P.kevin.prompts[ki]; $('#kq').textContent = k.q; $('#kwhy').textContent = k.why || ''; $('#kph').innerHTML = k.phrases.map(phr).join(''); $('#kfu').innerHTML = k.followups.map(p => phr([p])).join(''); }
+const phr = p => `<li><span class="it">${b2mark(p[0])}</span>${p[1] ? `<span class="en" lang="en">${esc(p[1])}</span>` : ''}</li>`;
+function kv() { const k = P.kevin.prompts[ki]; $('#kq').innerHTML = b2mark(k.q); $('#kwhy').textContent = k.why || ''; $('#kph').innerHTML = k.phrases.map(phr).join(''); $('#kfu').innerHTML = k.followups.map(p => phr([p])).join(''); }
 function topics() { $('#topics').innerHTML = st.topics.map((t, i) => `<span class="chip xchip"><button type="button" data-ti="${i}">${esc(t)}</button><button type="button" class="x" data-tx="${i}" aria-label="Togli ${esc(t)}">×</button></span>`).join(''); }
 function initKevin() {
   $('#roast').innerHTML = (P.kevin.roast || []).map(phr).join('');
@@ -288,13 +542,13 @@ function initKevin() {
 
 /* ---------- Ad alta voce ---------- */
 let vi = 0, vt = null;
-function vq() { const q = P.voice.questions[vi]; $('#vq').textContent = q[0]; $('#vuse').textContent = q[1]; clearInterval(vt); $('#vt').textContent = '0:30'; $('#vgo').textContent = 'Avvia 30 secondi'; }
+function vq() { const q = P.voice.questions[vi]; $('#vq').innerHTML = b2mark(q[0]); $('#vuse').textContent = q[1]; clearInterval(vt); $('#vt').textContent = '0:30'; $('#vgo').textContent = 'Avvia 30 secondi'; }
 function initVoice() {
   const SH = P.voice.shadow, canSay = 'speechSynthesis' in window;
-  $('#shadow').innerHTML = SH.map((s, i) => `<li><span class="it">${esc(s)}</span><span class="row" style="margin:0">${canSay ? `<button type="button" class="btn sm" data-say="${i}">Ascolta</button>` : ''}<button type="button" class="btn sm" data-rep aria-pressed="false">Ripetuta</button></span></li>`).join('');
+  $('#shadow').innerHTML = SH.map((s, i) => `<li><span class="it">${b2mark(s)}</span><span class="row" style="margin:0">${canSay ? `<button type="button" class="btn sm" data-say="${i}">Ascolta</button>` : ''}<button type="button" class="btn sm" data-rep aria-pressed="false">Ripetuta</button></span></li>`).join('');
   $('#shadow').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
-    if (b.dataset.say) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(SH[+b.dataset.say]); u.lang = 'it-IT'; u.rate = .95; speechSynthesis.speak(u); } catch (err) { cheer('Audio non disponibile qui.'); } }
+    if (b.dataset.say) { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(b2plain(SH[+b.dataset.say])); u.lang = 'it-IT'; u.rate = .95; speechSynthesis.speak(u); } catch (err) { cheer('Audio non disponibile qui.'); } }
     else { const on = b.getAttribute('aria-pressed') !== 'true'; press(b, on); b.textContent = on ? 'Ripetuta ✓' : 'Ripetuta'; }
   });
   $('#vgo').onclick = () => {
@@ -308,7 +562,7 @@ function initVoice() {
 /* ---------- Coraggio ---------- */
 function initCourage() {
   $('#miss').innerHTML = P.missions.map((m, i) => { const on = !!st.missions[m[0]];
-    return `<details${i ? '' : ' open'}><summary>${esc(m[0])}</summary><p>${esc(m[1])}</p><ul class="ex">${m[2].map(x => `<li><span class="it">${esc(x)}</span></li>`).join('')}</ul><div class="row" style="margin-bottom:0"><button type="button" class="btn sm" data-m="${esc(m[0])}" aria-pressed="${on}">${on ? 'Fatto ✓' : 'L\'ho fatto'}</button></div></details>`; }).join('');
+    return `<details${i ? '' : ' open'}><summary>${esc(m[0])}</summary><p>${esc(m[1])}</p><ul class="ex">${m[2].map(x => `<li><span class="it">${b2mark(x)}</span></li>`).join('')}</ul><div class="row" style="margin-bottom:0"><button type="button" class="btn sm" data-m="${esc(m[0])}" aria-pressed="${on}">${on ? 'Fatto ✓' : 'L\'ho fatto'}</button></div></details>`; }).join('');
   $('#miss').addEventListener('click', e => {
     const b = e.target.closest('[data-m]'); if (!b) return; const on = b.getAttribute('aria-pressed') !== 'true';
     press(b, on); b.textContent = on ? 'Fatto ✓' : 'L\'ho fatto'; st.missions[b.dataset.m] = on; save();
@@ -317,8 +571,99 @@ function initCourage() {
 }
 
 /* ---------- Diario ---------- */
-function plans() { $('#plans').innerHTML = st.plans.map((p, i) => `<li><b>${esc(p[0])}</b><span>${esc(p[1])}</span><button type="button" class="btn sm" data-px="${i}" aria-label="Togli: ${esc(p[1])}">Togli</button></li>`).join(''); }
+/* ---------- Diario: cards, one page per day, calendar ---------- */
+const firstLine = s => { s = String(s || '').trim().split(/\n|(?<=[.!?])\s/)[0]; return s.length > 70 ? s.slice(0, 68) + '…' : s; };
+let diaryAll = false;
+function diaryCards() {
+  const today = isoToday(), ks = Object.keys(st.diary).filter(k => st.diary[k].journal || st.diary[k].checkin).sort().reverse();
+  const list = diaryAll ? ks : ks.slice(0, 6);
+  $('#dcards').innerHTML = ks.length ? list.map(k => {
+    const e = st.diary[k], lab = k === today && !e.correction ? 'Oggi, in corso' : e.correction ? 'Corretto ✓' : e.journal ? 'In attesa di correzione' : 'Solo check-in';
+    return mcard({d: cap(dLabel(k, {weekday: 'short', day: 'numeric', month: 'short'})), title: firstLine(e.journal) || firstLine(e.checkin), href: '#giorno/' + k,
+      xh: esc((e.mood || []).join(' · ')), lab, cls: e.correction ? '' : 'pend'});
+  }).join('') : '<li class="note" style="grid-column:1/-1">Ancora niente. Il tuo primo diario apparirà qui, con la correzione il mattino dopo.</li>';
+  $('#dmore').hidden = ks.length <= 6; $('#dmore').textContent = diaryAll ? 'Mostra meno' : `Mostra tutti (${ks.length})`;
+}
+function showDay(k) {
+  if (!/^\d{4}-\d\d-\d\d$/.test(k || '')) k = isoToday();
+  const e = st.diary[k] || {}, C = e.correction, today = k === isoToday();
+  $('#gdate').textContent = cap(dLabel(k));
+  $('#gdmeta').textContent = (e.mood || []).join(' · ') || (today ? 'Oggi' : '');
+  let h = '';
+  if (e.checkin) h += `<div class="box"><h3>Check-in</h3><p class="serif dtext">${esc(e.checkin)}</p></div>`;
+  if (e.journal) h += `<div class="box"><h3>Il tuo diario${e.jrv ? ' <span class="meta">(dettato a voce)</span>' : ''}</h3><p class="serif dtext">${esc(e.journal)}</p></div>`;
+  if (!e.checkin && !e.journal) h += `<p class="note">Niente di scritto in questo giorno.${today ? ' <a href="#diario">Scrivi il diario di oggi</a>.' : ''}</p>`;
+  if (C) {
+    h += `<h2>Correzione</h2><div class="box"><p class="corr">${corr(C.text || '')}</p><ul class="why-list">${(C.why || []).map(w => `<li><b>${esc(w[0])}</b>: ${esc(w[1])}</li>`).join('')}</ul></div>`;
+    if ((C.try || []).length) h += `<h2>Prova a dirlo così</h2><p class="note">Costruzioni B2 che potevi usare. Rileggile ad alta voce, poi riscrivi una frase qui sotto.</p><div class="box"><ul class="ex">${C.try.map(t => `<li><span class="it">${b2mark(t[0])}</span><span class="en">${esc(t[1] || '')}</span>${t[2] ? ` ${b2chip(t[2])}` : ''}</li>`).join('')}</ul></div>`;
+    if ((C.gram || []).length) h += `<h2>I tuoi esercizi di grammatica</h2><div class="box"><ul class="ex">${C.gram.map(g => `<li><span class="corr" style="font-size:18px">${corr(g[0])}</span><span class="en">${esc(g[1] || '')}</span></li>`).join('')}</ul></div>`;
+    if (C.rewrite) h += `<h2>La tua riscrittura, corretta</h2><div class="box"><p class="corr">${corr(C.rewrite)}</p></div>`;
+  } else if (e.journal || e.checkin) {
+    h += `<div class="box warm"><h3>Correzione in arrivo</h3><p style="margin:0">La trovi qui domattina. Prima di dormire: Impostazioni → «Copia i miei dati» e incollali nel progetto Claude.</p></div>`;
+  }
+  const G = (e.gram || []).filter(g => !(C && (C.gram || []).length));
+  if (G.length) h += `<h2>Frasi scritte negli esercizi</h2><div class="box"><ul class="ex">${G.map(g => `<li><span class="it">${esc(g.text)}</span><span class="en">${esc(g.prompt || '')}</span></li>`).join('')}</ul><p class="note" style="margin:8px 0 0">La correzione arriva domattina.</p></div>`;
+  if (e.journal) h += `<h2>Riscrivi</h2><label class="f" for="rwt">Riscrivi una o due frasi usando le costruzioni nuove</label><textarea id="rwt" data-day="${k}">${esc(e.rewrite || '')}</textarea><div class="row"><button type="button" class="btn p" id="rwsave">Salva riscrittura</button><span class="ok-msg" id="rwmsg" role="status" style="margin:0"></span></div>`;
+  $('#gbody').innerHTML = h;
+}
+function initDayPage() {
+  $('#gbody').addEventListener('click', e => {
+    if (e.target.id !== 'rwsave') return; const t = $('#rwt'), k = t.dataset.day, v = t.value.trim(); if (!v) { $('#rwmsg').textContent = 'Scrivi prima una frase.'; return; }
+    const x = st.diary[k]; x.rewrite = v; x.pending = true; $('#rwmsg').textContent = saved('Salvata. Te la correggo domattina.');
+  });
+}
+
+let calOff = 0, calSel = '';
+const plansOn = k => st.plans.map((p, i) => [p, i]).filter(([p]) => p.d === k);
+function cal() {
+  const today = isoToday(), b = new Date(today + 'T12:00:00'); b.setDate(1); b.setMonth(b.getMonth() + calOff);
+  const y = b.getFullYear(), m = b.getMonth(), lead = (new Date(y, m, 1).getDay() + 6) % 7, n = new Date(y, m + 1, 0).getDate();
+  $('#calm').textContent = cap(b.toLocaleDateString('it-IT', {month: 'long', year: 'numeric'}));
+  let h = ['L', 'M', 'M', 'G', 'V', 'S', 'D'].map(x => `<span class="cw" aria-hidden="true">${x}</span>`).join('') + '<span></span>'.repeat(lead);
+  for (let i = 1; i <= n; i++) {
+    const k = iso(new Date(y, m, i, 12)), e = st.diary[k] || {}, pl = plansOn(k).length, wrote = !!(e.journal || e.checkin), did = (e.tasksDone || []).length || st.days.includes(k);
+    const lab = [dLabel(k, {day: 'numeric', month: 'long'}), wrote && 'diario', did && 'attività fatte', pl && (pl === 1 ? '1 piano' : pl + ' piani')].filter(Boolean).join(', ');
+    h += `<button type="button" class="cd${k === today ? ' td' : ''}${k < today ? ' past' : ''}" data-d="${k}" aria-pressed="${k === calSel}" aria-label="${esc(lab)}"><span>${i}</span><i aria-hidden="true">${wrote ? '<b class="dj"></b>' : ''}${did ? '<b class="dt"></b>' : ''}${pl ? '<b class="dp"></b>' : ''}</i></button>`;
+  }
+  $('#calg').innerHTML = h;
+}
+function dayPanel(k) {
+  calSel = k; cal();
+  const today = isoToday(), e = st.diary[k], pl = plansOn(k);
+  let h = `<h3>${cap(dLabel(k))}</h3>`;
+  if (k <= today) {
+    if (e && (e.journal || e.checkin)) h += `<p class="serif" style="margin:8px 0">${esc(firstLine(e.journal) || firstLine(e.checkin))}</p><p class="meta">${(e.tasksDone || []).length} attività fatte${e.correction ? ' · corretto ✓' : ''}</p><div class="row"><a class="btn sm" href="#giorno/${k}">Apri il diario di questo giorno</a></div>`;
+    else if (k < today) h += '<p class="note" style="margin:8px 0">Niente di scritto questo giorno.</p>';
+  }
+  h += `<ul class="plist">${pl.map(([p, i]) => `<li data-pi="${i}"><span>${esc(p.t)}</span><span class="row" style="margin:0"><button type="button" class="btn sm" data-pe="${i}">Modifica</button><button type="button" class="btn sm" data-px="${i}" aria-label="Togli: ${esc(p.t)}">Togli</button></span></li>`).join('')}</ul>`;
+  h += `<form class="form" id="dpform"><input type="text" id="dpnew" placeholder="${k < today ? 'Cosa è successo? (es. cena da amici)' : 'es. aperitivo con i colleghi'}" aria-label="Nuovo piano per questo giorno"><button class="btn" type="submit">Aggiungi</button></form>`;
+  $('#calday').innerHTML = h; $('#calday').hidden = false;
+}
+function initCal() {
+  $('#calprev').onclick = () => { calOff--; cal(); };
+  $('#calnext').onclick = () => { calOff++; cal(); };
+  $('#caltoday').onclick = () => { calOff = 0; dayPanel(isoToday()); };
+  $('#calg').addEventListener('click', e => { const b = e.target.closest('[data-d]'); if (b) dayPanel(b.dataset.d); });
+  $('#calday').addEventListener('submit', e => {
+    e.preventDefault();
+    if (e.target.id === 'dpform') { const v = $('#dpnew').value.trim(); if (!v) return; st.plans.push({d: calSel, t: v}); save(); dayPanel(calSel); cheer('Aggiunto al calendario.'); $('#dpnew').focus(); }
+    if (e.target.matches('[data-pf]')) { const i = +e.target.dataset.pf, v = e.target.querySelector('input').value.trim(); if (v) st.plans[i].t = v; else st.plans.splice(i, 1); save(); dayPanel(calSel); }
+  });
+  $('#calday').addEventListener('click', e => {
+    const x = e.target.closest('[data-px]'), ed = e.target.closest('[data-pe]');
+    if (x) { st.plans.splice(+x.dataset.px, 1); save(); dayPanel(calSel); }
+    if (ed) { const i = +ed.dataset.pe, li = ed.closest('li'); li.innerHTML = `<form class="form" data-pf="${i}" style="margin:0;width:100%"><input type="text" value="${esc(st.plans[i].t)}" aria-label="Modifica piano"><button class="btn sm p" type="submit">Salva</button></form>`; li.querySelector('input').focus(); }
+  });
+  cal(); dayPanel(isoToday());
+}
+// Suggest a grammar topic to use in today's diary (one that is due for review, or today's lesson)
+function diaryHint() {
+  const due = b2Due()[0] || (P.grammar.b2 && B2.find(t => t.id === P.grammar.b2));
+  $('#jhint').innerHTML = due ? `Sfida di oggi: usa almeno una volta ${b2chip(due.id)} ${due.ex ? `(es. <span class="serif">${esc(due.ex)}</span>)` : ''}` : '';
+}
 function initDiary() {
+  initCal(); initDayPage(); diaryHint();
+  $('#dmore').onclick = () => { diaryAll = !diaryAll; diaryCards(); };
   $$('#mood button').forEach(b => press(b, st.mood.includes(b.textContent)));
   $('#mood').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return; const on = b.getAttribute('aria-pressed') !== 'true'; press(b, on);
@@ -327,21 +672,18 @@ function initDiary() {
   $('#ci').value = st.ci || ''; $('#jr').value = st.jr || '';
   $('#ci').addEventListener('input', () => { st.ci = $('#ci').value; save(); });
   $('#jr').addEventListener('input', () => { st.jr = $('#jr').value; save(); });
-  $('#cisave').onclick = () => { const v = $('#ci').value.trim(); if (!v) { $('#cimsg').textContent = 'Scrivi prima una frase, anche corta.'; $('#ci').focus(); return; } st.ci = v; save(); doneTask('ci'); $('#cimsg').textContent = 'Check-in salvato. Lo uso per il pacchetto di domani.'; };
-  $('#jsave').onclick = () => { const v = $('#jr').value.trim(); if (!v) { $('#jmsg').textContent = 'Scrivi prima qualche frase.'; $('#jr').focus(); return; } st.jr = v; save(); doneTask('jr'); $('#jmsg').textContent = 'Diario salvato. La correzione arriva domattina.'; };
+  $('#ci').addEventListener('change', diaryCards); $('#jr').addEventListener('change', diaryCards);
+  $('#cisave').onclick = () => { const v = $('#ci').value.trim(); if (!v) { $('#cimsg').textContent = 'Scrivi prima una frase, anche corta.'; $('#ci').focus(); return; } st.ci = v; doneTask('ci'); $('#cimsg').textContent = saved('Check-in salvato. Lo uso per il pacchetto di domani.'); diaryCards(); cal(); };
+  $('#jsave').onclick = () => { const v = $('#jr').value.trim(); if (!v) { $('#jmsg').textContent = 'Scrivi prima qualche frase.'; $('#jr').focus(); return; } st.jr = v; doneTask('jr'); $('#jmsg').textContent = saved('Diario salvato. Lo trovi in «Il mio diario»; la correzione arriva domattina.'); diaryCards(); cal(); };
   $('#jcopy').onclick = async () => {
     const v = $('#jr').value.trim(); if (!v) { $('#jmsg').textContent = 'Scrivi prima qualche frase.'; $('#jr').focus(); return; }
-    st.jr = v; save(); doneTask('jr');
+    st.jr = v; save(); doneTask('jr'); diaryCards();
     const txt = 'Sono una ragazza serba di 27 anni, livello B2 di italiano, vivo a Torino con il mio ragazzo italiano Kevin. Correggi il mio diario come farebbe un\'amica italiana: 1) riscrivi il testo corretto e naturale, mantenendo il mio stile; 2) spiega in breve ogni errore; 3) suggerisci 2 espressioni che un italiano userebbe al posto delle mie. Ecco il testo:\n\n' + v;
     copyText(txt, $('#jfall'), $('#jmsg'), 'Copiato per Claude. Ora incollalo nell\'app Claude.');
   };
-  $('#pform').addEventListener('submit', e => { e.preventDefault(); const v = $('#pnew').value.trim(); if (!v) return; const m = v.match(/^(\S{2,4})\s*[:·.-]\s*(.+)$/); st.plans.push(m ? [m[1], m[2]] : ['Presto', v]); $('#pnew').value = ''; save(); plans(); cheer('Piano aggiunto.'); });
-  $('#plans').addEventListener('click', e => { const b = e.target.closest('[data-px]'); if (!b) return; st.plans.splice(+b.dataset.px, 1); save(); plans(); });
   $('#story').innerHTML = (P.story || []).map(s => mcard({d: s[0], title: s[1], xh: em(s[2]), lab: s[3], img: s[4]})).join('');
-  const C = P.correction;
-  $('#corrbox').previousElementSibling.hidden = $('#corrbox').hidden = !C;
-  if (C) { $('#corr').innerHTML = corr(C.text); $('#corrwhy').innerHTML = (C.why || []).map(w => `<li><b>${esc(w[0])}</b>: ${esc(w[1])}</li>`).join(''); }
-  plans();
+  $('#story').previousElementSibling.hidden = $('#story').previousElementSibling.previousElementSibling.hidden = !(P.story || []).length;
+  diaryCards();
   dictation();
 }
 /* Dictation: speech-to-text into the diary (nothing is recorded or stored as audio) */
@@ -405,9 +747,27 @@ function mywords() {
   $('#mywords').innerHTML = st.mine.length ? st.mine.map((w, i) => `<span class="chip xchip"><span>${esc(w[0])} <span class="k" lang="en">${esc(w[1])}</span></span><button type="button" class="x" data-wx="${i}" aria-label="Togli ${esc(w[0])}">×</button></span>`).join('')
     : '<p class="note" style="margin:0">Ancora nessuna. Tocca una parola evidenziata in un articolo e premi «Aggiungi alle mie parole».</p>';
 }
+// Errors come back on a spaced schedule (per error type): wrong → tomorrow, right → 3, 7, 16, 35 days
+const DINT = [1, 3, 7, 16, 35];
+const drillKey = q => q[4] || q[0];
+function drill(all) {
+  const t = isoToday(), D = P.errors.drill || [];
+  const due = all ? D : D.filter(q => { const r = st.drill[drillKey(q)]; return !r || r.due <= t || r.last === t; });
+  if (!due.length) {
+    const nx = D.map(q => st.drill[drillKey(q)]?.due).filter(Boolean).sort()[0];
+    $('#drill').innerHTML = `<div class="box"><p style="margin:0 0 10px">Oggi niente esercizi sugli errori: li stai ricordando bene.${nx ? ` Il prossimo torna il ${fmtShort(nx)}.` : ''}</p><button type="button" class="btn sm" id="drillall">Falli comunque</button></div>`;
+    $('#drillall').onclick = () => drill(true); return;
+  }
+  quiz($('#drill'), due, 'reveal', (i, ok) => {
+    const r = st.drill[drillKey(due[i])] ||= {box: 0, r: 0, w: 0};
+    if (r.last === t && !all) return; // first answer of the day counts
+    r.last = t; r.box = ok ? Math.min(r.box + 1, DINT.length - 1) : 0; r.due = addDays(t, ok ? DINT[r.box] : 1); ok ? r.r++ : r.w++; save();
+  });
+  $('#drillnote').textContent = all ? 'Tutti gli esercizi di oggi, anche quelli non in scadenza.' : `${due.length} da ripassare oggi. Se sbagli torna domani, se indovini torna sempre più tardi.`;
+}
 function initWords() {
   bars($('#errbars'), P.errors.bars, n => n + '×');
-  quiz($('#drill'), P.errors.drill, 'reveal');
+  drill(false);
   D = P.phrases.filter(p => !st.pk.includes(p[1]));
   $('#card').onclick = () => { if (!D.length) return; flip = !flip; card(); if (flip) $('#grade [data-g="2"]').focus(); };
   $$('[data-g]').forEach(b => b.onclick = () => {
@@ -434,10 +794,45 @@ function srcs() { $('#srcs').innerHTML = st.srcs.map((s, i) => `<span class="chi
 function seg(id, val) { $$('#' + id + ' button').forEach(b => press(b, b.dataset.v === val)); }
 const TM = {'15': '15 minuti', '30': '30 minuti', '60': 'un\'ora o più'};
 function exportData() {
-  return {app: 'la-mia-vita-in-italiano', exported: new Date().toISOString(), pack: P.date, today: dayData(), previousDays: st.hist,
-    profile: {me: st.me, topics: st.topics, plans: st.plans, learnedRemoved: st.lx, sources: st.srcs, dailyTime: st.time || '60'},
+  syncDay(); const t = isoToday(), D = st.diary;
+  const entry = k => ({date: k, checkin: D[k].checkin || '', journal: D[k].journal || '', journalSpoken: !!D[k].jrv, mood: D[k].mood || [], notes: D[k].notes || [],
+    missions: D[k].missions || [], tasksDone: D[k].tasksDone || [], grammarWriting: D[k].gram || [], rewrite: D[k].rewrite || ''});
+  const keys = Object.keys(D).sort().reverse();
+  return {app: 'la-mia-vita-in-italiano', version: 7, exported: new Date().toISOString(), pack: P.date, today: dayData(),
+    toCorrect: keys.filter(k => D[k].pending && (D[k].journal || D[k].checkin || (D[k].gram || []).length || D[k].rewrite)).map(entry),
+    previousDays: keys.filter(k => k >= addDays(t, -14)).map(entry),
+    articleVotes: st.likes,
+    unknownWords: st.unknown.filter(u => u.date >= addDays(t, -14)),
+    b2: {review: Object.fromEntries(Object.entries(st.b2).map(([k, r]) => [k, {seen: r.seen, last: r.last, due: r.due, level: r.lvl, right: r.r, wrong: r.w, sure: !!r.sure}])),
+      dueToday: b2Due().map(x => x.id), notStarted: B2.filter(x => !st.b2[x.id]).map(x => x.id)},
+    errorSchedule: st.drill,
+    calendar: st.plans.filter(p => p.d >= addDays(t, -7)).sort((a, b) => a.d < b.d ? -1 : 1).map(p => ({date: p.d, text: p.t})),
+    profile: {me: st.me, topics: st.topics, learnedRemoved: st.lx, sources: st.srcs, dailyTime: st.time || '60'},
     known: {words: st.known, phrases: st.pk, grammarParts: st.gk, lessons: Object.keys(st.lk).filter(k => st.lk[k])},
     savedWords: st.mine};
+}
+async function persistInfo() {
+  const el = $('#persist'); let txt = '';
+  try { if (navigator.storage && navigator.storage.persist) { const ok = (await navigator.storage.persisted()) || (await navigator.storage.persist()); txt = ok ? 'Memoria protetta: il browser non cancella i tuoi dati da solo.' : 'Il browser non ha concesso la memoria protetta: scarica un backup ogni tanto.'; } } catch (e) {}
+  el.textContent = (saveOk ? 'Salvataggio attivo. ' : 'Il salvataggio NON funziona qui. ') + txt;
+}
+function backup() {
+  syncDay();
+  const blob = new Blob([JSON.stringify({app: 'la-mia-vita-in-italiano-backup', version: 7, saved: new Date().toISOString(), st}, null, 1)], {type: 'application/json'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `italiano-backup-${isoToday()}.json`;
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  st.lastBackup = isoToday(); save(); $('#bkmsg').textContent = 'Backup scaricato. Tienilo in File o su Drive.';
+}
+function restore(file) {
+  const r = new FileReader();
+  r.onload = () => {
+    let b; try { b = JSON.parse(r.result); } catch (e) { $('#bkmsg').textContent = 'Questo file non è un backup valido.'; return; }
+    if (!b || b.app !== 'la-mia-vita-in-italiano-backup' || !b.st) { $('#bkmsg').textContent = 'Questo file non è un backup dell\'app.'; return; }
+    const n = Object.keys(b.st.diary || {}).length;
+    if (!confirm(`Ripristinare il backup del ${new Date(b.saved).toLocaleDateString('it-IT')} (${n} giorni di diario)? Quello che c'è ora su questo dispositivo viene sostituito.`)) return;
+    try { localStorage.setItem('mvi', JSON.stringify(b.st)); location.reload(); } catch (e) { $('#bkmsg').textContent = 'Non riesco a salvare qui: il browser blocca la memoria.'; }
+  };
+  r.readAsText(file);
 }
 function initSettings() {
   me(); learned(); srcs();
@@ -468,6 +863,8 @@ function initSettings() {
       for (const k of await caches.keys()) if (k !== 'mvi-packs') await caches.delete(k); } catch (e) {}
     location.reload();
   };
+  $('#bkdown').onclick = backup;
+  $('#bkfile').onchange = e => { const f = e.target.files[0]; if (f) restore(f); e.target.value = ''; };
   $('#export').onclick = () => copyText(JSON.stringify(exportData(), null, 1), $('#expfall'), $('#expmsg'), 'Copiato. Incollalo nel progetto Claude che prepara i pacchetti.');
 }
 async function offInfo() {
@@ -478,16 +875,21 @@ async function offInfo() {
 }
 
 /* ---------- Routing ---------- */
-const TAB = {grammatica: 'notizie', coraggio: 'kevin', voce: 'kevin', impostazioni: 'oggi'};
+const TAB = {grammatica: 'notizie', programma: 'notizie', coraggio: 'kevin', voce: 'kevin', impostazioni: 'oggi', giorno: 'diario'};
+const WIDE = {programma: 'grammatica', giorno: 'diario'};
 const wideMQ = matchMedia('(min-width:900px)');
 let cur = '';
-function markNav() { const tab = wideMQ.matches ? cur : (TAB[cur] || cur); $$('#nav a').forEach(a => a.dataset.p === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); }
+function markNav() { const tab = wideMQ.matches ? (WIDE[cur] || cur) : (TAB[cur] || cur); $$('#nav a').forEach(a => a.dataset.p === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); }
 function route(e) {
   const [h, sub] = (location.hash || '#oggi').slice(1).split('/'); const p = document.getElementById('p-' + h) ? h : 'oggi'; cur = p;
   $$('.page').forEach(s => s.classList.toggle('on', s.id === 'p-' + p));
   if (p === 'notizie') showArt(Math.max(0, Math.min(P.articles.length - 1, (+sub || 1) - 1)));
-  if (p === 'impostazioni') offInfo();
+  if (p === 'impostazioni') { offInfo(); persistInfo(); }
+  if (p === 'giorno') showDay(sub);
+  if (p === 'programma') program();
+  if (p === 'diario') { diaryCards(); cal(); diaryHint(); }
   markNav(); closePop(); scrollTo(0, 0);
+  if (p === 'programma' && sub) { const li = $('#b2-' + sub); if (li) { li.scrollIntoView({block: 'center'}); li.style.background = 'var(--hl)'; setTimeout(() => li.style.background = '', 2400); return; } }
   if (e) { const h1 = $('#p-' + p + ' h1'); h1 && h1.focus({preventScroll: true}); }
 }
 function net() { const o = $('#offline'); o.textContent = navigator.onLine ? 'Pronto anche offline' : 'Offline: usi il pacchetto salvato'; o.classList.toggle('off', !navigator.onLine); }
@@ -495,6 +897,9 @@ function net() { const o = $('#offline'); o.textContent = navigator.onLine ? 'Pr
 /* ---------- Start ---------- */
 async function start() {
   net(); addEventListener('online', net); addEventListener('offline', net);
+  // Check that this browser lets the app keep data, and ask it not to clear it
+  try { localStorage.setItem('mvi_t', '1'); localStorage.removeItem('mvi_t'); } catch (e) { saveOk = false; $('#savewarn').hidden = false; }
+  try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {}
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     // When a new version takes over, reload once so it shows right away (home-screen apps rarely reload by themselves)
     const hadSW = !!navigator.serviceWorker.controller; let reloaded = false;
@@ -509,8 +914,8 @@ async function start() {
     $('#tasks').innerHTML = '<div class="row"><button type="button" class="btn p" onclick="location.reload()">Riprova</button></div>';
     return;
   }
-  st.lastPack = P.date; newDay(P.date);
-  initToday(); initNews(); initGrammar(); initKevin(); initVoice(); initCourage(); initDiary(); initWords(); initSettings();
+  st.lastPack = P.date; newDay(isoToday()); applyCorrections(); save();
+  initToday(); initNews(); initGrammar(); initKevin(); initVoice(); initCourage(); initDiary(); initWords(); initSettings(); initB2Marks();
   addEventListener('hashchange', route); wideMQ.addEventListener('change', markNav); route();
 }
 start();
