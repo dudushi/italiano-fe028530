@@ -1,0 +1,865 @@
+{
+ "version": 1,
+ "date": "2026-12-10",
+ "dateLabel": "Giovedì 10 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi parliamo del tuo gemello musicale, di backstage contro l'intelligenza artificiale e di calendari che portano fortuna. In più, «farsi fare» qualcosa: la grammatica che serve dal parrucchiere e al lavoro.",
+  "notes": [
+   [
+    "Com'è la giornata? Cosa ti aspetta oggi, al lavoro e dopo?",
+    "diario"
+   ],
+   [
+    "Cosa ti sei fatta fare o regalare ultimamente?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», il congiuntivo. 5 minuti di esercizi.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Cerca il tuo gemello musicale con Kevin",
+   "desc": "Prompt di coppia, frasi utili e una sfida di prese in giro.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "Ripeti 5 frasi e rispondi a voce in 30 secondi. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è la giornata? Cosa ti aspetta?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Il tuo «Audio Twin» esiste davvero?",
+   "desc": "Spotify Wrapped, siti che cercano gemelli musicali e molti dubbi.",
+   "min": 9,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "music"
+  },
+  {
+   "id": "gr",
+   "title": "«Mi sono fatta tagliare i capelli»: fare + infinito",
+   "desc": "Far fare, farsi fare e il dilemma «a» o «da».",
+   "min": 9,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Una frase sola, in un posto dove ti senti a tuo agio.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Il backstage come prova che è tutto vero",
+   "desc": "Perché i brand mostrano il lavoro umano dietro uno spot.",
+   "min": 9,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "art"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Il calendario della banca che porta fortuna",
+   "desc": "In Corea del Sud si fa la fila per un calendario gratis.",
+   "min": 7,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "night"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Il tuo «Audio Twin» esiste davvero?",
+   "img": "music",
+   "meta": "Da Il Post, 9 minuti",
+   "min": 9,
+   "desc": "Spotify Wrapped, siti che cercano gemelli musicali e molti dubbi.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/09/spotify-anima-gemella-musicale-ricerca/",
+   "why": "Musica e internet culture insieme: è la conversazione perfetta per rompere il ghiaccio con qualcuno che non conosci.",
+   "paragraphs": [
+    "Quest'anno il Wrapped di Spotify ha una novità: l'«Audio Twin», una specie di anima gemella musicale. È un utente anonimo, che vive in un'altra parte del mondo e ascolta musica più o meno come te. Spotify non rivela il nome, ma mostra dove abita, quanti anni ha, il segno zodiacale, da quando è iscritto e a che ora del giorno ascolta, e suggerisce anche una canzone che ascolta spesso.",
+    "Subito migliaia di persone hanno provato a {rintracciare|0} il proprio gemello con siti come Where's My Twin e Find My Audio Twin. Funzionano così: carichi uno screenshot, indichi età, tre artisti preferiti e segno zodiacale, e se anche l'altra persona si iscrive il sito li {abbina|1}. Il problema è che questi siti non hanno accesso ai dati di Spotify, quindi non possono verificare niente. Qualcuno ha anche sollevato dubbi sulla privacy.",
+    "Sui social non mancano gli {scettici|2}: una persona ha scoperto che il suo gemello vive in Bangladesh e ascolta tantissimo Calcutta, e ha subito pensato a un bot. Spotify però assicura che sono tutte persone vere. Evita di proposito di abbinare utenti dello stesso paese, perché nei test è risultato che interessa di più scoprire le abitudini di chi vive lontano.",
+    "Molti si lamentano perché Spotify non mette in contatto i due gemelli: per l'azienda è impossibile, per motivi di privacy. Un post su X con oltre due milioni di visualizzazioni esprime proprio questa {frustrazione|3}. Dal punto di vista tecnico, trovare gusti simili tra centinaia di milioni di ascoltatori non è semplice: se guardi solo gli artisti più ascoltati ottieni abbinamenti {banali|4}."
+   ],
+   "words": [
+    [
+     "rintracciare",
+     "to track down",
+     "Ho rintracciato una vecchia amica su Instagram."
+    ],
+    [
+     "abbinare",
+     "to match, to pair",
+     "Il sito abbina le persone con gusti simili."
+    ],
+    [
+     "scettico",
+     "skeptical",
+     "Kevin è scettico su tutto ciò che è virale."
+    ],
+    [
+     "la frustrazione",
+     "frustration",
+     "Capisco la tua frustrazione."
+    ],
+    [
+     "banale",
+     "trivial, predictable",
+     "Una playlist banale, con le solite hit."
+    ]
+   ],
+   "quiz": [
+    [
+     "Cosa non rivela Spotify del tuo «Audio Twin»?",
+     [
+      "Il segno zodiacale",
+      "Il nome",
+      "L'età"
+     ],
+     1,
+     "Mostra luogo, età, segno e orario d'ascolto, ma non il nome."
+    ],
+    [
+     "Perché Spotify non abbina persone dello stesso paese?",
+     [
+      "Costa troppo",
+      "Dai test interessa di più scoprire chi vive lontano",
+      "Non ci sono abbastanza utenti"
+     ],
+     1,
+     ""
+    ],
+    [
+     "Che problema hanno i siti per trovare il gemello?",
+     [
+      "Sono a pagamento",
+      "Non possono verificare gli abbinamenti",
+      "Sono vietati"
+     ],
+     1,
+     "Non hanno accesso ai dati di Spotify."
+    ]
+   ],
+   "tellKevin": "«Se Spotify ci dicesse chi è il nostro gemello musicale, gli scriveresti?» Ognuno difende la propria playlist con almeno una frase con «farsi fare» o «far sentire»."
+  },
+  {
+   "title": "Il backstage come prova che è tutto vero",
+   "img": "art",
+   "meta": "Da Il Post, 9 minuti",
+   "min": 9,
+   "desc": "Perché i brand mostrano il lavoro umano dietro uno spot.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/09/aziende-backstage-ai/",
+   "why": "Moda, pubblicità e AI: temi che incontri ogni giorno su Vinted, Instagram e nel tuo lavoro creativo.",
+   "paragraphs": [
+    "I backstage nascevano per i fan: erano i contenuti extra dei DVD, dove si vedeva come era stato girato un film. Oggi le aziende li pubblicano sempre più spesso sui social, e c'è un motivo nuovo: {dimostrare|0} che dietro un video non c'è l'intelligenza artificiale ma lavoro umano e creativo.",
+    "Il caso più citato è quello di Levi's. Per lo spot di Natale in stop-motion l'azienda dice di aver impiegato duemila ore di lavoro, e il direttore marketing ha spiegato che documentare la lavorazione faceva parte della campagna fin dall'inizio, proprio per {rispondere|1} alle accuse. Il rischio era concreto: su TikTok qualcuno aveva già definito lo spot una «sbobba fatta con l'AI».",
+    "Anche Apple, Prada, Dior, Asics e Loewe hanno diffuso backstage molto curati, a volte prima del contenuto vero e proprio per {prevenire|2} le critiche. La pratica si sta allargando ad altri settori: certi ristoranti di lusso, per esempio, vogliono mostrare la fatica di cucina e sala, non solo l'impiattamento perfetto.",
+    "Mostrarsi attenti al lavoro umano migliora la reputazione. Molti utenti ringraziano le aziende per aver {ingaggiato|3} dei professionisti, anche perché l'AI è vista spesso come un modo di risparmiare sul personale e di svalutare il lavoro artistico. Gli spot di Coca-Cola e McDonald's del Natale 2025 sono stati criticati proprio perché l'AI si vedeva troppo. Secondo un sondaggio americano, l'83% dei consumatori ha visto almeno un video sospetto, e il 36% pensa che questo peggiori l'{immagine|4} dell'azienda."
+   ],
+   "words": [
+    [
+     "dimostrare",
+     "to prove, to show",
+     "Voglio dimostrare che so farcela."
+    ],
+    [
+     "rispondere alle accuse",
+     "to respond to accusations",
+     "Il capo ha risposto alle accuse con calma."
+    ],
+    [
+     "prevenire",
+     "to prevent, to head off",
+     "Meglio prevenire che curare."
+    ],
+    [
+     "ingaggiare",
+     "to hire, to engage",
+     "Hanno ingaggiato una fotografa di Torino."
+    ],
+    [
+     "l'immagine",
+     "image, reputation",
+     "Una brutta figura rovina l'immagine."
+    ]
+   ],
+   "quiz": [
+    [
+     "Perché Levi's ha documentato la lavorazione dello spot?",
+     [
+      "Per risparmiare",
+      "Per rispondere ai sospetti sull'AI",
+      "Per venderlo ai fan"
+     ],
+     1,
+     ""
+    ],
+    [
+     "Quanto lavoro dice di aver richiesto lo spot?",
+     [
+      "200 ore",
+      "2.000 ore",
+      "20.000 ore"
+     ],
+     1,
+     ""
+    ],
+    [
+     "Cosa significa «prevenire le critiche»?",
+     [
+      "Ignorarle",
+      "Evitarle prima che arrivino",
+      "Rispondere dopo"
+     ],
+     1,
+     "Prevenire = agire prima."
+    ]
+   ],
+   "tellKevin": "«Ti fidi di più di un video con il backstage?» Parlate di un video che sembrava finto e di un lavoro che vi siete fatti fare da un professionista."
+  },
+  {
+   "title": "Il calendario della banca che porta fortuna",
+   "img": "night",
+   "meta": "Da Il Post, 7 minuti",
+   "min": 7,
+   "desc": "In Corea del Sud si fa la fila per un calendario gratis.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/09/sud-corea-calendari-banche/",
+   "why": "Una curiosità sulle tradizioni e sulle ossessioni collettive: ottima da raccontare a una festa.",
+   "paragraphs": [
+    "In Corea del Sud, a fine dicembre, molte filiali espongono un cartello: i calendari sono finiti, e per favore non arrabbiatevi. Ogni anno la corsa ai calendari gratuiti delle banche diventa un'ossessione collettiva, perché molti credono che appenderli in casa porti fortuna e {ricchezza|0}.",
+    "Quando una filiale annuncia la distribuzione, si formano file lunghe e le copie spariscono in pochi giorni, a volte in uno solo. Gli sportellisti ricevono richieste di {prenotazione|1}, alcuni clienti girano più filiali per averne parecchie e, secondo l'agenzia Yonhap, un cliente rimasto a mani vuote ne ha {staccato|2} uno dalla parete di una banca. Sui siti dell'usato, come Karrot, i calendari si rivendono da circa 2 a 30 euro.",
+    "Perché la {scarsità|3}? All'inizio degli anni Duemila ogni banca ne stampava da tre a cinque milioni, oggi le cinque principali ne producono poco più di sei milioni in tutto, per circa 52 milioni di abitanti. I motivi sono il rincaro dei prezzi, la chiusura di molte filiali, sostituite dall'internet banking, e il minore uso della carta per ragioni {ambientali|4}."
+   ],
+   "words": [
+    [
+     "la ricchezza",
+     "wealth",
+     "Il calendario porterebbe ricchezza."
+    ],
+    [
+     "la prenotazione",
+     "reservation",
+     "Posso fare una prenotazione per due?"
+    ],
+    [
+     "staccare",
+     "to tear off, to detach",
+     "Ha staccato il poster dalla parete."
+    ],
+    [
+     "la scarsità",
+     "scarcity",
+     "C'è scarsità di biglietti."
+    ],
+    [
+     "ambientale",
+     "environmental",
+     "Per ragioni ambientali ho smesso di stampare."
+    ]
+   ],
+   "quiz": [
+    [
+     "Perché i calendari sono richiestissimi?",
+     [
+      "Sono bellissimi",
+      "Si crede che portino fortuna",
+      "Sono obbligatori"
+     ],
+     1,
+     ""
+    ],
+    [
+     "Perché oggi ce ne sono meno?",
+     [
+      "Le banche li vendono",
+      "Costi più alti, meno filiali e meno carta",
+      "Nessuno li vuole"
+     ],
+     1,
+     ""
+    ],
+    [
+     "Dove si rivendono?",
+     [
+      "In farmacia",
+      "Su siti dell'usato come Karrot",
+      "Solo in banca"
+     ],
+     1,
+     ""
+    ]
+   ],
+   "tellKevin": "«Quale oggetto gratis metteresti in fila per ore per avere?» E poi: cosa vi siete fatti regalare che porta fortuna?"
+  }
+ ],
+ "grammar": {
+  "id": "fare-infinito",
+  "b2": "fare-inf",
+  "title": "«Mi sono fatta tagliare i capelli»: fare + infinito",
+  "meta": "Grammatica, 9 minuti",
+  "why": "Ti serve ogni giorno: farsi tagliare i capelli, far riparare la macchina, far ridere Kevin. In italiano si dice con «fare + infinito», non con il passivo inglese «get/have something done».",
+  "sources": [
+   [
+    "Accademia della Crusca (via Linkiesta), «Si dice far fare qualcosa a qualcuno o da qualcuno?»",
+    "https://www.linkiesta.it/2022/07/si-dice-far-fare-qualcosa-a-qualcuno-o-da-qualcuno/"
+   ],
+   [
+    "Think in Italian (Stefano, insegnante di italiano; rivisto da Martina, linguista), «Fare + infinitive»",
+    "https://www.thinkinitalian.com/to-make-someone-do-something/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Con «*fare* + infinito» la persona che parla fa eseguire un'azione a qualcun altro: «Ho fatto riparare la macchina». Solo *fare* cambia con il tempo, l'infinito resta uguale: «Questo film mi ha fatto piangere»."
+   ],
+   [
+    "Chi fa l'azione: «a» o «da»",
+    "Di solito chi esegue è introdotto da *a*: «Ho fatto riparare la macchina *al* meccanico». Con il passivo si usa *da*: «La macchina è stata fatta riparare *dal* meccanico». Secondo la Crusca, *da* si usa anche quando l'esecutore è sentito come vero protagonista («Faccio visitare mia figlia dal dottore») o per evitare ambiguità con un altro «a»."
+   ],
+   [
+    "Pronomi e passato",
+    "Il pronome va davanti a *fare*: «Le faccio studiare storia», «L'ho fatta uscire». Il passato prossimo vuole *avere*: «ho fatto». Il participio si accorda con il pronome diretto («Li ho fatti ridere»), non con l'indiretto («Le ho fatto studiare»)."
+   ],
+   [
+    "Farsi + infinito",
+    "Per un servizio che ricevi tu: «Mi sono fatta tagliare i capelli». Qui l'ausiliare è *essere* e il soggetto è chi riceve il servizio. Non dire «ho tagliato i capelli» se li ha tagliati il parrucchiere!"
+   ]
+  ],
+  "forms": {
+   "cap": "Fare e farsi + infinito",
+   "head": [
+    "Struttura",
+    "Esempio",
+    "Significato"
+   ],
+   "rows": [
+    [
+     "fare + inf.",
+     "Ho fatto riparare la macchina.",
+     "I had the car repaired"
+    ],
+    [
+     "fare + inf. + a",
+     "Faccio fare i compiti ai ragazzi.",
+     "I make the kids do homework"
+    ],
+    [
+     "farsi + inf.",
+     "Mi sono fatta tagliare i capelli.",
+     "I got my hair cut"
+    ],
+    [
+     "pronome + fare",
+     "Lo faccio ridere.",
+     "I make him laugh"
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Ho tagliato i capelli dal parrucchiere.",
+    "Mi sono fatta tagliare i capelli dal parrucchiere.",
+    "Non li hai tagliati tu: serve «farsi + infinito»."
+   ],
+   [
+    "Mi sono fatto tagliata i capelli.",
+    "Mi sono fatta tagliare i capelli.",
+    "L'infinito non cambia; solo «fatta» si accorda con te."
+   ],
+   [
+    "Ho fatto studiare Kevin.",
+    "L'ho fatto studiare. / Gli ho fatto studiare storia.",
+    "Verbo intransitivo: pronome diretto; con un oggetto: pronome indiretto."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Far fare qualcosa a qualcuno",
+    "gloss": "tu decidi, un altro esegue",
+    "ex": [
+     [
+      "Ho fatto riparare il telefono al tecnico.",
+      "I had the phone repaired by the technician."
+     ],
+     [
+      "Faccio stirare le camicie a Kevin: scherzo!",
+      "I make Kevin iron the shirts: just kidding!"
+     ]
+    ]
+   },
+   {
+    "h": "Farsi fare qualcosa",
+    "gloss": "un servizio per te",
+    "ex": [
+     [
+      "Mi sono fatta fare un taglio nuovo a San Salvario.",
+      "I got a new haircut in San Salvario."
+     ],
+     [
+      "Mi faccio portare la colazione a letto.",
+      "I have breakfast brought to me in bed."
+     ]
+    ]
+   },
+   {
+    "h": "Far + emozione / effetto",
+    "gloss": "qualcosa o qualcuno ti provoca una reazione",
+    "ex": [
+     [
+      "Questa canzone mi fa tornare indietro di dieci anni.",
+      "This song takes me back ten years."
+     ],
+     [
+      "Kevin mi fa ridere anche alle otto di mattina.",
+      "Kevin makes me laugh even at eight a.m."
+     ]
+    ]
+   }
+  ],
+  "build": {
+   "prompt": "Dillo a un'amica: ti sei fatta tagliare i capelli.",
+   "words": [
+    "Mi",
+    "sono",
+    "fatta",
+    "tagliare",
+    "i",
+    "capelli"
+   ],
+   "shuffle": [
+    3,
+    0,
+    5,
+    2,
+    4,
+    1
+   ],
+   "hint": "«Farsi» al passato prossimo: sono + fatta + infinito."
+  },
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Ieri io (farsi) ___ ___ le unghie da un'estetista.",
+    "ans": [
+     "mi sono fatta fare",
+     "mi sono fatta"
+    ],
+    "why": "Farsi + infinito: «mi sono fatta fare»."
+   },
+   {
+    "type": "trasforma",
+    "q": "Trasforma con «far» + infinito: Il meccanico ha riparato la macchina (l'ho chiesto io).",
+    "ans": [
+     "Ho fatto riparare la macchina al meccanico.",
+     "Ho fatto riparare la macchina dal meccanico.",
+     "La macchina l'ho fatta riparare al meccanico."
+    ],
+    "why": "Ho fatto + infinito, con «al» o «dal» davanti al meccanico."
+   },
+   {
+    "type": "scegli",
+    "q": "Quella battuta ___ ridere tutti.",
+    "opts": [
+     "ha fatto",
+     "ha fatti",
+     "è stata fatta"
+    ],
+    "correct": 0,
+    "why": "Fare + infinito vuole «avere»; il participio resta «fatto» perché «tutti» non è pronome."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su qualcosa che ti sei fatta fare o che hai fatto fare a qualcuno, usando «farsi» o «far».",
+    "why": ""
+   }
+  ],
+  "week": [
+   [
+    "penso-che-sia",
+    "Ieri, mercoledì",
+    "«Penso che sia»: il congiuntivo che eviti",
+    "Quando serve davvero il congiuntivo."
+   ],
+   [
+    "mica-dai-magari",
+    "Martedì",
+    "Mica, dai, magari",
+    "Tre parole che gli italiani dicono ogni cinque minuti."
+   ],
+   [
+    "ci-ne",
+    "Lunedì",
+    "«Ci» e «ne» come li usano davvero",
+    "«Ci vado dopo la palestra»."
+   ]
+  ],
+  "next": [
+   "Fare e ricevere complimenti senza imbarazzo",
+   "Frasi naturali per rispondere a un complimento e per farne uno a una persona nuova."
+  ]
+ },
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cerchiamo il nostro «Audio Twin»: chi lo troverebbe per primo?",
+    "why": "Dall'articolo su Spotify.",
+    "phrases": [
+     [
+      "Mi sono fatta consigliare questa canzone da un'amica.",
+      "I had a friend recommend this song to me."
+     ],
+     [
+      "Credo che il mio gemello viva in Giappone.",
+      "I think my twin lives in Japan."
+     ],
+     [
+      "Mica male come abbinamento!",
+      "Not bad as a match!"
+     ]
+    ],
+    "followups": [
+     "Cosa ascolta chi ti somiglia?",
+     "Gli scriveresti?",
+     "Che canzone gli faresti sentire?"
+    ]
+   },
+   {
+    "q": "Un video con il backstage ti convince di più? Discutetene.",
+    "why": "Dall'articolo su AI e backstage.",
+    "phrases": [
+     [
+      "Questo spot mi fa venire dei dubbi.",
+      "This ad makes me doubtful."
+     ],
+     [
+      "Secondo me si vede che è fatto con l'AI.",
+      "I think you can tell it's made with AI."
+     ],
+     [
+      "Preferisco chi mostra il lavoro vero.",
+      "I prefer those who show real work."
+     ]
+    ],
+    "followups": [
+     "Quale marchio ti ha deluso?",
+     "Compreresti un cappotto da un brand che usa l'AI?",
+     "Chi dovrebbe pagare i creativi?"
+    ]
+   },
+   {
+    "q": "Quale oggetto gratis faresti la fila per avere?",
+    "why": "Dall'articolo sui calendari coreani.",
+    "phrases": [
+     [
+      "Farei la fila per un biglietto gratis.",
+      "I'd queue for a free ticket."
+     ],
+     [
+      "Mi sono fatta regalare una borsa!",
+      "I got someone to gift me a bag!"
+     ],
+     [
+      "Tu ci crederesti alla fortuna?",
+      "Would you believe in luck?"
+     ]
+    ],
+    "followups": [
+     "Cosa porta fortuna a casa tua?",
+     "Hai un portafortuna?",
+     "Cosa non rivenderesti mai su Vinted?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Sei così pigro che ti fai portare anche il telecomando.",
+    "You're so lazy you have even the remote brought to you."
+   ],
+   [
+    "Ti sei fatto fare il caffè a letto, di nuovo? Il re del pigiama!",
+    "Had your coffee made in bed again? King of pyjamas!"
+   ],
+   [
+    "Lui risponderà: «E tu ti fai fare le unghie tre volte al mese.»",
+    "He'll say: and you get your nails done three times a month."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Mi sono fatta tagliare i capelli.",
+   "Ho fatto riparare il telefono.",
+   "Quella canzone mi fa tornare indietro nel tempo.",
+   "Secondo me è questione di gusti.",
+   "Boh, vediamo come va."
+  ],
+  "questions": [
+   [
+    "Raccontami l'ultima cosa che ti sei fatta fare da un professionista.",
+    "mi sono fatta fare, ho fatto riparare"
+   ],
+   [
+    "Descrivi un video o uno spot che ti ha fatto dubitare.",
+    "mi ha fatto pensare, secondo me, credo che sia"
+   ],
+   [
+    "Cosa ti fa ridere subito?",
+    "mi fa ridere, far ridere, pigiama"
+   ],
+   [
+    "Se potessi far fare una cosa al tuo capo, cosa sarebbe?",
+    "se potessi, farei fare, gli farei"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Dal parrucchiere",
+   "Racconta cosa vuoi e chiedi un consiglio.",
+   [
+    "Vorrei farmi dare una spuntata.",
+    "Che ne dici di un taglio più corto?",
+    "Quanto ci vuole?"
+   ]
+  ],
+  [
+   "In palestra",
+   "Chiedi a qualcuno se ha finito con un attrezzo.",
+   [
+    "Scusa, hai finito qui?",
+    "Ci alterniamo?",
+    "Mi fai vedere come si regola?"
+   ]
+  ],
+  [
+   "Al bar",
+   "Ordina e fai un commento al barista.",
+   [
+    "Un cappuccino e un cornetto, grazie.",
+    "Che freddo oggi, eh?",
+    "Mi fa un decaffeinato?"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Tratta il prezzo con un messaggio.",
+   [
+    "Ciao! Mi faresti 20 con spedizione?",
+    "È ancora disponibile?",
+    "Me lo faresti vedere indossato?"
+   ]
+  ],
+  [
+   "Pausa caffè",
+   "Fai una domanda leggera a un collega.",
+   [
+    "Che fai per il ponte?",
+    "Hai sentito del Wrapped di quest'anno?",
+    "Chi ti ha fatto conoscere questa musica?"
+   ]
+  ]
+ ],
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ]
+  ],
+  "drill": [
+   [
+    "Oggi ___ in ufficio presto, c'era la riunione.",
+    [
+     "sono andato",
+     "sono andata",
+     "ho andato"
+    ],
+    1,
+    "Sei tu il soggetto: «andata».",
+    "andato-andata"
+   ],
+   [
+    "Domani vado ___ Milano e poi ___ stazione.",
+    [
+     "a … in",
+     "in … a",
+     "a … a"
+    ],
+    0,
+    "Città: «a». Luoghi chiusi come stazione, ufficio: «in».",
+    "a-in-luoghi"
+   ],
+   [
+    "Penso che Kevin ___ ancora in pigiama (è un'ipotesi).",
+    [
+     "è",
+     "sia",
+     "sarebbe"
+    ],
+    1,
+    "Per opinione o ipotesi: congiuntivo «sia».",
+    "congiuntivo-evitato"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "I got my hair cut",
+   "Mi sono fatta tagliare i capelli."
+  ],
+  [
+   "I had the phone repaired",
+   "Ho fatto riparare il telefono."
+  ],
+  [
+   "It makes me laugh",
+   "Mi fa ridere."
+  ],
+  [
+   "To track someone down",
+   "Rintracciare qualcuno."
+  ],
+  [
+   "I prefer those who show real work",
+   "Preferisco chi mostra il lavoro vero."
+  ],
+  [
+   "Not bad at all!",
+   "Mica male!"
+  ],
+  [
+   "It was a matter of luck",
+   "È stata una questione di fortuna."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ]
+}
