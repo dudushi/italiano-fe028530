@@ -1,0 +1,1290 @@
+{
+ "version": 2,
+ "date": "2026-12-12",
+ "dateLabel": "Sabato 12 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi è sabato: parliamo di Law Roach e dei look di Zendaya, del «Dunesday» e di un anno di divieto dei social in Australia. In più, la grammatica che dice «si deve» in due parole: «va detto», «vanno evitati».",
+  "notes": [
+   [
+    "Com'è la giornata? Cosa ti aspetta nel weekend?",
+    "diario"
+   ],
+   [
+    "Che cosa ci vuole per un bel sabato a letto con Kevin?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», il congiuntivo. 5 minuti di esercizi.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Weekend a letto? Tre temi da discutere con Kevin",
+   "desc": "Look, film e social: prompt di coppia e una sfida di prese in giro.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "Ripeti 5 frasi e rispondi a voce in 30 secondi. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è la giornata? Cosa ti aspetta nel weekend?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Law Roach, l'uomo dietro i look di Zendaya",
+   "desc": "Method dressing, vintage e un negozio di Chicago.",
+   "min": 9,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "rack"
+  },
+  {
+   "id": "gr",
+   "title": "«La verità va detta»: andare + participio",
+   "desc": "Obbligo, cose perse e la trappola dei tempi composti.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Una frase sola, in un posto dove ti senti a tuo agio: per esempio, in fila al cinema.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "«Dunesday»: due film, una polemica",
+   "desc": "Dune contro Avengers: chi vincerà il weekend?",
+   "min": 8,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Un anno di divieto dei social in Australia",
+   "desc": "Ha funzionato? Dati, trucchi e un'opinione da difendere.",
+   "min": 9,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "night"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Law Roach, l'uomo dietro i look di Zendaya",
+   "img": "rack",
+   "meta": "Da Il Post, 9 minuti",
+   "min": 9,
+   "desc": "Chi è lo stylist che ha inventato il «method dressing» e perché ora tutti ne parlano.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/10/law-roach-stylist-moda/",
+   "why": "Moda, vintage e immagine: tre cose che ami, raccontate attraverso una carriera partita da un negozio dell'usato.",
+   "paragraphs": [
+    "Alla prima londinese di *Dune – Parte tre*, il completo di Zendaya ha fatto parlare tutti, sui social e sulla stampa di moda, per l'audacia e per la storia che raccontava. Non è una novità: i suoi look promozionali richiamano quasi sempre l'atmosfera del film, e il metodo ha un nome, *method dressing*: usare abiti e accessori per {evocare|0} personaggi e ambientazioni. Dietro c'è Law Roach.",
+    "Roach, 48 anni, non è uno stilista: non disegna vestiti. Si definisce un «architetto dell'immagine» e il suo lavoro è soprattutto {convincere|1} le case di moda a prestare i capi giusti. Quando ha incontrato Zendaya, nel 2011, gestiva un negozio vintage a Chicago. Un'amica gli ha chiesto di vestire la figlia di una conoscente per una première: era una giovanissima attrice di una serie Disney.",
+    "All'inizio i grandi marchi non volevano {rischiare|2} con un'attrice ancora poco conosciuta, così lui ha ripiegato su pezzi vintage e d'archivio, trasformando un problema in un tratto distintivo. Il *New Yorker* ha paragonato la coppia a Givenchy e Audrey Hepburn, o a Gaultier e Madonna.",
+    "Da allora la carriera è {decollata|3}: nel 2017 l'*Hollywood Reporter* lo ha inserito tra i venticinque stylist più influenti di Hollywood, e nel 2019 ha vestito Zendaya da Cenerentola al Met Gala. Ha lavorato con Ariana Grande, Anne Hathaway e Anya Taylor-Joy e ha cambiato l'immagine di Céline Dion, avvicinandola allo streetwear. Nel 2023 aveva annunciato il {ritiro|4}, ma non si è mai fermato davvero: oggi veste anche Lauren Sánchez Bezos e Kim Kardashian, e c'è chi lo critica per come è stata vestita la prima."
+   ],
+   "words": [
+    [
+     "evocare",
+     "to evoke",
+     "Quel vestito evoca gli anni Settanta."
+    ],
+    [
+     "convincere",
+     "to convince",
+     "Non riesco a convincere Kevin a uscire."
+    ],
+    [
+     "rischiare",
+     "to risk",
+     "Non voglio rischiare con un colore così audace."
+    ],
+    [
+     "decollare",
+     "to take off",
+     "Il mio lavoro sta decollando."
+    ],
+    [
+     "il ritiro",
+     "retirement, withdrawal",
+     "Ha annunciato il ritiro dalle scene."
+    ]
+   ],
+   "gloss": {
+    "prima": [
+     "premiere",
+     "here: «la prima» = the premiere"
+    ],
+    "completo": [
+     "suit, outfit",
+     ""
+    ],
+    "audacia": [
+     "boldness",
+     ""
+    ],
+    "stampa": [
+     "press",
+     ""
+    ],
+    "richiamano": [
+     "recall, echo",
+     "richiamare"
+    ],
+    "atmosfera": [
+     "atmosphere, mood",
+     ""
+    ],
+    "abiti": [
+     "clothes, outfits",
+     ""
+    ],
+    "accessori": [
+     "accessories",
+     ""
+    ],
+    "ambientazioni": [
+     "settings",
+     ""
+    ],
+    "stilista": [
+     "designer",
+     "stylist = «stylist», not the same job"
+    ],
+    "disegna": [
+     "designs (drawing)",
+     "disegnare"
+    ],
+    "architetto": [
+     "architect",
+     ""
+    ],
+    "prestare": [
+     "to lend",
+     ""
+    ],
+    "capi": [
+     "garments",
+     "un capo = a piece of clothing"
+    ],
+    "gestiva": [
+     "ran, managed",
+     "gestire, imperfetto"
+    ],
+    "negozio": [
+     "shop",
+     ""
+    ],
+    "conoscente": [
+     "acquaintance",
+     ""
+    ],
+    "attrice": [
+     "actress",
+     ""
+    ],
+    "marchi": [
+     "brands",
+     ""
+    ],
+    "ripiegato": [
+     "fell back on",
+     "ripiegare su"
+    ],
+    "d'archivio": [
+     "archival, from the archive",
+     ""
+    ],
+    "tratto": [
+     "trait, feature",
+     "tratto distintivo = signature trait"
+    ],
+    "distintivo": [
+     "distinctive",
+     ""
+    ],
+    "paragonato": [
+     "compared",
+     "paragonare a"
+    ],
+    "coppia": [
+     "pair, couple",
+     ""
+    ],
+    "influenti": [
+     "influential",
+     ""
+    ],
+    "inserito": [
+     "included, listed",
+     ""
+    ],
+    "cenerentola": [
+     "Cinderella",
+     ""
+    ],
+    "streetwear": [
+     "streetwear",
+     ""
+    ],
+    "avvicinandola": [
+     "bringing her closer",
+     "gerundio + pronome"
+    ],
+    "annunciato": [
+     "announced",
+     ""
+    ],
+    "critica": [
+     "criticises",
+     "criticare"
+    ],
+    "vestita": [
+     "dressed",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Che cosa fa davvero Law Roach?",
+     [
+      "Disegna abiti",
+      "Convince le case di moda a prestare i capi",
+      "Dirige i film"
+     ],
+     1,
+     "Non è uno stilista che disegna: sceglie i look e li procura."
+    ],
+    [
+     "Perché all'inizio usava pezzi vintage?",
+     [
+      "Costavano poco e basta",
+      "I grandi marchi non volevano rischiare con una giovane attrice",
+      "Zendaya li preferiva"
+     ],
+     1,
+     "Il problema è diventato un tratto distintivo."
+    ],
+    [
+     "Cos'è il «method dressing»?",
+     [
+      "Vestirsi sempre uguali",
+      "Scegliere abiti che evocano il film",
+      "Non fare prove"
+     ],
+     1,
+     "L'abito racconta il personaggio e il mondo del film."
+    ]
+   ],
+   "tellKevin": "«Se avessimo uno stylist per un giorno, a chi lo daresti?» Raccontate quale pezzo vintage trovato su Vinted vi ha cambiato un look, usando almeno un «va + participio»: «Un cappotto così va indossato con calma!»"
+  },
+  {
+   "title": "«Dunesday»: Dune e Avengers escono insieme",
+   "img": "cinema",
+   "meta": "Da Il Post, 8 minuti",
+   "min": 8,
+   "desc": "Due blockbuster nella stessa settimana, un soprannome e una polemica con Disney.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/11/avengers-dune-dunesday/",
+   "why": "Cinema e internet culture: ottimo per scegliere un film con Kevin e discutere di chi ha ragione.",
+   "paragraphs": [
+    "Due dei film più attesi dell'anno arrivano in sala nella stessa settimana: *Avengers: Doomsday* e *Dune – Parte tre*. Escono il 16 dicembre in Europa e il 18 in Nord America, e a Hollywood si prevede che entrambi {superino|0} i 500 milioni di dollari. La stampa ha già coniato il soprannome «Dunesday», che ricorda il «Barbenheimer» del 2023, quando *Barbie* e *Oppenheimer* uscirono insieme. Il termine si è diffuso a gennaio, dopo che Robert Downey Jr. e Timothée Chalamet l'hanno usato a un evento pubblico.",
+    "*Doomsday* è il trentanovesimo film del Marvel Cinematic Universe e il quinto sugli Avengers. Downey Jr. interpreta il Dottor Destino, una minaccia per il multiverso, e il suo ritorno ha un sapore {nostalgico|1}: non appariva in un film Marvel dai tempi di *Endgame*, nel 2019. Lo studio punta al miliardo. A questo punto *Spider-Man: Brand New Day* aveva già superato i due miliardi in tre settimane, e l'interesse per il marchio sembra essersi riacceso.",
+    "*Dune – Parte tre* di Denis Villeneuve è più d'autore. Chalamet torna a interpretare Paul Atreides e alcune sale americane lo proietteranno in IMAX 70 mm, un formato che in Italia non esiste: i biglietti sono finiti in pochi minuti ad aprile e ora si {rivendono|2} a prezzi alti su eBay. Disney ha risposto con la certificazione «Infinity Vision» per *Avengers*, una mossa di marketing, visto che Warner Bros. si era assicurata tre settimane di esclusiva IMAX per *Dune*.",
+    "Gli analisti non sono d'accordo. Secondo David Gross i due film non si faranno concorrenza, perché il pubblico andrà a vedere entrambi; Germain Lussier di *Gizmodo* parla di un non-problema, visto che resteranno in sala per tutte le feste. Villeneuve, invece, ha detto al *Time* di essere «profondamente deluso» da Disney, che avrebbe fissato l'uscita anche per {danneggiare|3} *Dune*. Il «Dunesday» difficilmente {replicherà|4} il successo del Barbenheimer, che aveva dalla sua il ritorno in sala dopo la pandemia e il contrasto tra due film molto diversi."
+   ],
+   "words": [
+    [
+     "superare",
+     "to exceed",
+     "Il film ha superato ogni aspettativa."
+    ],
+    [
+     "nostalgico",
+     "nostalgic",
+     "Ho un sapore nostalgico di quel film."
+    ],
+    [
+     "rivendere",
+     "to resell",
+     "Rivendo i biglietti su un sito."
+    ],
+    [
+     "danneggiare",
+     "to harm, damage",
+     "Il ritardo danneggia il progetto."
+    ],
+    [
+     "replicare",
+     "to repeat, replicate",
+     "Non è facile replicare un successo così."
+    ]
+   ],
+   "gloss": {
+    "sala": [
+     "cinema (screen, theatre)",
+     "«in sala» = in cinemas"
+    ],
+    "attesi": [
+     "awaited",
+     ""
+    ],
+    "prevede": [
+     "is expected, forecasts",
+     "si prevede che + congiuntivo"
+    ],
+    "coniato": [
+     "coined",
+     "coniare"
+    ],
+    "soprannome": [
+     "nickname",
+     ""
+    ],
+    "ricorda": [
+     "recalls, reminds of",
+     ""
+    ],
+    "diffuso": [
+     "spread",
+     ""
+    ],
+    "trentanovesimo": [
+     "thirty-ninth",
+     ""
+    ],
+    "interpreta": [
+     "plays (a role)",
+     "interpretare"
+    ],
+    "minaccia": [
+     "threat",
+     ""
+    ],
+    "appariva": [
+     "appeared",
+     "apparire"
+    ],
+    "punta": [
+     "aims at",
+     "puntare a"
+    ],
+    "miliardo": [
+     "billion",
+     ""
+    ],
+    "riacceso": [
+     "rekindled",
+     "riaccendere"
+    ],
+    "d'autore": [
+     "auteur, arthouse",
+     ""
+    ],
+    "proietteranno": [
+     "will screen",
+     "proiettare"
+    ],
+    "formato": [
+     "format",
+     ""
+    ],
+    "finiti": [
+     "sold out (finished)",
+     ""
+    ],
+    "prezzi": [
+     "prices",
+     ""
+    ],
+    "certificazione": [
+     "certification",
+     ""
+    ],
+    "mossa": [
+     "move",
+     ""
+    ],
+    "esclusiva": [
+     "exclusive rights",
+     ""
+    ],
+    "analisti": [
+     "analysts",
+     ""
+    ],
+    "concorrenza": [
+     "competition",
+     ""
+    ],
+    "entrambi": [
+     "both",
+     ""
+    ],
+    "resteranno": [
+     "will stay",
+     "restare"
+    ],
+    "deluso": [
+     "disappointed",
+     ""
+    ],
+    "fissato": [
+     "set, scheduled",
+     ""
+    ],
+    "uscita": [
+     "release",
+     ""
+    ],
+    "dalla sua": [
+     "on its side",
+     "avere qualcosa dalla sua = to have something going for it"
+    ],
+    "contrasto": [
+     "contrast",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quando escono i due film in Europa?",
+     [
+      "Il 16 dicembre",
+      "Il 18 dicembre",
+      "A Natale"
+     ],
+     0,
+     "Il 18 è la data americana."
+    ],
+    [
+     "Perché Villeneuve è deluso?",
+     [
+      "Il film è andato male",
+      "Pensa che Disney abbia scelto la data anche per danneggiare Dune",
+      "I biglietti costano troppo"
+     ],
+     1,
+     "L'ha detto al Time."
+    ],
+    [
+     "Cosa significa «Dunesday»?",
+     [
+      "Un film nuovo",
+      "Un soprannome che ricorda il Barbenheimer",
+      "Un festival"
+     ],
+     1,
+     "È il nome dato alla concomitanza delle uscite."
+    ]
+   ],
+   "tellKevin": "«Dune o Avengers, tu quale vai a vedere?» Decidete insieme il film del weekend e dite chi paga i biglietti con una frase tipo: «Il conto va diviso, ma i popcorn vanno offerti da te!»"
+  },
+  {
+   "title": "Un anno di divieto dei social in Australia: ha funzionato?",
+   "img": "night",
+   "meta": "Da Il Post, 9 minuti",
+   "min": 9,
+   "desc": "Il primo divieto al mondo per i minori di 16 anni, un anno dopo: pochi effetti e molti trucchi.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/10/social-media-australia-adolescenti-anniversario-un-anno/",
+   "why": "Un tema di cui si discute anche in Italia: parte dal tuo mondo (social, internet culture) e ti porta a dare un'opinione.",
+   "paragraphs": [
+    "Il 9 dicembre 2025 il primo ministro australiano Anthony Albanese pubblicò su TikTok un video per augurare ai giovani un'estate senza algoritmi. Il giorno dopo entrò in vigore la legge che vieta ai minori di 16 anni di avere un account sulle principali piattaforme, la prima al mondo. La mattina seguente, i commenti degli adolescenti sotto il video dicevano più o meno: ho ancora l'account, ho {aggirato|0} i controlli, non è cambiato niente.",
+    "Un anno dopo, l'effetto sembra {limitato|1}. Uno studio uscito il 7 dicembre su *JAMA Pediatrics* ha trovato che per il 91% degli adolescenti l'uso dei social non è cambiato nei primi otto mesi. Secondo gli esperti pesano più fattori: piattaforme poco attive, la difficoltà tecnica di verificare l'età, una legge che chiede solo «misure ragionevoli» senza dire quali, e ragazzi che non accettano il divieto.",
+    "I dati dell'eSafety Commissioner, l'autorità australiana per la sicurezza online, vengono da un sondaggio su 1.427 ragazzi tra i 10 e i 15 anni e da un genitore ciascuno: la quota di chi ha almeno un account è scesa solo dal 49,3% al 42,3% dopo sei mesi, e Instagram è rimasto stabile, intorno al 20%. Tra chi ha ancora un account, il 44,8% dice che la piattaforma non gli ha mai chiesto di verificare l'età. Oggi l'autorità ha emesso la prima {sanzione|2}: 364.000 dollari australiani, circa 220.000 euro, contro TikTok, che non ha consegnato dei documenti richiesti nell'indagine.",
+    "Il controllo dell'età è facile da {ingannare|3}: in un test del governo l'errore medio era di un anno in condizioni ideali, ma peggiorava con poca luce, volti coperti o fotocamere scadenti. Una tredicenne del Queensland è stata giudicata trentenne facendo una smorfia, e alcune dodicenni sono passate per adulte con il trucco. Chiedere un documento solleverebbe problemi di privacy. Secondo uno studio dell'Università di Chicago, i ragazzi lascerebbero i social solo se lo facesse circa due terzi degli amici.",
+    "Nonostante tutto, la legge ha fatto scuola: il Regno Unito ne ha adottata una simile questa settimana, in vigore da maggio, e Francia, Spagna e Italia discutono misure analoghe. In Italia la proposta è finita in un decreto sicurezza, ma i tempi saranno {lunghi|4}."
+   ],
+   "words": [
+    [
+     "aggirare",
+     "to get around, circumvent",
+     "Hanno aggirato la regola con un account falso."
+    ],
+    [
+     "limitato",
+     "limited",
+     "L'effetto è stato limitato."
+    ],
+    [
+     "la sanzione",
+     "penalty, fine",
+     "Ha ricevuto una sanzione di mille euro."
+    ],
+    [
+     "ingannare",
+     "to fool, deceive",
+     "Il filtro è facile da ingannare."
+    ],
+    [
+     "lungo",
+     "long, slow",
+     "I tempi della burocrazia sono lunghi."
+    ]
+   ],
+   "gloss": {
+    "primo ministro": [
+     "prime minister",
+     ""
+    ],
+    "augurare": [
+     "to wish",
+     ""
+    ],
+    "algoritmi": [
+     "algorithms",
+     ""
+    ],
+    "entrò in vigore": [
+     "came into force",
+     "entrare in vigore"
+    ],
+    "vieta": [
+     "bans",
+     "vietare"
+    ],
+    "minori": [
+     "minors",
+     ""
+    ],
+    "piattaforme": [
+     "platforms",
+     ""
+    ],
+    "adolescenti": [
+     "teenagers",
+     ""
+    ],
+    "controlli": [
+     "checks, controls",
+     ""
+    ],
+    "uscito": [
+     "published, out",
+     ""
+    ],
+    "misure": [
+     "measures",
+     ""
+    ],
+    "ragionevoli": [
+     "reasonable",
+     ""
+    ],
+    "divieto": [
+     "ban",
+     ""
+    ],
+    "autorità": [
+     "authority",
+     ""
+    ],
+    "sondaggio": [
+     "survey",
+     ""
+    ],
+    "quota": [
+     "share, proportion",
+     ""
+    ],
+    "scesa": [
+     "dropped",
+     "scendere"
+    ],
+    "stabile": [
+     "stable",
+     ""
+    ],
+    "emesso": [
+     "issued",
+     "emettere"
+    ],
+    "consegnato": [
+     "handed over",
+     ""
+    ],
+    "indagine": [
+     "investigation",
+     ""
+    ],
+    "errore": [
+     "error",
+     ""
+    ],
+    "fotocamere": [
+     "cameras",
+     ""
+    ],
+    "scadenti": [
+     "poor quality",
+     ""
+    ],
+    "giudicata": [
+     "judged",
+     ""
+    ],
+    "smorfia": [
+     "grimace, frown",
+     ""
+    ],
+    "trucco": [
+     "make-up",
+     ""
+    ],
+    "solleverebbe": [
+     "would raise",
+     "sollevare"
+    ],
+    "lascerebbero": [
+     "would leave",
+     "condizionale"
+    ],
+    "adottata": [
+     "adopted",
+     ""
+    ],
+    "analoghe": [
+     "similar",
+     ""
+    ],
+    "decreto": [
+     "decree",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quanto è sceso l'uso dei social tra i ragazzi secondo il sondaggio?",
+     [
+      "Da 49,3% a 42,3%",
+      "Da 91% a 10%",
+      "Non è sceso"
+     ],
+     0,
+     "La quota con almeno un account è scesa solo di sette punti."
+    ],
+    [
+     "Perché il controllo dell'età è facile da ingannare?",
+     [
+      "Nessuno lo applica",
+      "L'errore peggiora con poca luce o volti coperti, e si può truccarsi",
+      "È gratuito"
+     ],
+     1,
+     "Una tredicenne è passata per trentenne facendo una smorfia."
+    ],
+    [
+     "Chi ha ricevuto la prima sanzione?",
+     [
+      "Instagram",
+      "TikTok",
+      "Il governo"
+     ],
+     1,
+     "Per non aver consegnato dei documenti."
+    ]
+   ],
+   "tellKevin": "«Vietare i social sotto i 16 anni ti sembra giusto?» Ognuno difende una posizione e usa «bisogna che» o «penso che» più congiuntivo. E quando eravate adolescenti: che social usavate?"
+  }
+ ],
+ "grammar": {
+  "id": "andare-participio",
+  "b2": "passivo-andare",
+  "title": "«La verità va detta»: il passivo con andare",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Lo senti ovunque: «va bene», «va detto», «vanno evitati». Con *andare* + participio gli italiani dicono «si deve» in modo breve e deciso, e raccontano anche cose perse o distrutte.",
+  "sources": [
+   [
+    "Treccani, Enciclopedia dell'Italiano, «Participio»",
+    "https://www.treccani.it/enciclopedia/participio_(Enciclopedia-dell'Italiano)/"
+   ],
+   [
+    "Matdid (R. Tartaglione, G. Grassi, Scudit Scuola d'italiano, Roma), «Forme del passivo»",
+    "https://www.matdid.it/letture/passivo"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Il passivo di solito si fa con *essere* + participio. Con *andare* + participio si fa una costruzione speciale con due valori. Il più frequente è l'*obbligo*: «La verità *va detta*» = la verità deve essere detta. La forma è: *andare* (concordato) + participio che si accorda con il soggetto: «Il tabacco *va evitato*», «I debiti *vanno saldati*»."
+   ],
+   [
+    "Secondo valore: cosa si perde",
+    "Con verbi come *distruggere, perdere, sprecare* il significato non è un obbligo ma un risultato negativo, spesso involontario: «Villa Palombara a Roma *è andata distrutta* alla fine dell'Ottocento», «Tutto il mio lavoro ora *va sprecato*». Qui si usano spesso passato remoto e passato prossimo."
+   ],
+   [
+    "Quando NON si usa",
+    "Con l'obbligo si usano i tempi semplici (presente, imperfetto, futuro, condizionale), ma non il passato remoto, e non esistono forme come «*è andato fatto*» con valore di obbligo. Nel valore di perdita *non puoi indicare chi ha causato l'evento*: niente «da qualcuno». Con l'obbligo l'agente è generico («da tutti», «da nessuno»): «Certe parole non vanno mai dette»."
+   ],
+   [
+    "Contrasto con venire",
+    "*Venire* + participio descrive un'azione generica, abituale o ripetuta: «Il cappuccino *viene servito* con il cacao». *Andare* + participio dà un obbligo: «La dichiarazione *va presentata* entro i termini». E ricorda: *venire* e *andare* in questo senso compaiono solo nei tempi semplici (*«i compiti sono venuti assegnati»* non si dice)."
+   ]
+  ],
+  "forms": {
+   "cap": "Andare + participio",
+   "head": [
+    "Valore",
+    "Esempio",
+    "Significato"
+   ],
+   "rows": [
+    [
+     "obbligo (presente)",
+     "La verità va detta.",
+     "The truth must be told."
+    ],
+    [
+     "obbligo (plurale)",
+     "I debiti vanno saldati.",
+     "Debts must be settled."
+    ],
+    [
+     "obbligo (negativo)",
+     "Certe parole non vanno mai dette.",
+     "Some words must never be said."
+    ],
+    [
+     "perdita (passato)",
+     "La villa è andata distrutta.",
+     "The villa was destroyed."
+    ],
+    [
+     "abitudine (venire)",
+     "Il caffè viene servito caldo.",
+     "The coffee is (usually) served hot."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Il tabacco è andato evitato.",
+    "Il tabacco va evitato.",
+    "Per l'obbligo si usano i tempi semplici: non «è andato evitato»."
+   ],
+   [
+    "Nell'incendio le foto sono andate distrutte da un cavo.",
+    "Nell'incendio le foto sono andate distrutte.",
+    "Nel valore di perdita non si indica un agente: niente «da…»."
+   ],
+   [
+    "Ieri sono andato in palestra.",
+    "Ieri sono andata in palestra.",
+    "Il tuo errore classico: «andare» come verbo di movimento si accorda con te."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Regole e consigli (obbligo)",
+    "gloss": "tu dici cosa si deve fare",
+    "ex": [
+     [
+      "La storia romana va studiata con calma.",
+      "Roman history must be studied slowly."
+     ],
+     [
+      "Il bucato di Kevin va stirato: scherzo!",
+      "Kevin's laundry has to be ironed: just kidding!"
+     ]
+    ]
+   },
+   {
+    "h": "Cose perse o rovinate (perdita)",
+    "gloss": "un risultato negativo, spesso accidentale",
+    "ex": [
+     [
+      "Con il cambio di casa sono andati persi tre cappotti.",
+      "In the move three coats were lost."
+     ],
+     [
+      "Il mio lavoro di ieri è andato sprecato.",
+      "My work yesterday went to waste."
+     ]
+    ]
+   },
+   {
+    "h": "Venire: la regola che si ripete",
+    "gloss": "azione generica o abituale",
+    "ex": [
+     [
+      "Da noi il tiramisù viene servito freddo.",
+      "At ours, tiramisu is served cold."
+     ]
+    ]
+   }
+  ],
+  "build": {
+   "prompt": "Dillo con «andare»: la verità si deve dire.",
+   "words": [
+    "La",
+    "verità",
+    "va",
+    "detta"
+   ],
+   "shuffle": [
+    3,
+    0,
+    2,
+    1
+   ],
+   "hint": "«Va» + participio che si accorda con «verità»: detta."
+  },
+  "exercises": [
+   {
+    "type": "trasforma",
+    "q": "Trasforma con «andare»: Le istruzioni devono essere lette con attenzione.",
+    "ans": [
+     "Le istruzioni vanno lette con attenzione.",
+     "Le istruzioni vanno lette con attenzione"
+    ],
+    "why": "Plurale femminile: «vanno lette»."
+   },
+   {
+    "type": "coniuga",
+    "q": "I debiti ___ ___ entro fine mese. (andare + saldare)",
+    "ans": [
+     "vanno saldati"
+    ],
+    "why": "Obbligo, presente, plurale maschile."
+   },
+   {
+    "type": "coniuga",
+    "q": "Nell'incendio molte foto d'archivio ___ ___ . (andare + distruggere)",
+    "ans": [
+     "sono andate distrutte",
+     "andarono distrutte"
+    ],
+    "why": "Valore di perdita: passato prossimo o passato remoto, participio femminile plurale."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase NON è possibile?",
+    "opts": [
+     "La verità va detta.",
+     "Il compito è andato fatto ieri.",
+     "Il telefono è andato perso."
+    ],
+    "correct": 1,
+    "why": "Con valore di obbligo si usano i tempi semplici; «è andato fatto» non si dice. «È andato perso» invece è un valore di perdita."
+   },
+   {
+    "type": "trasforma",
+    "q": "Trasforma con «andare»: Certe parole non devono essere mai dette.",
+    "ans": [
+     "Certe parole non vanno mai dette.",
+     "Certe parole non vanno dette mai."
+    ],
+    "why": "Obbligo negativo: «non vanno mai dette»."
+   },
+   {
+    "type": "scegli",
+    "q": "Da noi il cappuccino ___ servito con il cacao (è un'abitudine).",
+    "opts": [
+     "va",
+     "viene",
+     "è andato"
+    ],
+    "correct": 1,
+    "why": "Azione generica e abituale: «viene servito»."
+   },
+   {
+    "type": "coniuga",
+    "q": "Il vino rosso ___ ___ a temperatura ambiente. (andare + servire)",
+    "ans": [
+     "va servito"
+    ],
+    "why": "Obbligo, singolare maschile."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su regole di casa con Kevin o in palestra usando «va/vanno + participio» (es. «Le scarpe vanno tolte…»).",
+    "why": ""
+   }
+  ],
+  "week": [
+   [
+    "fare-infinito",
+    "Ieri, giovedì",
+    "«Mi sono fatta tagliare i capelli»: fare + infinito",
+    "Far fare, farsi fare e il dilemma «a» o «da»."
+   ],
+   [
+    "penso-che-sia",
+    "Mercoledì",
+    "«Penso che sia»: il congiuntivo che eviti",
+    "Quando serve davvero il congiuntivo."
+   ],
+   [
+    "mica-dai-magari",
+    "Martedì",
+    "Mica, dai, magari",
+    "Tre parole che gli italiani dicono ogni cinque minuti."
+   ]
+  ],
+  "next": [
+   "Fare e ricevere complimenti senza imbarazzo",
+   "Frasi naturali per rispondere a un complimento e per farne uno a una persona nuova."
+  ]
+ },
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Vestire un amico per una festa: quale look vi convince?",
+    "why": "Dall'articolo su Law Roach.",
+    "phrases": [
+     [
+      "Un cappotto vintage va indossato con calma.",
+      "A vintage coat has to be worn calmly."
+     ],
+     [
+      "Credo che ti stia benissimo!",
+      "I think it suits you really well!"
+     ],
+     [
+      "Mica male come abbinamento!",
+      "Not bad as a match!"
+     ]
+    ],
+    "followups": [
+     "Quale pezzo vintage non rivenderesti mai?",
+     "Chi vorresti come stylist?",
+     "Cosa va sempre evitato a una festa?"
+    ]
+   },
+   {
+    "q": "Dune o Avengers? Scegliete il film del weekend.",
+    "why": "Dall'articolo su Dunesday.",
+    "phrases": [
+     [
+      "I biglietti vanno comprati subito: finiscono in fretta.",
+      "Tickets must be bought right away: they sell out."
+     ],
+     [
+      "Secondo me Dune è un film più d'autore.",
+      "I think Dune is more of an auteur film."
+     ],
+     [
+      "Offro io i popcorn!",
+      "The popcorn is on me!"
+     ]
+    ],
+    "followups": [
+     "Hai visto i film precedenti?",
+     "Cosa ti aspetti dal Dottor Destino?",
+     "Preferisci la sala o il divano?"
+    ]
+   },
+   {
+    "q": "Social vietati sotto i 16 anni: giusto o no?",
+    "why": "Dall'articolo sull'Australia.",
+    "phrases": [
+     [
+      "Penso che sia difficile controllare l'età.",
+      "I think it's hard to check age."
+     ],
+     [
+      "Certe regole non vanno mai aggirate.",
+      "Some rules must never be circumvented."
+     ],
+     [
+      "Da adolescente usavo soprattutto MSN.",
+      "As a teenager I mostly used MSN."
+     ]
+    ],
+    "followups": [
+     "E in Italia cosa succede?",
+     "Come lo spiegheresti ai tuoi genitori?",
+     "Tu a che età hai avuto il primo account?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Il pigiama di Kevin va lavato, non ammirato!",
+    "Kevin's pyjamas need washing, not admiring!"
+   ],
+   [
+    "Il tuo piumone è andato sprecato: non ti alzi mai!",
+    "Your duvet went to waste: you never get up!"
+   ],
+   [
+    "Lui risponderà: «Le tue scarpe vanno nascoste, sono troppe.»",
+    "He'll answer: your shoes must be hidden, there are too many."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "La verità va detta.",
+   "Certe parole non vanno mai dette.",
+   "I debiti vanno saldati entro fine mese.",
+   "Secondo me è questione di gusti.",
+   "Boh, vediamo come va."
+  ],
+  "questions": [
+   [
+    "Dimmi una regola di casa che va rispettata.",
+    "va rispettata, vanno tolte, in casa mia"
+   ],
+   [
+    "Descrivi un look che ti ha fatto pensare a un film.",
+    "mi ricorda, credo che sia, secondo me"
+   ],
+   [
+    "Cosa non va mai detto in ufficio?",
+    "non va mai detto, non vanno dette, mica"
+   ],
+   [
+    "Un'opinione sui social per i minori.",
+    "penso che, sarebbe meglio, secondo me"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In palestra",
+   "Chiedi a qualcuno se ha finito con un attrezzo.",
+   [
+    "Scusa, hai finito qui?",
+    "Ci alterniamo?",
+    "Gli attrezzi vanno puliti dopo l'uso, giusto?"
+   ]
+  ],
+  [
+   "Al cinema",
+   "Chiedi due informazioni in biglietteria.",
+   [
+    "Due biglietti per le otto, grazie.",
+    "È in versione originale?",
+    "I biglietti vanno ritirati in cassa?"
+   ]
+  ],
+  [
+   "Al bar",
+   "Ordina e fai un commento al barista.",
+   [
+    "Un cappuccino e un cornetto, grazie.",
+    "Che freddo oggi, eh?",
+    "Mi fa un decaffeinato?"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Tratta il prezzo con un messaggio.",
+   [
+    "Ciao! Mi faresti 20 con spedizione?",
+    "È ancora disponibile?",
+    "Il cappotto va lavato a mano?"
+   ]
+  ],
+  [
+   "Al mercato",
+   "Chiedi come si conserva un prodotto.",
+   [
+    "Come va conservato il formaggio?",
+    "Questo va mangiato presto?",
+    "Me ne dà due etti?"
+   ]
+  ]
+ ],
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ]
+  ],
+  "drill": [
+   [
+    "Sabato mattina ___ al mercato di Porta Palazzo con Kevin.",
+    [
+     "sono andato",
+     "sono andata",
+     "ho andato"
+    ],
+    1,
+    "Sei tu il soggetto e «andare» vuole «essere»: andata.",
+    "andato-andata"
+   ],
+   [
+    "Resto ___ casa, ma domani vado ___ Milano e poi ___ palestra.",
+    [
+     "a … a … in",
+     "in … a … in",
+     "a … in … a"
+    ],
+    0,
+    "«A casa», città con «a», luogo chiuso come palestra con «in».",
+    "a-in-luoghi"
+   ],
+   [
+    "Mi sembra che Kevin ___ stanco oggi.",
+    [
+     "è",
+     "sia",
+     "sarà"
+    ],
+    1,
+    "Dopo «mi sembra che» per un'impressione: congiuntivo «sia».",
+    "congiuntivo-evitato"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "The truth must be told",
+   "La verità va detta."
+  ],
+  [
+   "Debts must be settled",
+   "I debiti vanno saldati."
+  ],
+  [
+   "It was destroyed",
+   "È andato distrutto."
+  ],
+  [
+   "Some words must never be said",
+   "Certe parole non vanno mai dette."
+  ],
+  [
+   "To get around the rules",
+   "Aggirare le regole."
+  ],
+  [
+   "To pass for an adult",
+   "Passare per adulta."
+  ],
+  [
+   "It's a matter of taste",
+   "È questione di gusti."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ],
+ "meta": "Fonti: Il Post (Cultura, 10-11 dicembre). Nessun export dell'app (data/latest.json assente): niente correzioni e nessun dato personale nuovo."
+}
