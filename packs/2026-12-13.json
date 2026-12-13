@@ -1,0 +1,1341 @@
+{
+ "version": 2,
+ "date": "2026-12-13",
+ "dateLabel": "Domenica 13 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi è domenica: MrBeast nel Colosseo, i venticinque di Sanremo (con un collettivo di Torino!) e i ristoranti cinesi che cambiano. In più, due particelle minuscole ma ovunque: «ne» e «ci».",
+  "notes": [
+   [
+    "Com'è la domenica? Cosa fai con Kevin oggi?",
+    "diario"
+   ],
+   [
+    "Qual è il tuo pranzo domenicale ideale?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», il congiuntivo. 5 minuti di esercizi.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Domenica a letto? Tre temi da discutere con Kevin",
+   "desc": "Colosseo, Sanremo e cena cinese: prompt di coppia e prese in giro.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "Ripeti 5 frasi e rispondi a voce in 30 secondi. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è la domenica? Cosa fai con Kevin oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Chi ha autorizzato MrBeast al Colosseo",
+   "desc": "Un youtuber, un monumento e due milioni di euro.",
+   "min": 7,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "art"
+  },
+  {
+   "id": "gr",
+   "title": "«Ce ne sono», «ne parliamo»: ci e ne",
+   "desc": "Quando «ne» sostituisce una parte, e perché «c'è ne» non esiste.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Una frase sola: chiedi a una persona in fila cosa ne pensa del posto dove siete.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Sanremo 2027: i nomi che non conosci",
+   "desc": "Rap, cantautori e i Tamango di Torino.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "music"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "C'è molta più Cina nei ristoranti cinesi",
+   "desc": "Dal manzo dei coniugi al jianbing di Torino.",
+   "min": 8,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "food"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Chi ha autorizzato MrBeast a girare al Colosseo",
+   "img": "art",
+   "meta": "Da Il Post, 7 minuti",
+   "min": 7,
+   "desc": "Il re di YouTube ha giocato di notte nel Colosseo. Roma dice: «Noi non sapevamo niente».",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/11/colosseo-mrbeast-polemica-gioco/",
+   "why": "Internet culture e patrimonio culturale: un caso perfetto per discutere con Kevin, e pieno di «ne» e «ci» naturali.",
+   "paragraphs": [
+    "Il youtuber più seguito del mondo, MrBeast, ha girato alcune scene della terza stagione di *Beast Games* dentro il Colosseo. Tutto è rimasto segreto fino a un breve {trailer|0} che ha rivelato il luogo e ha scatenato la polemica. Il Comune di Roma ha detto di non saperne niente: l'assessore alla cultura Massimiliano Smeriglio ha definito comprensibili le critiche dei cittadini, perché un grande monumento è diventato il set di un programma di intrattenimento, e secondo lui la città andava consultata.",
+    "Però la decisione non spettava al Comune. Il Parco archeologico del Colosseo (PArCo), un ente autonomo del Ministero della Cultura, gestisce il sito e ha approvato la richiesta. L'articolo trova strano che nessuno sia stato informato: forse la produzione voleva {evitare|1} anticipazioni sulla nuova stagione.",
+    "Le riprese si sono svolte di notte, tra il 12 e il 14 giugno 2026. La società di MrBeast ha versato due milioni di euro, che serviranno a completare i piani alti del Museo Palatino. Il programma, prodotto da Amazon, mette i concorrenti davanti a sfide strane o pericolose, e quest'anno il vincitore porta a casa cinque milioni di dollari.",
+    "MrBeast ha detto che nel Colosseo non giocava nessuno da millecinquecento anni, ma non è del tutto vero: nel 2024 Airbnb e Paramount avevano organizzato uno spettacolo in stile gladiatori per lanciare *Il gladiatore II*, e anche allora ci furono molte {critiche|2}. Il direttore del Parco, Simone Quilici, vuole rendere il sito più attraente anche per i romani, non solo per i turisti. Di casi simili ce ne sono stati altri: la cena privata alla Pinacoteca di Brera, a Milano, nel 2024, per esempio. Per chi gestisce i musei, affittare gli spazi è un modo per {incassare|3} denaro. E il Colosseo {attira|4} da sempre le celebrità: nel 2023 Elon Musk e Mark Zuckerberg avevano proposto di risolvere lì la loro sfida, che poi non si è mai fatta."
+   ],
+   "words": [
+    [
+     "il trailer",
+     "trailer",
+     "Il trailer è uscito ieri sera."
+    ],
+    [
+     "evitare",
+     "to avoid",
+     "Voglio evitare le riunioni inutili."
+    ],
+    [
+     "la critica",
+     "criticism",
+     "Ha ricevuto molte critiche."
+    ],
+    [
+     "incassare",
+     "to earn, to cash in",
+     "Il film ha incassato molto."
+    ],
+    [
+     "attirare",
+     "to attract",
+     "Il locale attira i giovani."
+    ]
+   ],
+   "gloss": {
+    "youtuber": [
+     "youtuber",
+     "il/la youtuber"
+    ],
+    "seguito": [
+     "followed",
+     "seguire"
+    ],
+    "girato": [
+     "filmed",
+     "girare un film"
+    ],
+    "scene": [
+     "scenes",
+     ""
+    ],
+    "stagione": [
+     "season",
+     ""
+    ],
+    "rivelato": [
+     "revealed",
+     ""
+    ],
+    "scatenato": [
+     "triggered, set off",
+     "scatenare"
+    ],
+    "polemica": [
+     "controversy",
+     ""
+    ],
+    "comune": [
+     "city council, municipality",
+     "il Comune"
+    ],
+    "assessore": [
+     "councillor (local government)",
+     ""
+    ],
+    "definito": [
+     "described as",
+     "definire"
+    ],
+    "comprensibili": [
+     "understandable",
+     ""
+    ],
+    "cittadini": [
+     "citizens, residents",
+     ""
+    ],
+    "monumento": [
+     "monument",
+     ""
+    ],
+    "intrattenimento": [
+     "entertainment",
+     ""
+    ],
+    "consultata": [
+     "consulted",
+     "consultare"
+    ],
+    "spettava": [
+     "was up to",
+     "spettare a"
+    ],
+    "ente": [
+     "body, agency",
+     "un ente autonomo"
+    ],
+    "approvato": [
+     "approved",
+     ""
+    ],
+    "richiesta": [
+     "request",
+     ""
+    ],
+    "anticipazioni": [
+     "spoilers, leaks",
+     ""
+    ],
+    "riprese": [
+     "filming",
+     "le riprese"
+    ],
+    "versato": [
+     "paid in",
+     "versare"
+    ],
+    "piani": [
+     "floors",
+     ""
+    ],
+    "concorrenti": [
+     "contestants",
+     ""
+    ],
+    "sfide": [
+     "challenges",
+     ""
+    ],
+    "vincitore": [
+     "winner",
+     ""
+    ],
+    "spettacolo": [
+     "show",
+     ""
+    ],
+    "lanciare": [
+     "to launch, promote",
+     ""
+    ],
+    "attraente": [
+     "attractive",
+     ""
+    ],
+    "affittare": [
+     "to rent out",
+     ""
+    ],
+    "spazi": [
+     "spaces",
+     ""
+    ],
+    "gestisce": [
+     "runs, manages",
+     "gestire"
+    ],
+    "celebrità": [
+     "celebrities",
+     ""
+    ],
+    "sfida": [
+     "challenge, fight",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Chi ha approvato le riprese?",
+     [
+      "Il Comune di Roma",
+      "Il Parco archeologico del Colosseo",
+      "Amazon"
+     ],
+     1,
+     "Il PArCo dipende dal Ministero della Cultura, non dal Comune."
+    ],
+    [
+     "Quanto ha pagato la società di MrBeast?",
+     [
+      "Un milione",
+      "Due milioni di euro",
+      "Cinque milioni"
+     ],
+     1,
+     "I soldi serviranno al Museo Palatino."
+    ],
+    [
+     "Perché l'idea del «mai nessuno nel Colosseo» non è vera?",
+     [
+      "C'era già stato uno spettacolo nel 2024",
+      "Il Colosseo era chiuso",
+      "MrBeast ha mentito sulla data"
+     ],
+     0,
+     "Airbnb e Paramount per *Il gladiatore II*."
+    ]
+   ],
+   "tellKevin": "«Affittare un monumento per un programma tv: giusto o sbagliato?» Ognuno difende una posizione. Usate «ne» almeno due volte: «Ne parlano tutti», «Non ne so niente»."
+  },
+  {
+   "title": "I cantanti di Sanremo 2027 che potreste non conoscere",
+   "img": "music",
+   "meta": "Da Il Post, 7 minuti",
+   "min": 7,
+   "desc": "Venticinque artisti in gara: un rapper, un collettivo di Torino e una cantautrice premiata al Tenco.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/12/cantanti-sanremo-2027-non-famosi/",
+   "why": "Musica e Torino: i Tamango sono torinesi, e hai molti nomi nuovi da ascoltare e commentare.",
+   "paragraphs": [
+    "Venerdì sono stati annunciati i venticinque artisti del Festival di Sanremo 2027, scelti dal nuovo direttore artistico Stefano De Martino. Accanto a nomi molto noti, come Annalisa, Loredana Bertè e Achille Lauro, e a due ex vincitori, Emma e Diodato, ci sono artisti meno conosciuti. Il Post ne presenta alcuni.",
+    "22simba (Andrea Meazza) ha 24 anni, è un rapper della provincia di Varese e ha collaborato con Marracash, Guè, Tedua e Massimo Pericolo. I suoi due album sono stati apprezzati per un rap tradizionale, con basi {essenziali|0} e testi arrabbiati. Lumiero, invece, è un cantautore milanese del 1997, cresciuto alla Barona: si ispira alla musica italiana degli anni Cinquanta e Sessanta e cita Gino Paoli come riferimento. Il suo primo disco è uscito nel 2026 e finora ha suonato soprattutto in festival indipendenti e circoli culturali.",
+    "FreshMula è un rapper bergamasco: le sue basi raffinate mescolano jazz, soul e gospel, e nei testi e nei video rimanda spesso alla cultura afroamericana. Il brano «We Have A Dream» richiama il discorso di Martin Luther King del 1963, e quest'estate ha aperto il concerto di Tyler, The Creator a Milano. Emma Nolde è nata nel 2000 in provincia di Pisa e unisce rock, pop alternativo ed elettronica in testi {introspettivi|1}. Ha pubblicato tre album, ha molta esperienza dal vivo e nel 2025 ha vinto il Premio Tenco per la migliore canzone con «Quello che deve essere sarà».",
+    "I Tamango sono un collettivo torinese, nato nel 2018 da tre amici del liceo e oggi composto da una quarantina di persone. La loro musica è difficile da {classificare|2}: cantautorato, soul, rock ed elettronica, e i concerti, con improvvisazione, costumi eccentrici e balli, somigliano quasi a uno spettacolo teatrale. Settembre è uno dei pochi giovani venuti dai talent: tre anni fa è arrivato in semifinale a X Factor, due anni fa ha vinto tra le Nuove Proposte di Sanremo con «Vertebre», diventata popolare su TikTok. Il suo pop è molto {standardizzato|3}, con ritornelli facili. Infine Centomilacarie, 22 anni, cantautore di Varese, ha pubblicato così poco che è ancora difficile inquadrarlo. Lavora con Maciste Dischi, l'{etichetta|4} indipendente che ha lanciato anche Gazzelle e Fulminacci, ed è noto soprattutto per due brani con MACE nel disco *MĀYĀ* (2024)."
+   ],
+   "words": [
+    [
+     "essenziale",
+     "essential, minimal",
+     "Mi piace uno stile essenziale."
+    ],
+    [
+     "introspettivo",
+     "introspective",
+     "Ha scritto un testo introspettivo."
+    ],
+    [
+     "classificare",
+     "to classify",
+     "È difficile classificare questo genere."
+    ],
+    [
+     "standardizzato",
+     "standardised",
+     "Un suono standardizzato."
+    ],
+    [
+     "l'etichetta",
+     "(record) label",
+     "L'etichetta ha pubblicato il disco."
+    ]
+   ],
+   "gloss": {
+    "annunciati": [
+     "announced",
+     ""
+    ],
+    "direttore": [
+     "director",
+     ""
+    ],
+    "artistico": [
+     "artistic",
+     ""
+    ],
+    "noti": [
+     "well known",
+     "noto"
+    ],
+    "vincitori": [
+     "winners",
+     ""
+    ],
+    "presenta": [
+     "introduces, presents",
+     "presentare"
+    ],
+    "provincia": [
+     "province, area around a city",
+     ""
+    ],
+    "collaborato": [
+     "collaborated",
+     "collaborare con"
+    ],
+    "apprezzati": [
+     "appreciated, praised",
+     ""
+    ],
+    "basi": [
+     "beats, instrumentals",
+     "la base"
+    ],
+    "testi": [
+     "lyrics",
+     "il testo"
+    ],
+    "arrabbiati": [
+     "angry",
+     ""
+    ],
+    "cantautore": [
+     "singer-songwriter",
+     ""
+    ],
+    "si ispira": [
+     "draws inspiration",
+     "ispirarsi a"
+    ],
+    "riferimento": [
+     "reference, role model",
+     ""
+    ],
+    "circoli": [
+     "clubs, small venues",
+     ""
+    ],
+    "raffinate": [
+     "refined",
+     ""
+    ],
+    "mescolano": [
+     "mix",
+     "mescolare"
+    ],
+    "rimanda": [
+     "refers back to",
+     "rimandare a"
+    ],
+    "richiama": [
+     "echoes, recalls",
+     "richiamare"
+    ],
+    "discorso": [
+     "speech",
+     ""
+    ],
+    "unisce": [
+     "combines",
+     "unire"
+    ],
+    "dal vivo": [
+     "live",
+     ""
+    ],
+    "collettivo": [
+     "collective",
+     ""
+    ],
+    "eccentrici": [
+     "eccentric",
+     ""
+    ],
+    "somigliano": [
+     "resemble",
+     "somigliare a"
+    ],
+    "semifinale": [
+     "semifinal",
+     ""
+    ],
+    "nuove proposte": [
+     "new talent (Sanremo section)",
+     ""
+    ],
+    "ritornelli": [
+     "choruses, hooks",
+     "il ritornello"
+    ],
+    "inquadrarlo": [
+     "to pin him down, categorise him",
+     "inquadrare"
+    ],
+    "lanciato": [
+     "launched",
+     ""
+    ],
+    "brani": [
+     "tracks",
+     "il brano"
+    ]
+   },
+   "quiz": [
+    [
+     "Chi ha scelto gli artisti di Sanremo 2027?",
+     [
+      "Amadeus",
+      "Stefano De Martino",
+      "Il Post"
+     ],
+     1,
+     "È il nuovo direttore artistico."
+    ],
+    [
+     "Che cosa hanno di speciale i Tamango?",
+     [
+      "Vengono da Torino e fanno concerti quasi teatrali",
+      "Sono un duo di rapper",
+      "Hanno vinto X Factor"
+     ],
+     0,
+     "Collettivo di circa quaranta persone, nato nel 2018."
+    ],
+    [
+     "Come è diventata popolare «Vertebre» di Settembre?",
+     [
+      "Su TikTok",
+      "Alla radio",
+      "In un film"
+     ],
+     0,
+     "Ha vinto tra le Nuove Proposte due anni fa."
+    ]
+   ],
+   "tellKevin": "«Quale dei venticinque di Sanremo ti incuriosisce di più?» Ascoltate un brano insieme e giudicatelo con «mi ricorda…» e «secondo me ne vale la pena». Chi lo trova più brutto ne paga il caffè."
+  },
+  {
+   "title": "C'è molta più Cina nei ristoranti cinesi",
+   "img": "food",
+   "meta": "Da Il Post, 8 minuti",
+   "min": 8,
+   "desc": "I figli degli immigrati portano in Italia le cucine regionali cinesi, dal Sichuan al nord-est.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/11/ristoranti-cinesi-italia-cucina/",
+   "why": "Cucina e cultura: dopo gli involtini primavera c'è un mondo da assaggiare, anche a Torino (jianbing!).",
+   "paragraphs": [
+    "In via Tuscolana, a Roma, c'è One Restaurant. L'hanno aperto nel 2019 alcuni giovani cinesi arrivati in Italia per studiare arte, con l'idea di far conoscere la cucina del Sichuan; lo chef viene da Chengdu. Il piatto simbolo è il «manzo dei coniugi», che secondo la tradizione risale agli anni Trenta: fette di manzo fredde con olio piccante e pepe del Sichuan, che {intorpidisce|0} la lingua.",
+    "Per decenni i ristoranti cinesi in Italia hanno offerto cibo economico, da famiglia, adattato ai gusti italiani: involtini primavera, ravioli al vapore, riso alla cantonese, pollo alle mandorle, gamberi in agrodolce. Molti menu sono ancora così, ma i locali nuovi propongono piatti meno noti, come gli spaghetti dan dan o il sangue d'anatra con l'intestino di vitello.",
+    "I primi immigrati cinesi sono arrivati negli anni Venti, soprattutto a Milano, dove facevano gli ambulanti e poi lavoravano nelle pelletterie. Il primo ristorante, lo Shanghai, avrebbe aperto a Roma nel 1949, vicino a Piazza di Spagna, e La Pagoda a Milano tredici anni dopo. Il {boom|1} è arrivato negli anni Ottanta e Novanta, dopo le riforme di Deng Xiaoping e le nuove ondate migratorie. Il ristorante dava a una famiglia un'attività propria e un lavoro ai parenti. All'inizio del 2025 in Italia vivevano circa 310.000 cittadini cinesi, la quarta comunità straniera, e nel 2024 più di un quarto lavorava nel settore di alberghi e ristoranti.",
+    "Le ricette sono cambiate con i gusti e gli ingredienti locali: il riso alla cantonese italiano ha di solito prosciutto cotto, piselli e uova, mentre in Cina può avere il *char siu*, maiale arrosto marinato. Anche i nomi dei piatti sono un {ostacolo|2}: in Italia i menu descrivono ingredienti e cotture, in Cina i nomi parlano di leggende o di aspetto. «Formiche che salgono sull'albero» sono vermicelli con carne macinata; le «teste di leone» sono grosse polpette di maiale.",
+    "Il cambiamento viene soprattutto dalla seconda generazione. A Bologna La Rosa, aperto quarant'anni fa da due immigrati dello Zhejiang, ha un erede vicino, Baoneki, dei figli, che servono lo *xiaochi*, piccoli spuntini di strada. A Milano Claudio Liu ha aperto nel 2007 il giapponese IYO, che ha preso la stella Michelin nel 2015; la sorella Giulia dirige Gong, ristorante cinese di alto livello con menu degustazione da 70 a 100 euro. Xin Ge Liu è arrivata a Firenze nel 2012 per studiare moda e oggi ha Il Gusto di Xinge, con dim sum {contemporanei|3}. A Prato, dove un tempo c'erano locali con menu diversi per italiani e cinesi, il ristorante Jun è specializzato nella cucina del nord-est. Lo street food si diffonde: il *roujiamo* da Master Moo a Bologna, il *jianbing* a Torino. Nel 2025 ha vinto MasterChef Italia Anna Yi Lan Zhang, milanese di genitori cinesi, e creator come Elena Zeng {insegnano|4} su Instagram la cucina cinese di casa."
+   ],
+   "words": [
+    [
+     "intorpidire",
+     "to numb",
+     "Il freddo mi intorpidisce le mani."
+    ],
+    [
+     "il boom",
+     "boom",
+     "C'è stato un boom di ristoranti."
+    ],
+    [
+     "l'ostacolo",
+     "obstacle",
+     "Il nome è un ostacolo per i turisti."
+    ],
+    [
+     "contemporaneo",
+     "contemporary",
+     "Cucina contemporanea."
+    ],
+    [
+     "insegnare",
+     "to teach",
+     "Insegna a cucinare su Instagram."
+    ]
+   ],
+   "gloss": {
+    "aperto": [
+     "opened",
+     ""
+    ],
+    "risale": [
+     "dates back",
+     "risalire a"
+    ],
+    "fette": [
+     "slices",
+     ""
+    ],
+    "olio": [
+     "oil",
+     ""
+    ],
+    "piccante": [
+     "spicy",
+     ""
+    ],
+    "pepe": [
+     "pepper",
+     ""
+    ],
+    "lingua": [
+     "tongue",
+     ""
+    ],
+    "economico": [
+     "cheap",
+     ""
+    ],
+    "mandorle": [
+     "almonds",
+     ""
+    ],
+    "involtini": [
+     "rolls",
+     ""
+    ],
+    "ravioli al vapore": [
+     "steamed dumplings",
+     ""
+    ],
+    "agrodolce": [
+     "sweet and sour",
+     ""
+    ],
+    "propongono": [
+     "offer",
+     "proporre"
+    ],
+    "anatra": [
+     "duck",
+     ""
+    ],
+    "vitello": [
+     "veal, calf",
+     ""
+    ],
+    "ambulanti": [
+     "street vendors",
+     ""
+    ],
+    "pelletterie": [
+     "leather workshops",
+     ""
+    ],
+    "ondate": [
+     "waves",
+     ""
+    ],
+    "migratorie": [
+     "migration (adj.)",
+     ""
+    ],
+    "attività": [
+     "business",
+     ""
+    ],
+    "parenti": [
+     "relatives",
+     ""
+    ],
+    "comunità": [
+     "community",
+     ""
+    ],
+    "settore": [
+     "sector",
+     ""
+    ],
+    "alberghi": [
+     "hotels",
+     ""
+    ],
+    "ricette": [
+     "recipes",
+     ""
+    ],
+    "prosciutto cotto": [
+     "cooked ham",
+     ""
+    ],
+    "piselli": [
+     "peas",
+     ""
+    ],
+    "arrosto": [
+     "roast",
+     ""
+    ],
+    "cotture": [
+     "cooking methods",
+     ""
+    ],
+    "macinata": [
+     "minced",
+     ""
+    ],
+    "polpette": [
+     "meatballs",
+     ""
+    ],
+    "erede": [
+     "heir, successor",
+     ""
+    ],
+    "spuntini": [
+     "snacks",
+     ""
+    ],
+    "stella": [
+     "star",
+     ""
+    ],
+    "degustazione": [
+     "tasting",
+     ""
+    ],
+    "diffonde": [
+     "spreads",
+     "diffondersi"
+    ]
+   },
+   "quiz": [
+    [
+     "Che cosa è il «manzo dei coniugi»?",
+     [
+      "Un dolce",
+      "Fette di manzo fredde con olio piccante",
+      "Un tipo di riso"
+     ],
+     1,
+     "Piatto simbolo di One Restaurant a Roma."
+    ],
+    [
+     "Quando è arrivato il boom dei ristoranti cinesi?",
+     [
+      "Anni Venti",
+      "Anni Ottanta e Novanta",
+      "Dopo il 2020"
+     ],
+     1,
+     "Dopo le riforme di Deng Xiaoping."
+    ],
+    [
+     "Chi spinge oggi il cambiamento?",
+     [
+      "I turisti",
+      "La seconda generazione",
+      "Le catene"
+     ],
+     1,
+     "I figli degli immigrati e gli studenti."
+    ]
+   ],
+   "tellKevin": "«Quando siamo andati l'ultima volta in un ristorante cinese, cosa abbiamo ordinato?» Programmate una cena nuova: jianbing a Torino o dim sum? Usate «ce n'è uno vicino» e «ne vale la pena»."
+  }
+ ],
+ "grammar": {
+  "id": "ci-ne-ce-ne",
+  "b2": "ci-ne",
+  "title": "«Ce ne sono», «ne parliamo»: ci e ne",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Due particelle minuscole che gli italiani usano in ogni frase: «Ne parliamo domani», «Non ce n'è più», «Me ne vado». Oggi chiariamo ne e ci e perché «c'è ne» non esiste.",
+  "sources": [
+   [
+    "Accademia della Crusca (Redazione Consulenza Linguistica, a cura di V. Gheno), «ce n'è» o «ce ne», ripubblicato da Linkiesta",
+    "https://www.linkiesta.it/2015/06/scrivere-correttamente-ce-ne-senza-dare-la-colpa-al-t9/"
+   ],
+   [
+    "Treccani, Vocabolario, «ne» (voce ne1)",
+    "https://www.treccani.it/vocabolario/ne1/"
+   ],
+   [
+    "Accademia della Crusca, «Ma ci sei o ci fai?» (il ci propredicativo), ripubblicato da Linkiesta",
+    "https://www.linkiesta.it/2025/01/ma-ci-sei-o-ci-fai-lo-spiega-laccademia-della-crusca/"
+   ]
+  ],
+  "theory": [
+   [
+    "Ne: cosa sostituisce",
+    "*Ne* è un pronome (o avverbio) atono che sostituisce «di ciò, di questo, di quello»: «Non *ne* vedo la necessità», «*Ne* parlerò ai nostri soci». Ha anche il valore *partitivo*, cioè «una parte di»: «Vorrei prender*ne* ancora», «Non *ne* vedo altre». E indica la provenienza («da lì»): «*Ne* è uscito con onore»."
+   ],
+   [
+    "Dove si mette",
+    "Di solito *ne* sta prima del verbo. Si attacca (enclitico) a infinito, gerundio, participio, imperativo affermativo e a *ecco*: «prender*ne*», «vatt*ene*», «ecco*ne* una dozzina». Con l'imperativo negativo sta prima: «non te *ne* andare». Con altri pronomi *ne* viene sempre per ultimo: «me *ne* vado», «se *ne* va». *Gli* + *ne* si scrive in una parola: «*gliene*»."
+   ],
+   [
+    "Ce n'è, ce ne sono",
+    "*Ce* è una forma antica di *ci* e si usa prima di *lo, la, li, le, ne*. Quindi: «*Ce n'è* per tutti» (= ce ne è), «*Non ce ne sono* più». Le forme «c'è ne», «ce né» e «ce nè» *non esistono*. Il trucco della Crusca: cambia persona, tempo o modo: se funziona «ce ne sono / ce n'era / ce ne sia», la forma è giusta."
+   ],
+   [
+    "Ci informale (colloquiale)",
+    "In romano e ormai in tutta Italia, nel parlato informale, *ci* può sostituire *lo* quando riprende un nome o un aggettivo che l'altro ha appena detto: «Sei un ignorante!» → «Ignorante *ci sarai* tu!». La Crusca lo chiama «ci propredicativo» e dice che non è standard: nello standard si direbbe «ignorante lo sarai tu». Da usare solo tra amici (Kevin!), non in un esame scritto."
+   ]
+  ],
+  "forms": {
+   "cap": "Ne in frasi e posizioni",
+   "head": [
+    "Valore",
+    "Esempio",
+    "Significato"
+   ],
+   "rows": [
+    [
+     "di ciò",
+     "Non ne vedo la necessità.",
+     "I don't see the need for it."
+    ],
+    [
+     "partitivo",
+     "Non ce ne sono più.",
+     "There aren't any more."
+    ],
+    [
+     "partitivo + infinito",
+     "Vorrei prenderne ancora.",
+     "I'd like to take some more."
+    ],
+    [
+     "provenienza",
+     "Ne è uscito con onore.",
+     "He came out of it with honour."
+    ],
+    [
+     "con altri pronomi",
+     "Me ne vado. / Non te ne andare.",
+     "I'm leaving. / Don't leave."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "C'è ne sono molti.",
+    "Ce ne sono molti.",
+    "«C'è ne» non esiste (Crusca): c'è «ce ne» con il verbo al plurale."
+   ],
+   [
+    "Ce né sono pochi.",
+    "Ce ne sono pochi.",
+    "«Ne» non porta l'accento: l'accento ci sarebbe nella congiunzione «né»."
+   ],
+   [
+    "Ne me vado.",
+    "Me ne vado.",
+    "Con altri pronomi, «ne» viene dopo: me ne, te ne, se ne."
+   ],
+   [
+    "Ieri sono andato al cinema.",
+    "Ieri sono andata al cinema.",
+    "Il tuo errore classico: «andare» con «essere» si accorda con te."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Ne partitivo (quantità)",
+    "gloss": "una parte di qualcosa",
+    "ex": [
+     [
+      "— Quanti caffè hai preso? — Ne ho presi tre.",
+      "How many coffees did you have? Three of them."
+     ],
+     [
+      "Di film su Dune ce ne sono già tre.",
+      "There are already three Dune films."
+     ]
+    ]
+   },
+   {
+    "h": "Ne = di ciò (argomento)",
+    "gloss": "per non ripetere «di questo»",
+    "ex": [
+     [
+      "MrBeast al Colosseo? Ne parlano tutti.",
+      "MrBeast at the Colosseum? Everyone's talking about it."
+     ],
+     [
+      "Il Comune ha detto di non saperne niente.",
+      "The city said it knew nothing about it."
+     ]
+    ]
+   },
+   {
+    "h": "Ce n'è / ce ne sono",
+    "gloss": "esserci + ne",
+    "ex": [
+     [
+      "Un ristorante del Sichuan a Torino? Ce n'è uno vicino a Porta Palazzo.",
+      "A Sichuan restaurant in Turin? There's one near Porta Palazzo."
+     ],
+     [
+      "Di kebab buoni non ce ne sono molti.",
+      "There aren't many good kebab places."
+     ]
+    ]
+   }
+  ],
+  "build": {
+   "prompt": "Dillo con ce ne: non ci sono più biglietti.",
+   "words": [
+    "Non",
+    "ce",
+    "ne",
+    "sono",
+    "più"
+   ],
+   "shuffle": [
+    3,
+    0,
+    4,
+    2,
+    1
+   ],
+   "hint": "Prima «ce ne», poi il verbo: Non ce ne sono più."
+  },
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Ci sono ancora biglietti per Dune? — No, non ___ ___ più. (ci + ne + essere)",
+    "ans": [
+     "ce ne sono"
+    ],
+    "why": "Ce ne sono: «ce» prima di «ne», verbo al plurale. Non esiste «c'è ne»."
+   },
+   {
+    "type": "trasforma",
+    "q": "Sostituisci con «ne»: Parleremo di questa polemica domani.",
+    "ans": [
+     "Ne parleremo domani.",
+     "Ne parleremo domani",
+     "Domani ne parleremo.",
+     "Domani ne parleremo"
+    ],
+    "why": "Ne = di questa polemica; va prima del verbo."
+   },
+   {
+    "type": "trasforma",
+    "q": "Sostituisci con «ne» (verbo all'infinito): Vorrei prendere ancora dei dolci.",
+    "ans": [
+     "Vorrei prenderne ancora.",
+     "Vorrei prenderne ancora",
+     "Ne vorrei prendere ancora.",
+     "Ne vorrei prendere ancora"
+    ],
+    "why": "Partitivo: con l'infinito «ne» si attacca (prenderne) oppure sta prima del verbo che regge."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale forma è corretta?",
+    "opts": [
+     "C'è ne sono tanti.",
+     "Ce ne sono tanti.",
+     "Ce né sono tanti."
+    ],
+    "correct": 1,
+    "why": "Per la Crusca «c'è ne» e «ce né» non esistono."
+   },
+   {
+    "type": "coniuga",
+    "q": "Luca è entrato al bar e ___ è uscito dopo un'ora. (ne)",
+    "ans": [
+     "ne"
+    ],
+    "label": "Completa",
+    "why": "Ne = da lì, provenienza."
+   },
+   {
+    "type": "trasforma",
+    "q": "Con «andarsene»: Io vado via, sono stanca.",
+    "ans": [
+     "Me ne vado, sono stanca.",
+     "Me ne vado, sono stanca",
+     "Io me ne vado, sono stanca.",
+     "Io me ne vado, sono stanca"
+    ],
+    "why": "Con altri pronomi «ne» viene per ultimo: me ne vado."
+   },
+   {
+    "type": "scegli",
+    "q": "«Stupido ci sei tu!» In questa frase informale, «ci» sostituisce…",
+    "opts": [
+     "lo (= stupido)",
+     "un luogo",
+     "a noi"
+    ],
+    "correct": 0,
+    "why": "È il «ci propredicativo» di cui parla la Crusca: informale, non standard."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su un ristorante o un locale che conosci usando «ne» e «ce n'è / ce ne sono».",
+    "why": ""
+   }
+  ],
+  "week": [
+   [
+    "passivo-andare",
+    "Ieri, sabato",
+    "«La verità va detta»: il passivo con andare",
+    "Obbligo, cose perse e la trappola dei tempi composti."
+   ],
+   [
+    "fare-infinito",
+    "Giovedì",
+    "«Mi sono fatta tagliare i capelli»: fare + infinito",
+    "Far fare, farsi fare e il dilemma «a» o «da»."
+   ],
+   [
+    "penso-che-sia",
+    "Mercoledì",
+    "«Penso che sia»: il congiuntivo che eviti",
+    "Quando serve davvero il congiuntivo."
+   ]
+  ],
+  "next": [
+   "Fare e ricevere complimenti senza imbarazzo",
+   "Frasi naturali per rispondere a un complimento e per farne uno a una persona nuova."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Affittare il Colosseo a un youtuber: giusto o no?",
+    "why": "Dall'articolo su MrBeast.",
+    "phrases": [
+     [
+      "Ne parlano tutti, ma io non ne so niente.",
+      "Everyone's talking about it, but I know nothing about it."
+     ],
+     [
+      "Di polemiche così ce ne sono tante.",
+      "There are lots of controversies like this."
+     ],
+     [
+      "Per me un monumento non va affittato.",
+      "In my view a monument shouldn't be rented."
+     ]
+    ],
+    "followups": [
+     "Cosa ne pensi tu?",
+     "Quale luogo non affitteresti mai?",
+     "Ci andresti, se ci fosse un concerto?"
+    ]
+   },
+   {
+    "q": "Chi vince Sanremo 2027? Fate le vostre scommesse.",
+    "why": "Dall'articolo su Sanremo.",
+    "phrases": [
+     [
+      "Secondo me ce la fanno i Tamango.",
+      "I think Tamango will do it."
+     ],
+     [
+      "Di rapper ce ne sono troppi.",
+      "There are too many rappers."
+     ],
+     [
+      "Ne ascoltiamo uno insieme?",
+      "Shall we listen to one together?"
+     ]
+    ],
+    "followups": [
+     "Hai mai visto Sanremo dall'inizio alla fine?",
+     "Quale cantante ti ricorda l'estate?",
+     "Chi ne paga il caffè?"
+    ]
+   },
+   {
+    "q": "Una cena cinese diversa: dim sum o jianbing?",
+    "why": "Dall'articolo sui ristoranti cinesi.",
+    "phrases": [
+     [
+      "Ce n'è uno nuovo vicino a casa.",
+      "There's a new one near home."
+     ],
+     [
+      "Non ne ho mai assaggiato uno così piccante.",
+      "I've never tried one so spicy."
+     ],
+     [
+      "Prendiamone due da dividere!",
+      "Let's get two to share!"
+     ]
+    ],
+    "followups": [
+     "Cosa hai ordinato l'ultima volta?",
+     "Quale piatto non assaggeresti mai?",
+     "Dove andiamo domenica prossima?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Di pigiami Kevin ne ha più di me: ce n'è uno per ogni umore!",
+    "Kevin has more pyjamas than me: one for every mood!"
+   ],
+   [
+    "Il piumone ne sa più di noi: ne ha sentite di tutti i colori.",
+    "The duvet knows more than us: it's heard it all."
+   ],
+   [
+    "Lui risponderà: «Di scarpe ce ne sono troppe, non ne vedo la necessità.»",
+    "He'll answer: there are too many shoes, I don't see the need."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Ne parliamo domani.",
+   "Non ce n'è più.",
+   "Me ne vado, sono stanca.",
+   "Di film così ce ne sono pochi.",
+   "Boh, vediamo come va."
+  ],
+  "questions": [
+   [
+    "Quanti caffè bevi al giorno? Rispondi con «ne».",
+    "ne bevo, ne prendo due, ce ne vogliono"
+   ],
+   [
+    "C'è un posto buono vicino a casa tua? Descrivilo.",
+    "ce n'è uno, ne vale la pena, lì ne fanno"
+   ],
+   [
+    "Cosa ne pensi di MrBeast al Colosseo?",
+    "ne penso, secondo me, penso che sia"
+   ],
+   [
+    "Un'opinione su Sanremo: hai un preferito?",
+    "ne conosco, ce ne sono, mi piace"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In palestra",
+   "Chiedi a qualcuno quanti set ne mancano.",
+   [
+    "Scusa, ne hai ancora per molto?",
+    "Ce ne sono altri liberi?",
+    "Ci alterniamo?"
+   ]
+  ],
+  [
+   "Al bar",
+   "Ordina e chiedi cosa ne pensa il barista.",
+   [
+    "Un cappuccino e un cornetto, grazie.",
+    "Ne avete ancora di integrali?",
+    "Che ne dice, quale mi consiglia?"
+   ]
+  ],
+  [
+   "Al mercato",
+   "Chiedi la quantità.",
+   [
+    "Me ne dà due etti?",
+    "Ce n'è ancora del pecorino?",
+    "Ne prendo un po' di più."
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Tratta il prezzo.",
+   [
+    "Ne hai altri simili?",
+    "È ancora disponibile?",
+    "Mi faresti 20 con spedizione?"
+   ]
+  ],
+  [
+   "Al ristorante",
+   "Chiedi un consiglio al cameriere.",
+   [
+    "Che piatti ne consiglia?",
+    "Ce n'è uno non piccante?",
+    "Ne prendiamo due da dividere."
+   ]
+  ]
+ ],
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ]
+  ],
+  "drill": [
+   [
+    "Domenica mattina ___ a correre al Parco del Valentino.",
+    [
+     "sono andato",
+     "sono andata",
+     "ho andato"
+    ],
+    1,
+    "Sei tu il soggetto e «andare» vuole «essere»: andata.",
+    "andato-andata"
+   ],
+   [
+    "Stasera cena ___ casa di Kevin, poi domani vado ___ Milano e dopo ___ cinema.",
+    [
+     "a … a … in",
+     "in … a … al",
+     "a … a … al"
+    ],
+    2,
+    "«A casa di» e «a» con le città; «al cinema» con l'articolo per il luogo.",
+    "a-in-luoghi"
+   ],
+   [
+    "Credo che il Colosseo ___ il monumento più visitato d'Italia.",
+    [
+     "è",
+     "sia",
+     "sarà"
+    ],
+    1,
+    "Dopo «credo che» di opinione: congiuntivo «sia».",
+    "congiuntivo-evitato"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "There aren't any more",
+   "Non ce ne sono più."
+  ],
+  [
+   "We'll talk about it tomorrow",
+   "Ne parliamo domani."
+  ],
+  [
+   "I'm leaving",
+   "Me ne vado."
+  ],
+  [
+   "It's worth it",
+   "Ne vale la pena."
+  ],
+  [
+   "I know nothing about it",
+   "Non ne so niente."
+  ],
+  [
+   "To pin someone down / categorise",
+   "Inquadrare."
+  ],
+  [
+   "A hard-to-classify band",
+   "Una band difficile da classificare."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ],
+ "meta": "Fonti: Il Post (Cultura, 11-12 dicembre). Grammatica verificata su Crusca e Treccani. Nessun export dell'app (data/latest.json assente): niente correzioni e nessun dato personale nuovo; le sezioni storia e «imparato» sono quelle del pacchetto precedente."
+}
