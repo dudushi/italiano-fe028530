@@ -1079,7 +1079,25 @@
   "next": [
    "Fare e ricevere complimenti senza imbarazzo",
    "Frasi naturali per rispondere a un complimento e per farne uno a una persona nuova."
-  ]
+  ],
+  "build": {
+   "prompt": "Dillo con il futuro anteriore: quando avrò finito, ti chiamo.",
+   "words": [
+    "Quando",
+    "avrò",
+    "finito",
+    "ti",
+    "chiamo"
+   ],
+   "shuffle": [
+    3,
+    0,
+    4,
+    2,
+    1
+   ],
+   "hint": "Prima la frase con «avrò finito», poi la principale: Quando avrò finito, ti chiamo."
+  }
  },
  "review": [],
  "kevin": {
