@@ -1,0 +1,1407 @@
+{
+ "version": 2,
+ "date": "2026-12-14",
+ "dateLabel": "Lunedì 14 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi è lunedì: Gotye contro Doechii (quanto costa un campionamento?), il «Dunesday» di mercoledì e Sorrentino su Netflix. In più il futuro anteriore: «Quando avrò finito…» e «Avrà perso il treno».",
+  "notes": [
+   [
+    "Com'è iniziata la settimana? Cosa ti aspetta oggi?",
+    "diario"
+   ],
+   [
+    "Cosa avrà fatto Kevin nel weekend mentre eri in palestra?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», il congiuntivo. 5 minuti di esercizi.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Lunedì mattina a letto? Tre temi da discutere con Kevin",
+   "desc": "Campionamenti, Dunesday e Sorrentino: prompt di coppia e prese in giro.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "Ripeti 5 frasi e rispondi a voce in 30 secondi. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è iniziata la settimana? Cosa ti aspetta oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Gotye fa causa a Doechii per «Anxiety»",
+   "desc": "Dieci milioni di dollari per una base musicale.",
+   "min": 7,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "music"
+  },
+  {
+   "id": "gr",
+   "title": "«Avrà dimenticato le chiavi»: il futuro anteriore",
+   "desc": "Prima di un momento futuro e ipotesi sul passato.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Una frase sola: chiedi a una persona in fila quale film vedrà a Natale.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Dunesday: Avengers e Dune insieme",
+   "desc": "Due film enormi, un solo mercoledì.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Sorrentino su Netflix: «Hanno tutti ragione»",
+   "desc": "Dal romanzo del 2010 a una serie in quattro episodi.",
+   "min": 8,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "art"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Gotye fa causa a Doechii per «Anxiety»",
+   "img": "music",
+   "meta": "Da Il Post, 6 minuti",
+   "min": 6,
+   "desc": "Il cantautore di «Somebody That I Used to Know» chiede dieci milioni di dollari alla rapper.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/12/gotye-causa-doechii-canzone-base/",
+   "why": "Musica e diritto d'autore: un caso da commentare con Kevin, con due futuri anteriori naturali.",
+   "paragraphs": [
+    "Il cantautore Gotye, il cui vero nome è Wouter De Backer, ha fatto causa alla rapper Doechii e alla casa discografica Universal Music Group. Chiede dieci milioni di dollari di {risarcimento|0}, perché secondo lui «Anxiety», uscita nel 2025, usa senza permesso la base della sua canzone più famosa, «Somebody That I Used to Know».",
+    "Il brano di Doechii è stato un grande successo e molti ascoltatori hanno riconosciuto subito la base. All'inizio del 2026 ha anche vinto un Grammy per il miglior video musicale, e in quell'occasione la rapper aveva {ringraziato|1} pubblicamente Gotye, riconoscendolo come autore.",
+    "Gotye però racconta un'altra versione: non ha mai dato l'autorizzazione, è stato contattato solo due giorni prima dell'uscita e non ha ricevuto «nemmeno un dollaro» dal successo del pezzo. Le trattative sono andate avanti per mesi, ma non hanno portato a nessun {accordo|2}.",
+    "Sarà un tribunale a decidere. Quando la causa sarà finita, avremo forse una regola più chiara su cosa si può prendere da una canzone altrui. Intanto resta una domanda che riguarda tutta la musica di oggi, piena di campionamenti: quanto basta {citare|3} un pezzo prima di dover pagare? Chi ascolta Doechii avrà già sentito quella melodia mille volte, ma {l'autore|4} è lui."
+   ],
+   "words": [
+    [
+     "il risarcimento",
+     "compensation, damages",
+     "Ha chiesto un risarcimento enorme."
+    ],
+    [
+     "ringraziare",
+     "to thank",
+     "Ho ringraziato Kevin per la cena."
+    ],
+    [
+     "l'accordo",
+     "agreement",
+     "Hanno trovato un accordo."
+    ],
+    [
+     "citare",
+     "to quote, to cite",
+     "Cita sempre i suoi autori preferiti."
+    ],
+    [
+     "l'autore",
+     "author, creator",
+     "L'autore del brano è belga."
+    ]
+   ],
+   "gloss": {
+    "cantautore": [
+     "singer-songwriter",
+     ""
+    ],
+    "vero nome": [
+     "real name",
+     ""
+    ],
+    "causa": [
+     "lawsuit",
+     "fare causa a = to sue"
+    ],
+    "rapper": [
+     "rapper",
+     ""
+    ],
+    "casa discografica": [
+     "record label",
+     ""
+    ],
+    "chiede": [
+     "asks for",
+     "chiedere"
+    ],
+    "dollari": [
+     "dollars",
+     ""
+    ],
+    "secondo lui": [
+     "according to him",
+     ""
+    ],
+    "uscita": [
+     "released",
+     "uscire"
+    ],
+    "senza permesso": [
+     "without permission",
+     ""
+    ],
+    "base": [
+     "backing track, beat",
+     ""
+    ],
+    "canzone": [
+     "song",
+     ""
+    ],
+    "più famosa": [
+     "most famous",
+     ""
+    ],
+    "brano": [
+     "track",
+     ""
+    ],
+    "successo": [
+     "hit, success",
+     ""
+    ],
+    "ascoltatori": [
+     "listeners",
+     ""
+    ],
+    "riconosciuto": [
+     "recognised",
+     "riconoscere"
+    ],
+    "vinto": [
+     "won",
+     "vincere"
+    ],
+    "miglior": [
+     "best",
+     ""
+    ],
+    "video musicale": [
+     "music video",
+     ""
+    ],
+    "occasione": [
+     "occasion",
+     ""
+    ],
+    "pubblicamente": [
+     "publicly",
+     ""
+    ],
+    "versione": [
+     "version",
+     ""
+    ],
+    "autorizzazione": [
+     "authorisation",
+     ""
+    ],
+    "contattato": [
+     "contacted",
+     "contattare"
+    ],
+    "nemmeno": [
+     "not even",
+     ""
+    ],
+    "pezzo": [
+     "track, piece",
+     ""
+    ],
+    "trattative": [
+     "negotiations",
+     ""
+    ],
+    "andate avanti": [
+     "went on",
+     ""
+    ],
+    "mesi": [
+     "months",
+     ""
+    ],
+    "portato": [
+     "led to",
+     "portare a"
+    ],
+    "tribunale": [
+     "court",
+     ""
+    ],
+    "decidere": [
+     "to decide",
+     ""
+    ],
+    "finita": [
+     "finished",
+     "finire"
+    ],
+    "regola": [
+     "rule",
+     ""
+    ],
+    "chiara": [
+     "clear",
+     ""
+    ],
+    "altrui": [
+     "someone else's",
+     "formale"
+    ],
+    "resta": [
+     "remains",
+     "restare"
+    ],
+    "riguarda": [
+     "concerns",
+     "riguardare"
+    ],
+    "campionamenti": [
+     "samples",
+     "il campionamento"
+    ],
+    "pagare": [
+     "to pay",
+     ""
+    ],
+    "melodia": [
+     "melody",
+     ""
+    ],
+    "mille volte": [
+     "a thousand times",
+     ""
+    ],
+    "sentito": [
+     "heard",
+     "sentire"
+    ],
+    "musica": [
+     "music",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Cosa chiede Gotye?",
+     [
+      "Un duetto con Doechii",
+      "Dieci milioni di dollari di risarcimento",
+      "Il ritiro del brano dalla radio"
+     ],
+     1,
+     "Ha fatto causa a Doechii e a Universal Music Group."
+    ],
+    [
+     "Quando è stato contattato Gotye?",
+     [
+      "Due giorni prima dell'uscita",
+      "Dopo i Grammy",
+      "Un anno prima"
+     ],
+     0,
+     "Dice di non aver mai autorizzato l'uso."
+    ],
+    [
+     "«Chi ascolta Doechii avrà già sentito quella melodia»: il futuro anteriore esprime…",
+     [
+      "Una scadenza",
+      "Un'ipotesi sul passato",
+      "Un ordine"
+     ],
+     1,
+     "Avrà sentito = probabilmente ha sentito (uso epistemico)."
+    ]
+   ],
+   "tellKevin": "«Se campioni una canzone famosa, devi pagare?» Difendete due posizioni opposte. Usate il futuro anteriore almeno una volta: «Avrà pensato che nessuno se ne accorgesse»."
+  },
+  {
+   "title": "Dunesday: Avengers e Dune escono lo stesso giorno",
+   "img": "cinema",
+   "meta": "Da Il Post, 6 minuti",
+   "min": 6,
+   "desc": "Due film enormi, un solo mercoledì: sarà il nuovo Barbenheimer?",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/11/avengers-dune-dunesday/",
+   "why": "Cinema e internet culture: tema perfetto per il weekend con Kevin e per il futuro anteriore delle scadenze.",
+   "paragraphs": [
+    "Mercoledì 16 dicembre in Europa (e il 18 in Nord America) escono nello stesso giorno *Avengers: Doomsday* e *Dune – Parte tre*. Il nome {Dunesday|0} richiama il «Barbenheimer» del 2023, quando *Barbie* e *Oppenheimer* arrivarono al cinema insieme e fecero {incassi|1} record.",
+    "I due film però sono molto diversi. *Avengers: Doomsday* è il trentanovesimo titolo del Marvel Cinematic Universe, punta a superare il miliardo di dollari e conta sulla nostalgia per il ritorno di Robert Downey Jr. *Dune – Parte tre* di Denis Villeneuve è più d'autore e spettacolare, ed è pensato per chi ama il cinema in grande formato, per esempio in IMAX 70mm.",
+    "Qualche analista pensa che i film non si faranno concorrenza, perché molti spettatori li vedranno entrambi e le uscite si distribuiranno per tutte le feste. Villeneuve, però, si è detto {deluso|2} dalla scelta di Disney e spera che il suo film riesca a resistere in sala.",
+    "Il Dunesday difficilmente avrà la stessa risonanza del Barbenheimer: allora il cinema usciva dalla pandemia e i due film erano quasi opposti, quindi più facili da trasformare in un {meme|3}. Quando sarà passato il Natale, vedremo chi avrà vinto davvero: i biglietti venduti, o il {passaparola|4}."
+   ],
+   "words": [
+    [
+     "il Dunesday",
+     "Dune + Wednesday: the double release",
+     "Il Dunesday divide gli appassionati."
+    ],
+    [
+     "l'incasso",
+     "box-office takings",
+     "L'incasso è stato altissimo."
+    ],
+    [
+     "deluso",
+     "disappointed",
+     "Sono rimasta delusa dal finale."
+    ],
+    [
+     "il meme",
+     "meme",
+     "Quella foto è diventata un meme."
+    ],
+    [
+     "il passaparola",
+     "word of mouth",
+     "Il film vive di passaparola."
+    ]
+   ],
+   "gloss": {
+    "mercoledì": [
+     "Wednesday",
+     ""
+    ],
+    "escono": [
+     "come out",
+     "uscire"
+    ],
+    "nello stesso giorno": [
+     "on the same day",
+     ""
+    ],
+    "richiama": [
+     "recalls",
+     "richiamare"
+    ],
+    "arrivarono": [
+     "arrived",
+     "arrivare"
+    ],
+    "fecero": [
+     "made",
+     "fare"
+    ],
+    "record": [
+     "record",
+     ""
+    ],
+    "diversi": [
+     "different",
+     ""
+    ],
+    "trentanovesimo": [
+     "39th",
+     ""
+    ],
+    "titolo": [
+     "title",
+     ""
+    ],
+    "punta a": [
+     "aims at",
+     "puntare a"
+    ],
+    "superare": [
+     "to exceed",
+     ""
+    ],
+    "miliardo": [
+     "billion",
+     ""
+    ],
+    "conta su": [
+     "counts on",
+     "contare su"
+    ],
+    "nostalgia": [
+     "nostalgia",
+     ""
+    ],
+    "ritorno": [
+     "return",
+     ""
+    ],
+    "d'autore": [
+     "auteur-driven",
+     ""
+    ],
+    "spettacolare": [
+     "spectacular",
+     ""
+    ],
+    "pensato per": [
+     "designed for",
+     "pensare"
+    ],
+    "grande formato": [
+     "large format",
+     ""
+    ],
+    "analista": [
+     "analyst",
+     ""
+    ],
+    "concorrenza": [
+     "competition",
+     "farsi concorrenza"
+    ],
+    "spettatori": [
+     "viewers",
+     ""
+    ],
+    "entrambi": [
+     "both",
+     ""
+    ],
+    "uscite": [
+     "releases",
+     ""
+    ],
+    "si distribuiranno": [
+     "will be spread out",
+     "distribuirsi"
+    ],
+    "feste": [
+     "holidays",
+     ""
+    ],
+    "scelta": [
+     "choice",
+     ""
+    ],
+    "spera": [
+     "hopes",
+     "sperare"
+    ],
+    "resistere": [
+     "to hold up",
+     ""
+    ],
+    "sala": [
+     "cinema screen, theatre",
+     ""
+    ],
+    "difficilmente": [
+     "hardly",
+     ""
+    ],
+    "risonanza": [
+     "resonance, buzz",
+     ""
+    ],
+    "pandemia": [
+     "pandemic",
+     ""
+    ],
+    "opposti": [
+     "opposite",
+     ""
+    ],
+    "trasformare": [
+     "to turn",
+     ""
+    ],
+    "biglietti": [
+     "tickets",
+     ""
+    ],
+    "venduti": [
+     "sold",
+     "vendere"
+    ]
+   },
+   "quiz": [
+    [
+     "Quando escono i due film in Europa?",
+     [
+      "Il 16 dicembre",
+      "Il 18 dicembre",
+      "A Natale"
+     ],
+     0,
+     "Il 18 vale per il Nord America."
+    ],
+    [
+     "Chi è il regista di Dune – Parte tre?",
+     [
+      "Christopher Nolan",
+      "Denis Villeneuve",
+      "Greta Gerwig"
+     ],
+     1,
+     "Il film è più d'autore e spettacolare."
+    ],
+    [
+     "«Quando sarà passato il Natale, vedremo chi avrà vinto»: «sarà passato» indica…",
+     [
+      "Un'azione finita prima di un altro momento futuro",
+      "Un ordine",
+      "Una sorpresa"
+     ],
+     0,
+     "Futuro anteriore temporale: prima passa il Natale, poi si vede."
+    ]
+   ],
+   "tellKevin": "«Quale dei due film vediamo per primo, e quale vedrà Kevin da solo?» Scommettete: chi avrà incassato di più il 31 dicembre?"
+  },
+  {
+   "title": "Sorrentino farà una serie Netflix da «Hanno tutti ragione»",
+   "img": "art",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 5,
+   "desc": "Il regista porta in tv il suo primo romanzo, con il cantante napoletano Tony Pagoda.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/11/sorrentino-serie-netflix/",
+   "why": "Cinema italiano e letteratura: vocabolario culturale utile per parlare con persone nuove.",
+   "paragraphs": [
+    "Paolo Sorrentino realizzerà per Netflix una serie tratta dal suo romanzo *Hanno tutti ragione*. Sarà divisa in quattro episodi e le riprese dovrebbero cominciare la prossima primavera.",
+    "Il cast non è ancora ufficiale, ma nelle ultime settimane si è parlato di Toni Servillo come {protagonista|0}. Servillo ha già lavorato con Sorrentino in molti film e sarebbe una scelta naturale.",
+    "Il libro è uscito nel 2010 per Feltrinelli ed è il primo romanzo del regista. Racconta Tony Pagoda, un cantante melodico napoletano in un momento difficile della sua vita, tra {successo|1}, vizi e malinconia.",
+    "Il personaggio non è nuovo: Tony Pagoda nasce da Tony Pisapia, che Servillo aveva interpretato in *L'uomo in più*, l'esordio di Sorrentino al cinema nel 2001. Quando la serie uscirà, i fan avranno aspettato più di vent'anni per rivedere quel {personaggio|2}, e molti avranno già riletto il libro per prepararsi. Resta da vedere se il tono ironico del romanzo {reggerà|3} in un formato così lungo."
+   ],
+   "words": [
+    [
+     "il protagonista",
+     "main character, lead",
+     "Il protagonista è un cantante."
+    ],
+    [
+     "il successo",
+     "success",
+     "Ha avuto un grande successo."
+    ],
+    [
+     "il personaggio",
+     "character",
+     "Il personaggio è molto ironico."
+    ],
+    [
+     "reggere",
+     "to hold up",
+     "Il film regge bene."
+    ],
+    [
+     "l'esordio",
+     "debut",
+     "L'esordio è del 2001."
+    ]
+   ],
+   "gloss": {
+    "realizzerà": [
+     "will make",
+     "realizzare"
+    ],
+    "serie": [
+     "series",
+     ""
+    ],
+    "tratta da": [
+     "based on",
+     "tratto da"
+    ],
+    "romanzo": [
+     "novel",
+     ""
+    ],
+    "divisa": [
+     "divided",
+     "dividere"
+    ],
+    "episodi": [
+     "episodes",
+     ""
+    ],
+    "riprese": [
+     "filming",
+     ""
+    ],
+    "dovrebbero": [
+     "should",
+     "dovere"
+    ],
+    "cominciare": [
+     "to begin",
+     ""
+    ],
+    "prossima": [
+     "next",
+     ""
+    ],
+    "primavera": [
+     "spring",
+     ""
+    ],
+    "cast": [
+     "cast",
+     ""
+    ],
+    "ufficiale": [
+     "official",
+     ""
+    ],
+    "settimane": [
+     "weeks",
+     ""
+    ],
+    "si è parlato di": [
+     "there was talk of",
+     ""
+    ],
+    "lavorato": [
+     "worked",
+     "lavorare"
+    ],
+    "sarebbe": [
+     "would be",
+     "essere"
+    ],
+    "scelta": [
+     "choice",
+     ""
+    ],
+    "naturale": [
+     "natural",
+     ""
+    ],
+    "libro": [
+     "book",
+     ""
+    ],
+    "uscito": [
+     "published, came out",
+     "uscire"
+    ],
+    "regista": [
+     "director",
+     ""
+    ],
+    "racconta": [
+     "tells",
+     "raccontare"
+    ],
+    "melodico": [
+     "melodic crooner",
+     ""
+    ],
+    "momento difficile": [
+     "hard moment",
+     ""
+    ],
+    "vizi": [
+     "vices",
+     ""
+    ],
+    "malinconia": [
+     "melancholy",
+     ""
+    ],
+    "nasce da": [
+     "originates from",
+     "nascere"
+    ],
+    "interpretato": [
+     "played",
+     "interpretare"
+    ],
+    "aveva interpretato": [
+     "had played",
+     ""
+    ],
+    "uscirà": [
+     "will be released",
+     "uscire"
+    ],
+    "aspettato": [
+     "waited",
+     "aspettare"
+    ],
+    "rivedere": [
+     "to see again",
+     ""
+    ],
+    "riletto": [
+     "reread",
+     "rileggere"
+    ],
+    "prepararsi": [
+     "to get ready",
+     ""
+    ],
+    "resta da vedere": [
+     "remains to be seen",
+     ""
+    ],
+    "tono": [
+     "tone",
+     ""
+    ],
+    "ironico": [
+     "ironic",
+     ""
+    ],
+    "formato": [
+     "format",
+     ""
+    ],
+    "lungo": [
+     "long",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quanti episodi avrà la serie?",
+     [
+      "Due",
+      "Quattro",
+      "Otto"
+     ],
+     1,
+     "Le riprese dovrebbero cominciare in primavera."
+    ],
+    [
+     "Chi interpreta forse Tony Pagoda?",
+     [
+      "Toni Servillo",
+      "Elio Germano",
+      "Pierfrancesco Favino"
+     ],
+     0,
+     "È una voce, non ancora ufficiale."
+    ],
+    [
+     "«I fan avranno aspettato più di vent'anni»: perché il futuro anteriore?",
+     [
+      "Anteriorità rispetto all'uscita della serie",
+      "Un'ipotesi sul passato",
+      "Un ordine"
+     ],
+     0,
+     "Prima si aspetta, poi esce la serie."
+    ]
+   ],
+   "tellKevin": "«Quale libro italiano vorresti vedere in serie?» Proponete un cast: chi lo interpreterà?"
+  }
+ ],
+ "grammar": {
+  "id": "futuro-anteriore",
+  "b2": "fut-ant",
+  "title": "«Avrà dimenticato le chiavi»: il futuro anteriore",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Non serve solo per il futuro: gli italiani lo usano ogni giorno per fare ipotesi sul passato («Avrà perso il treno») e per dire «prima questo, poi quello» («Quando avrò finito, ti chiamo»).",
+  "sources": [
+   [
+    "Treccani, Enciclopedia dell'Italiano, «Futuro anteriore» (voce di Elisa De Roberto, 2010)",
+    "https://www.treccani.it/enciclopedia/futuro-anteriore_(Enciclopedia-dell'Italiano)/"
+   ],
+   [
+    "Treccani, La grammatica italiana, «Futuro anteriore, indicativo»",
+    "https://www.treccani.it/enciclopedia/indicativo-futuro-anteriore_(La-grammatica-italiana)/"
+   ],
+   [
+    "Libreriamo (Patrizio Lo Votrico), «Lingua italiana: sai utilizzare il futuro anteriore correttamente?»",
+    "https://libreriamo.it/lingua-italiana/lingua-italiana-il-futuro-anteriore/"
+   ]
+  ],
+  "theory": [
+   [
+    "Come si forma",
+    "Il futuro anteriore è il futuro semplice di *avere* o *essere* + il participio passato: «*avrò finito*», «*sarò arrivata*», «*avranno dimenticato*». Con i verbi con *essere* il participio si accorda con il soggetto: «lei sarà andat*a*» (il tuo classico errore!)."
+   ],
+   [
+    "Valore 1: prima di un altro momento futuro",
+    "Indica un'azione futura che finisce *prima* di un'altra azione futura o di una scadenza: «Quando mia madre rientrerà, i bambini saranno già andati a dormire», «Alle otto *avrò finito* di cucinare». Funziona meglio con verbi che hanno una fine (finire, arrivare, laurearsi). Struttura: *quando / appena / dopo che / entro* + futuro anteriore, poi futuro semplice."
+   ],
+   [
+    "Valore 2: ipotesi sul passato (il più frequente nel parlato)",
+    "Con il futuro anteriore si fa una supposizione su qualcosa che è già successo: «Le luci sono accese: *avranno dimenticato* di spegnerle», «Non risponde: *avrà finito* tardi». Se sei sicura, usi il passato: «Ha finito tardi». Nota: l'ipotesi riguarda il passato, il momento in cui parli è il presente."
+   ],
+   [
+    "Altri valori e quando NON serve",
+    "Il valore concessivo: «*Avrà* pure *sposato* un uomo ricco, ma vive come una pezzente». Il valore retrospettivo, tipico di biografie e storia: «Prima di morire avrà ancora visto…». Per la grammatica Treccani il futuro anteriore *non è obbligatorio*: spesso si usa il futuro semplice nelle due frasi («Quando lo saprà, andrà su tutte le furie») e nel parlato anche il passato prossimo con valore di futuro: «Esco quando *ho finito*»."
+   ]
+  ],
+  "forms": {
+   "cap": "Futuro anteriore: tre usi",
+   "head": [
+    "Uso",
+    "Esempio",
+    "Significato"
+   ],
+   "rows": [
+    [
+     "Prima di un momento futuro",
+     "Quando avrò finito, ti chiamo.",
+     "When I've finished, I'll call you."
+    ],
+    [
+     "Scadenza",
+     "Entro venerdì avrò scritto il report.",
+     "By Friday I'll have written the report."
+    ],
+    [
+     "Ipotesi sul passato",
+     "Non risponde: avrà perso il telefono.",
+     "He's not answering: he must have lost his phone."
+    ],
+    [
+     "Concessivo",
+     "Avrà pure ragione, ma è antipatico.",
+     "He may well be right, but he's unpleasant."
+    ],
+    [
+     "Parlato (alternativa)",
+     "Esco quando ho finito.",
+     "I'll go out when I've finished."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Quando avrò finito, ti chiamerò. → Quando avrò finito, ti avrò chiamato.",
+    "Quando avrò finito, ti chiamerò.",
+    "Il futuro anteriore va solo nella frase che viene *prima*; la principale resta al futuro semplice."
+   ],
+   [
+    "Quando sarò arrivato a casa, ti scrivo. (lei)",
+    "Quando sarò arrivata a casa, ti scrivo.",
+    "Con «essere» il participio si accorda con te: arrivata."
+   ],
+   [
+    "Credo che avrà dimenticato.",
+    "Credo che abbia dimenticato. / Avrà dimenticato.",
+    "Con «credo che» serve il congiuntivo; per l'ipotesi pura basta il futuro anteriore da solo."
+   ],
+   [
+    "Ieri sono andato al cinema.",
+    "Ieri sono andata al cinema.",
+    "Il tuo errore classico: «andare» con «essere» si accorda con te."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Prima di un altro momento futuro",
+    "gloss": "quando / appena / dopo che + futuro anteriore",
+    "ex": [
+     [
+      "Quando avrò visto Dune, ti dirò se è meglio di Avengers.",
+      "When I've seen Dune, I'll tell you if it's better than Avengers."
+     ],
+     [
+      "Appena sarò uscita dall'ufficio, ti scrivo.",
+      "As soon as I've left the office, I'll text you."
+     ]
+    ]
+   },
+   {
+    "h": "Ipotesi sul passato",
+    "gloss": "supposizione: «probabilmente ha…»",
+    "ex": [
+     [
+      "Kevin non risponde: avrà ancora il telefono sotto il piumone.",
+      "Kevin isn't answering: he must still have his phone under the duvet."
+     ],
+     [
+      "Chi ascolta Doechii avrà già sentito quella melodia mille volte.",
+      "Anyone listening to Doechii has probably heard that melody a thousand times."
+     ]
+    ]
+   },
+   {
+    "h": "Scadenza",
+    "gloss": "entro + data + futuro anteriore",
+    "ex": [
+     [
+      "Entro Natale avrò trovato il cappotto vintage su Vinted.",
+      "By Christmas I'll have found the vintage coat on Vinted."
+     ],
+     [
+      "Tra un mese avrò finito il corso.",
+      "In a month I'll have finished the course."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Quando ___ (io, finire) la riunione, ti chiamo subito.",
+    "ans": [
+     "avrò finito"
+    ],
+    "why": "Finire vuole «avere»: avrò finito. Il futuro anteriore va nella frase che viene prima."
+   },
+   {
+    "type": "coniuga",
+    "q": "Appena Kevin ___ (alzarsi), preparerò il caffè. (futuro anteriore)",
+    "ans": [
+     "si sarà alzato"
+    ],
+    "label": "Completa",
+    "why": "Verbo riflessivo: essere + participio, accordo con Kevin → si sarà alzato."
+   },
+   {
+    "type": "trasforma",
+    "q": "Ipotesi sul passato: «Probabilmente Kevin ha dimenticato il telefono a casa.» Riscrivi con il futuro anteriore.",
+    "ans": [
+     "Kevin avrà dimenticato il telefono a casa.",
+     "Kevin avrà dimenticato il telefono a casa",
+     "Avrà dimenticato il telefono a casa Kevin.",
+     "Avrà dimenticato Kevin il telefono a casa."
+    ],
+    "why": "Supposizione: avrà dimenticato."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con «dopo che» e il futuro anteriore: Prima finirò il report. Poi andrò in palestra.",
+    "ans": [
+     "Dopo che avrò finito il report, andrò in palestra.",
+     "Dopo che avrò finito il report andrò in palestra.",
+     "Andrò in palestra dopo che avrò finito il report.",
+     "Andrò in palestra dopo che avrò finito il report"
+    ],
+    "why": "Dopo che + futuro anteriore, principale al futuro semplice."
+   },
+   {
+    "type": "scegli",
+    "q": "«Sono le nove e Luca non è ancora qui: ___ il tram.»",
+    "opts": [
+     "avrà perso",
+     "perderà",
+     "ha perso certamente"
+    ],
+    "correct": 0,
+    "why": "Ipotesi sul passato = futuro anteriore."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è più naturale nel parlato informale (secondo Treccani)?",
+    "opts": [
+     "Esco quando avrò finito di mangiare.",
+     "Esco quando ho finito di mangiare.",
+     "Esco quando finirò di aver mangiato."
+    ],
+    "correct": 1,
+    "why": "Nel parlato il passato prossimo sostituisce spesso il futuro anteriore; la terza non esiste."
+   },
+   {
+    "type": "coniuga",
+    "q": "Sei arrivata a casa? — Non so, ___ (lei, arrivare) da poco. (ipotesi)",
+    "ans": [
+     "sarà arrivata"
+    ],
+    "label": "Completa",
+    "why": "Essere + participio accordato: sarà arrivata."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi: una con «Quando avrò…» sui tuoi piani della settimana, una con un'ipotesi sul passato («avrà…») su cosa ha fatto Kevin oggi.",
+    "why": ""
+   }
+  ],
+  "week": [
+   [
+    "ci-ne",
+    "Ieri, domenica",
+    "«Ce ne sono», «ne parliamo»: ci e ne",
+    "Quando «ne» sostituisce una parte e perché «c'è ne» non esiste."
+   ],
+   [
+    "passivo-andare",
+    "Sabato",
+    "«La verità va detta»: il passivo con andare",
+    "Obbligo, cose perse e la trappola dei tempi composti."
+   ],
+   [
+    "fare-infinito",
+    "Giovedì",
+    "«Mi sono fatta tagliare i capelli»: fare + infinito",
+    "Far fare, farsi fare e il dilemma «a» o «da»."
+   ]
+  ],
+  "next": [
+   "Fare e ricevere complimenti senza imbarazzo",
+   "Frasi naturali per rispondere a un complimento e per farne uno a una persona nuova."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Se campioni una canzone, devi pagare? Gotye contro Doechii.",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "Avrà pensato che nessuno se ne accorgesse.",
+      "He must have thought nobody would notice."
+     ],
+     [
+      "Quando la causa sarà finita, sapremo la regola.",
+      "When the case is over, we'll know the rule."
+     ],
+     [
+      "Per me citare non basta: serve il permesso.",
+      "For me quoting isn't enough: you need permission."
+     ]
+    ],
+    "followups": [
+     "Quale canzone campioneresti tu?",
+     "Chi avrà ragione, secondo te?",
+     "Hai mai copiato un'idea senza dirlo?"
+    ]
+   },
+   {
+    "q": "Dunesday: quale film vediamo per primo?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "Quando avrò finito il lavoro, andiamo al cinema.",
+      "When I've finished work, let's go to the cinema."
+     ],
+     [
+      "Entro Natale avremo visto tutti e due.",
+      "By Christmas we'll have seen both."
+     ],
+     [
+      "Avrà già comprato i biglietti, scommetto.",
+      "He's probably already bought the tickets, I bet."
+     ]
+    ],
+    "followups": [
+     "IMAX o divano?",
+     "Chi dorme per primo?",
+     "Quanti popcorn ci vogliono?"
+    ]
+   },
+   {
+    "q": "Quale libro italiano trasformeresti in una serie?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "Quando sarà uscita la serie, la guarderemo insieme.",
+      "When the series is out, we'll watch it together."
+     ],
+     [
+      "Servillo ci avrà messo l'anima, come sempre.",
+      "Servillo will have put his heart into it, as always."
+     ],
+     [
+      "Di serie così ce ne sono poche.",
+      "There are few series like that."
+     ]
+    ],
+    "followups": [
+     "Chi vorresti come protagonista?",
+     "Hai letto il libro?",
+     "Che titolo daresti alla tua vita in serie?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Kevin avrà già dormito dieci ore e dirà che è stanco.",
+    "Kevin will have already slept ten hours and will say he's tired."
+   ],
+   [
+    "Quando avrà finito di stirarsi nel letto, sarà ora di pranzo.",
+    "By the time he's finished stretching in bed it'll be lunchtime."
+   ],
+   [
+    "Il piumone lo avrà adottato: ormai è un coinquilino.",
+    "The duvet will have adopted him: it's a flatmate now."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Quando avrò finito, ti chiamo.",
+   "Avrà perso il treno.",
+   "Entro venerdì avrò scritto il report.",
+   "Non risponde: avrà finito tardi.",
+   "Boh, vediamo come va."
+  ],
+  "questions": [
+   [
+    "Cosa avrai fatto entro la fine di questa settimana?",
+    "entro venerdì, avrò finito, avrò letto"
+   ],
+   [
+    "Un amico non risponde da ore: che ipotesi fai?",
+    "avrà perso, avrà dimenticato, sarà uscito"
+   ],
+   [
+    "Quando avrai finito il lavoro oggi, cosa farai?",
+    "quando avrò finito, appena sarò uscita"
+   ],
+   [
+    "Hai un'opinione su Dunesday? Che film vedi?",
+    "secondo me, penso che sia, ce n'è"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In palestra",
+   "Chiedi a qualcuno quando avrà finito la macchina.",
+   [
+    "Quando avrai finito, mi fai un cenno?",
+    "Hai ancora molte serie da fare?",
+    "Ci alterniamo?"
+   ]
+  ],
+  [
+   "Al bar",
+   "Ordina e fai una battuta sul tempo.",
+   [
+    "Un cappuccino e un cornetto, grazie.",
+    "Avrà piovuto tutta la notte, no?",
+    "Che ne dice, quale mi consiglia?"
+   ]
+  ],
+  [
+   "Al cinema",
+   "Chiedi alla cassa per Dunesday.",
+   [
+    "Per mercoledì avete ancora posti?",
+    "Quando avrete finito la prevendita?",
+    "Due biglietti in fondo, per favore."
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Tratta il prezzo.",
+   [
+    "Quando l'avrai spedito, mi mandi il tracking?",
+    "Mi faresti 20 con spedizione?",
+    "È ancora disponibile?"
+   ]
+  ],
+  [
+   "Al ristorante",
+   "Chiedi un consiglio.",
+   [
+    "Che piatti consiglia?",
+    "Quando avrete finito la cucina?",
+    "Prendiamo due piatti da dividere."
+   ]
+  ]
+ ],
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ]
+  ],
+  "drill": [
+   [
+    "Lunedì mattina Giulia è tornata tardi: ___ stanchissima.",
+    [
+     "è arrivato",
+     "è arrivata",
+     "ha arrivata"
+    ],
+    1,
+    "Sei tu il soggetto e «arrivare» vuole «essere»: arrivata.",
+    "andato-andata"
+   ],
+   [
+    "Domani pranzo ___ mensa, poi vado ___ Torino Esposizioni e la sera ___ cinema.",
+    [
+     "in … a … in",
+     "alla … a … al",
+     "a … in … al"
+    ],
+    1,
+    "«Alla mensa», «a» con le città, «al cinema» con l'articolo.",
+    "a-in-luoghi"
+   ],
+   [
+    "Non risponde ancora: secondo me ___ il telefono.",
+    [
+     "abbia perso",
+     "avrà perso",
+     "perde"
+    ],
+    1,
+    "Ipotesi sul passato: futuro anteriore (qui senza «credo che»).",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Penso che Kevin ___ già il film.",
+    [
+     "ha visto",
+     "abbia visto",
+     "avrà visto"
+    ],
+    1,
+    "Dopo «penso che» serve il congiuntivo: abbia visto.",
+    "congiuntivo-evitato"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "By Friday I'll have written it",
+   "Entro venerdì l'avrò scritto."
+  ],
+  [
+   "When I've finished, I'll call you",
+   "Quando avrò finito, ti chiamo."
+  ],
+  [
+   "He must have lost the train",
+   "Avrà perso il treno."
+  ],
+  [
+   "To sue someone",
+   "Fare causa a qualcuno."
+  ],
+  [
+   "Word of mouth",
+   "Il passaparola."
+  ],
+  [
+   "Don't hold your breath / we'll see",
+   "Resta da vedere."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ],
+ "meta": "Fonti: Il Post (Cultura, 11-12 dicembre), riscritto con parole mie. Grammatica verificata su Treccani (Enciclopedia dell'Italiano, La grammatica italiana) e Libreriamo (P. Lo Votrico). Nessun export dell'app (data/latest.json assente): niente correzioni e nessun dato personale nuovo; storia e «imparato» sono quelli del pacchetto precedente."
+}
