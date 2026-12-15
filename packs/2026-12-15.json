@@ -1,0 +1,1380 @@
+{
+ "version": 2,
+ "date": "2026-12-15",
+ "dateLabel": "Martedì 15 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi presepe e polemiche, fototessere analogiche (la fila a Parigi) e dieci film da vedere a Natale. In più, «il cui»: la parolina che ti fa parlare come un libro.",
+  "notes": [
+   [
+    "Com'è andato il tuo martedì? Cosa ti aspetta oggi?",
+    "diario"
+   ],
+   [
+    "Quale tradizione di Natale difende Kevin con più forza?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», il congiuntivo. 5 minuti di esercizi.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Presepe, fototessere e film: tre temi da discutere con Kevin",
+   "desc": "Tradizioni, foto vintage e cosa guardare a Natale: prompt e prese in giro.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "Ripeti 5 frasi e rispondi a voce in 30 secondi. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato il tuo martedì? Cosa ti aspetta oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Non è Natale senza le polemiche sul presepe",
+   "desc": "Perché un simbolo familiare diventa politico.",
+   "min": 7,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "art"
+  },
+  {
+   "id": "gr",
+   "title": "«La ragazza il cui cane…»: il cui, la cui, i cui, le cui",
+   "desc": "Il possesso nelle frasi relative, con l'articolo giusto.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Una frase sola: chiedi a una persona in fila che tradizione di Natale ha a casa.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Ah, le fototessere di una volta",
+   "desc": "Cabine analogiche e nostalgia.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "rack"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Dieci film del 2026 che potreste esservi persi",
+   "desc": "Dai premi di Cannes a Mubi e Netflix.",
+   "min": 8,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Non è Natale senza le polemiche sul presepe",
+   "img": "art",
+   "meta": "Da Il Post, 6 minuti",
+   "min": 6,
+   "desc": "Ogni dicembre il presepe diventa un terreno di scontro politico: ma l'uso politico non è una novità.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/14/uso-politico-presepe/",
+   "why": "Attualità e società: una notizia di cui si parla in Italia in questi giorni, con il «cui» possessivo che ricorre naturalmente.",
+   "paragraphs": [
+    "Per molte famiglie il presepe è soltanto una tradizione da rispettare ogni dicembre; per altri è diventato un {terreno|0} di scontro. Ogni anno, infatti, nascono polemiche che partono da episodi locali, spesso inventati o ingigantiti, e che quasi sempre tirano in mezzo le comunità straniere non cristiane.",
+    "Quest'anno il caso più importante riguarda il ministro dell'Istruzione Giuseppe Valditara, il cui messaggio alle scuole, arrivato il 7 dicembre, invita a valorizzare i simboli natalizi come occasione di integrazione. Pochi giorni dopo, in Piemonte, un consigliere della Lega ha proposto un {contributo|1} da 100-150 euro per ogni scuola che allestisce un presepe.",
+    "Secondo la sociologa Alberta Giorgi e il politologo Luca Ozzano, le cui analisi sono molto citate, molte controversie sono costruite ad arte. In Italia nessuna legge vieta il presepe nelle scuole, e le stesse comunità musulmane hanno più volte detto di non avere obiezioni. Il presepe, spiega Ozzano, è un simbolo comodo perché è amato da tutti e non crea i problemi di un simbolo apertamente {religioso|2}.",
+    "Del resto l'uso politico non è nuovo. Durante la Prima guerra mondiale l'albero di Natale fu presentato come un'usanza tedesca, e negli anni Trenta il fascismo trasformò il presepe in una {tradizione|3} tipicamente italiana, da contrapporre all'albero «nordico». Nel Sessantotto, invece, alcuni artisti lo riempirono di simboli di protesta. Oggi il ministero della Cultura vorrebbe candidarlo a patrimonio UNESCO, mentre la Lombardia ha stanziato seicentomila euro per {valorizzarlo|4}."
+   ],
+   "words": [
+    [
+     "il terreno di scontro",
+     "battleground",
+     "Il lavoro è diventato un terreno di scontro."
+    ],
+    [
+     "il contributo",
+     "grant, contribution",
+     "Ho ricevuto un contributo per il corso."
+    ],
+    [
+     "religioso",
+     "religious",
+     "È un simbolo religioso."
+    ],
+    [
+     "la tradizione",
+     "tradition",
+     "È una tradizione di famiglia."
+    ],
+    [
+     "valorizzare",
+     "to promote, to make the most of",
+     "Vogliono valorizzare il centro storico."
+    ]
+   ],
+   "gloss": {
+    "polemiche": [
+     "controversies",
+     ""
+    ],
+    "episodi": [
+     "incidents",
+     ""
+    ],
+    "ingigantiti": [
+     "blown out of proportion",
+     "ingigantire"
+    ],
+    "tirano in mezzo": [
+     "drag in",
+     "tirare in mezzo"
+    ],
+    "comunità": [
+     "communities",
+     ""
+    ],
+    "straniere": [
+     "foreign",
+     ""
+    ],
+    "ministro": [
+     "minister",
+     ""
+    ],
+    "messaggio": [
+     "message",
+     ""
+    ],
+    "invita": [
+     "invites",
+     "invitare"
+    ],
+    "simboli": [
+     "symbols",
+     ""
+    ],
+    "natalizi": [
+     "Christmas (adj.)",
+     ""
+    ],
+    "occasione": [
+     "opportunity",
+     ""
+    ],
+    "integrazione": [
+     "integration",
+     ""
+    ],
+    "consigliere": [
+     "councillor",
+     ""
+    ],
+    "allestisce": [
+     "sets up",
+     "allestire"
+    ],
+    "sociologa": [
+     "sociologist",
+     ""
+    ],
+    "politologo": [
+     "political scientist",
+     ""
+    ],
+    "analisi": [
+     "analyses",
+     ""
+    ],
+    "citate": [
+     "quoted",
+     "citare"
+    ],
+    "controversie": [
+     "disputes",
+     ""
+    ],
+    "costruite ad arte": [
+     "deliberately manufactured",
+     ""
+    ],
+    "vieta": [
+     "forbids",
+     "vietare"
+    ],
+    "obiezioni": [
+     "objections",
+     ""
+    ],
+    "comodo": [
+     "convenient",
+     ""
+    ],
+    "apertamente": [
+     "openly",
+     ""
+    ],
+    "uso": [
+     "use",
+     ""
+    ],
+    "usanza": [
+     "custom",
+     ""
+    ],
+    "tedesca": [
+     "German",
+     ""
+    ],
+    "negli anni Trenta": [
+     "in the 1930s",
+     ""
+    ],
+    "contrapporre": [
+     "to set against",
+     ""
+    ],
+    "nordico": [
+     "Nordic",
+     ""
+    ],
+    "Sessantotto": [
+     "the protests of 1968",
+     ""
+    ],
+    "protesta": [
+     "protest",
+     ""
+    ],
+    "patrimonio": [
+     "heritage",
+     ""
+    ],
+    "candidarlo": [
+     "nominate it",
+     "candidare"
+    ],
+    "stanziato": [
+     "allocated",
+     "stanziare"
+    ],
+    "seicentomila": [
+     "600,000",
+     ""
+    ],
+    "albero di Natale": [
+     "Christmas tree",
+     ""
+    ],
+    "presepe": [
+     "nativity scene",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Chi ha mandato una circolare alle scuole il 7 dicembre?",
+     [
+      "Il ministro Valditara",
+      "Giorgia Meloni",
+      "Alberta Giorgi"
+     ],
+     0,
+     "Il messaggio invita a valorizzare presepe e albero."
+    ],
+    [
+     "Secondo gli esperti, perché il presepe è un simbolo comodo per la politica?",
+     [
+      "Perché è proibito",
+      "Perché è molto amato e meno religioso di altri simboli",
+      "Perché è nuovo"
+     ],
+     1,
+     "Piace a tutti e non crea i problemi di un simbolo apertamente religioso."
+    ],
+    [
+     "«Le cui analisi sono molto citate»: «le cui» concorda con…",
+     [
+      "Giorgi e Ozzano",
+      "analisi",
+      "citate"
+     ],
+     1,
+     "L'articolo concorda con il nome che segue: le analisi."
+    ]
+   ],
+   "tellKevin": "«Il presepe a casa: tradizione o polemica?» Raccontate cosa facevate a Natale da bambini. Provate a usare «il cui»: «mia nonna, il cui presepe occupava mezza stanza…»"
+  },
+  {
+   "title": "Ah, le fototessere di una volta",
+   "img": "rack",
+   "meta": "Da Il Post, 6 minuti",
+   "min": 6,
+   "desc": "Restano poche centinaia di cabine analogiche nel mondo, ma i ventenni fanno la fila per usarle.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/13/fototessere-cabine-fotografiche/",
+   "why": "Vintage, internet culture e nostalgia: perfetto per chi ama Vinted e il look anni Novanta.",
+   "paragraphs": [
+    "A novembre, durante Paris Photo, davanti a una vecchia cabina analogica si formava spesso una lunga {fila|0}. L'aveva portata il centro italiano CAMERA, e in quattro giorni ha prodotto 1.620 strisce di foto. La macchina è stata fornita da Autofoto, un collettivo britannico che restaura vecchi apparecchi fotografici.",
+    "La differenza con le cabine di oggi è tecnica: quelle digitali usano un sensore e stampano dopo, mentre le analogiche espongono direttamente la carta, che viene sviluppata, lavata e asciugata dentro la macchina. Le prime sono sparite alla fine degli anni Novanta, perché con quelle digitali si può controllare lo scatto sullo schermo. Con le analogiche si aspetta qualche minuto e non c'è una seconda {possibilità|1}.",
+    "Secondo una stima di *Le Monde*, ne restano circa duecento nel mondo, e in Europa solo una dozzina di tecnici sa ripararle. Eddy Bourgeois e Virginie Voisneau, i cui macchinari salvati dalla rottamazione sono ormai famosi, li recuperano da quasi vent'anni. A Parigi, nella cabina di Montmartre, quattro foto in bianco e nero costano sei euro.",
+    "L'idea nacque nel 1925 a New York con il Photomaton di Anatol Josepho, e poi arrivò anche nell'arte: da Andy Warhol a Franco Vaccari, che nel 1972 ne mise una alla Biennale di Venezia. Oggi il {fascino|2} sta nel bianco e nero, nella grana e nel contrasto che una volta si imitavano con i filtri di Instagram. Per il critico Denis Curti, il gesto diventa un {rito|3} condiviso e non un selfie veloce: e la striscia si può tagliare, così ognuno si porta a casa il proprio {ricordo|4}."
+   ],
+   "words": [
+    [
+     "la fila",
+     "queue",
+     "C'è sempre una fila lunghissima."
+    ],
+    [
+     "la possibilità",
+     "chance, possibility",
+     "Non ho avuto la possibilità di rispondere."
+    ],
+    [
+     "il fascino",
+     "charm, appeal",
+     "Il vintage ha un grande fascino."
+    ],
+    [
+     "il rito",
+     "ritual",
+     "Il caffè è il mio rito del mattino."
+    ],
+    [
+     "il ricordo",
+     "memory, keepsake",
+     "Questa foto è un bel ricordo."
+    ]
+   ],
+   "gloss": {
+    "cabina": [
+     "booth",
+     ""
+    ],
+    "analogica": [
+     "analogue",
+     ""
+    ],
+    "formava": [
+     "formed",
+     "formarsi"
+    ],
+    "strisce": [
+     "strips",
+     ""
+    ],
+    "fornita": [
+     "supplied",
+     "fornire"
+    ],
+    "collettivo": [
+     "collective",
+     ""
+    ],
+    "restaura": [
+     "restores",
+     "restaurare"
+    ],
+    "apparecchi": [
+     "devices",
+     ""
+    ],
+    "digitali": [
+     "digital",
+     ""
+    ],
+    "sensore": [
+     "sensor",
+     ""
+    ],
+    "stampano": [
+     "print",
+     "stampare"
+    ],
+    "espongono": [
+     "expose",
+     "esporre"
+    ],
+    "carta": [
+     "paper",
+     ""
+    ],
+    "sviluppata": [
+     "developed",
+     "sviluppare"
+    ],
+    "lavata": [
+     "washed",
+     ""
+    ],
+    "asciugata": [
+     "dried",
+     ""
+    ],
+    "sparite": [
+     "disappeared",
+     "sparire"
+    ],
+    "scatto": [
+     "shot",
+     ""
+    ],
+    "schermo": [
+     "screen",
+     ""
+    ],
+    "stima": [
+     "estimate",
+     ""
+    ],
+    "dozzina": [
+     "about twelve",
+     ""
+    ],
+    "tecnici": [
+     "technicians",
+     ""
+    ],
+    "ripararle": [
+     "to repair them",
+     "riparare"
+    ],
+    "macchinari": [
+     "machinery",
+     ""
+    ],
+    "rottamazione": [
+     "scrapping",
+     ""
+    ],
+    "recuperano": [
+     "salvage",
+     "recuperare"
+    ],
+    "nacque": [
+     "was born",
+     "nascere"
+    ],
+    "bianco e nero": [
+     "black and white",
+     ""
+    ],
+    "grana": [
+     "grain",
+     ""
+    ],
+    "contrasto": [
+     "contrast",
+     ""
+    ],
+    "imitavano": [
+     "imitated",
+     "imitare"
+    ],
+    "filtri": [
+     "filters",
+     ""
+    ],
+    "gesto": [
+     "gesture",
+     ""
+    ],
+    "condiviso": [
+     "shared",
+     ""
+    ],
+    "tagliare": [
+     "to cut",
+     ""
+    ],
+    "fototessere": [
+     "passport photos",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quante strisce ha prodotto la cabina a Paris Photo?",
+     [
+      "162",
+      "1.620",
+      "16.200"
+     ],
+     1,
+     "In quattro giorni."
+    ],
+    [
+     "Cosa distingue una cabina analogica da una digitale?",
+     [
+      "Espone direttamente la carta",
+      "Usa un sensore",
+      "Costa meno"
+     ],
+     0,
+     "La carta viene sviluppata dentro la macchina."
+    ],
+    [
+     "«Eddy Bourgeois e Virginie Voisneau, i cui macchinari…»: «i cui» concorda con…",
+     [
+      "Eddy e Virginie",
+      "macchinari",
+      "salvati"
+     ],
+     1,
+     "L'articolo segue il nome posseduto: i macchinari (maschile plurale)."
+    ]
+   ],
+   "tellKevin": "«Facciamo una fototessera vera?» Descrivete la vostra foto più imbarazzante, quella «il cui ricordo ancora vi fa ridere». Chi fa la posa più strana?"
+  },
+  {
+   "title": "Dieci film del 2026 che potreste esservi persi",
+   "img": "cinema",
+   "meta": "Da Il Post, 6 minuti",
+   "min": 6,
+   "desc": "Dopo i blockbuster, la lista dei film meno visti ma presenti in tutte le classifiche di fine anno.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/13/film-2026/",
+   "why": "Cinema per le serate di Natale con Kevin, e vocabolario per parlare di film con persone nuove.",
+   "paragraphs": [
+    "Mentre tutti parlano di *Odyssey* di Nolan e dei grandi {incassi|0} di fine anno, Il Post ha messo insieme dieci film più piccoli che però sono finiti nelle classifiche di *New Yorker*, *New York Times* e *Sight and Sound*. L'elenco non è in ordine di preferenza.",
+    "Due titoli hanno vinto il premio per la miglior regia a Cannes: *La bola negra*, dei registi spagnoli Calvo e Ambrossi, ispirato a un testo incompiuto di Lorca e uscito in Italia a gennaio, e *Fatherland* di Pawel Pawlikowski, il cui protagonista è lo scrittore Thomas Mann, di ritorno in Germania dopo l'esilio americano. Più cupo è *Minotaur* di Zvyagintsev, un {thriller|1} ambientato in Russia nel 2022.",
+    "Per chi ama l'horror ironico c'è *Camp Miasma*, di Jane Schoenbrun, che usa i cliché dei film di paura per parlare di identità e di corpo. Si vede su Mubi. Tra i film d'autore c'è anche *All'improvviso* di Hamaguchi, che dura più di tre ore e il cui {ritmo|2} è volutamente lento, e *Possible Love* di Lee Chang-dong, su Netflix.",
+    "Chiudono la lista *La Gradiva*, l'opera prima di Marine Atlan, ambientata tra Napoli e Pompei con una {classe|3} di liceali francesi, e *Paper Tiger* di James Gray, che racconta due fratelli nel Queens. Gray ha girato nel quartiere in cui è cresciuto, e quindi il film ha un tono molto {personale|4}."
+   ],
+   "words": [
+    [
+     "l'incasso",
+     "box-office takings",
+     "L'incasso del film è stato enorme."
+    ],
+    [
+     "il thriller",
+     "thriller",
+     "Preferisco un thriller a una commedia."
+    ],
+    [
+     "il ritmo",
+     "pace, rhythm",
+     "Il ritmo del film è lento."
+    ],
+    [
+     "la classe",
+     "class",
+     "Siamo in classe da tre anni."
+    ],
+    [
+     "personale",
+     "personal",
+     "È un film molto personale."
+    ]
+   ],
+   "gloss": {
+    "messo insieme": [
+     "put together",
+     "mettere insieme"
+    ],
+    "classifiche": [
+     "rankings",
+     ""
+    ],
+    "elenco": [
+     "list",
+     ""
+    ],
+    "ordine": [
+     "order",
+     ""
+    ],
+    "preferenza": [
+     "preference",
+     ""
+    ],
+    "titoli": [
+     "titles",
+     ""
+    ],
+    "premio": [
+     "award",
+     ""
+    ],
+    "miglior regia": [
+     "best director",
+     ""
+    ],
+    "registi": [
+     "directors",
+     ""
+    ],
+    "ispirato": [
+     "inspired",
+     "ispirare"
+    ],
+    "incompiuto": [
+     "unfinished",
+     ""
+    ],
+    "uscito": [
+     "released",
+     "uscire"
+    ],
+    "scrittore": [
+     "writer",
+     ""
+    ],
+    "ritorno": [
+     "return",
+     ""
+    ],
+    "esilio": [
+     "exile",
+     ""
+    ],
+    "cupo": [
+     "dark, gloomy",
+     ""
+    ],
+    "ambientato": [
+     "set in",
+     "ambientare"
+    ],
+    "ironico": [
+     "ironic",
+     ""
+    ],
+    "cliché": [
+     "clichés",
+     ""
+    ],
+    "paura": [
+     "fear",
+     ""
+    ],
+    "identità": [
+     "identity",
+     ""
+    ],
+    "corpo": [
+     "body",
+     ""
+    ],
+    "film d'autore": [
+     "arthouse films",
+     ""
+    ],
+    "dura": [
+     "lasts",
+     "durare"
+    ],
+    "volutamente": [
+     "deliberately",
+     ""
+    ],
+    "lento": [
+     "slow",
+     ""
+    ],
+    "opera prima": [
+     "debut feature",
+     ""
+    ],
+    "liceali": [
+     "high-school students",
+     ""
+    ],
+    "racconta": [
+     "tells",
+     "raccontare"
+    ],
+    "fratelli": [
+     "brothers",
+     ""
+    ],
+    "quartiere": [
+     "neighbourhood",
+     ""
+    ],
+    "cresciuto": [
+     "grew up",
+     "crescere"
+    ],
+    "tono": [
+     "tone",
+     ""
+    ],
+    "girato": [
+     "shot (a film)",
+     "girare"
+    ],
+    "horror": [
+     "horror",
+     ""
+    ],
+    "commedia": [
+     "comedy",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quali film hanno vinto il premio per la regia a Cannes?",
+     [
+      "La bola negra e Fatherland",
+      "Odyssey e Minotaur",
+      "Paper Tiger e La Gradiva"
+     ],
+     0,
+     "Calvo/Ambrossi e Pawlikowski."
+    ],
+    [
+     "Dove si può vedere «Camp Miasma»?",
+     [
+      "Su Mubi",
+      "Su Netflix",
+      "Solo al cinema"
+     ],
+     0,
+     "Si vede su Mubi."
+    ],
+    [
+     "«Hamaguchi, il cui ritmo è volutamente lento»: perché «il cui»?",
+     [
+      "Possesso: il ritmo del film",
+      "Perché Hamaguchi è plurale",
+      "Per evitare «che»"
+     ],
+     0,
+     "Il cui = del quale; il nome posseduto è «ritmo» (maschile singolare)."
+    ]
+   ],
+   "tellKevin": "«Quale di questi dieci film vediamo la sera di Natale?» Sceglietene uno ciascuno e difendetelo in 30 secondi. Usate «il cui»: «un regista il cui film ho amato…»"
+  }
+ ],
+ "grammar": {
+  "id": "il-cui",
+  "b2": "il-cui",
+  "title": "«La ragazza il cui cane…»: il cui, la cui, i cui, le cui",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Serve per raccontare in una frase sola persone e cose collegate («Kevin, il cui piumone è più famoso di lui»). Fa la differenza tra un italiano a scuola e uno elegante, e all'esame CILS/CELI è una trappola classica.",
+  "sources": [
+   [
+    "Treccani, Vocabolario, «cui»",
+    "https://www.treccani.it/vocabolario/cui/"
+   ],
+   [
+    "Treccani, La grammatica italiana, «Pronomi relativi»",
+    "https://www.treccani.it/enciclopedia/pronomi-relativi_(La-grammatica-italiana)/"
+   ],
+   [
+    "UNC Chapel Hill, Learn Italian, «Relative pronouns» (sezione «Il cui»)",
+    "https://learnitalian.web.unc.edu/home/pronouns/relative-pronouns/"
+   ]
+  ],
+  "theory": [
+   [
+    "Come si forma",
+    "*Il cui / la cui / i cui / le cui* = «del quale / della quale…». *Cui* non cambia mai; cambia solo l'articolo, e **concorda con il nome che viene dopo**, non con la persona o la cosa di cui si parla prima. Treccani spiega che quando *cui* sta tra l'articolo e il nome ha valore di aggettivo e non vuole *di*: «il cui nome», «la cui fama», «ai cui meriti»."
+   ],
+   [
+    "Come è costruita la frase",
+    "Schema: *nome A* + (*preposizione* +) **articolo + cui + nome B** + resto. Esempio: «Lo studente *i cui genitori* sono senatori è molto timido»: «i» concorda con «genitori» (B), non con «studente» (A). Per scegliere l'articolo guarda sempre B. Con una preposizione l'articolo la porta: *nel cui*, *con i cui*, *al cui nome*."
+   ],
+   [
+    "Quando NON usarlo",
+    "Se il nome non è posseduto, non si usa «il cui»: si usa *di cui*, *in cui*, *a cui*… («il documento *di cui* hai bisogno», «la città *in cui* sono nato»). Non mettere mai due articoli: «la cui la fama» è sbagliato. E non aggiungere «di»: «il cui di nome» no."
+   ],
+   [
+    "Registro e alternative",
+    "Cui è la scelta normale anche nel parlato; *il quale* è più formale e varia: «la pronuncia della quale». Treccani nota che *cui* senza preposizione è possibile solo per il complemento di termine («la persona cui mi sono rivolto»), e che altrove è letterario. Nel parlato «per cui» vale anche «perciò»."
+   ]
+  ],
+  "forms": {
+   "cap": "L'articolo segue il nome che viene dopo «cui»",
+   "head": [
+    "Forma",
+    "Nome B",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "il cui",
+     "maschile singolare",
+     "Kevin, il cui piumone è enorme, dorme ancora."
+    ],
+    [
+     "la cui",
+     "femminile singolare",
+     "Una collega la cui voce è insopportabile."
+    ],
+    [
+     "i cui",
+     "maschile plurale",
+     "Lo studente i cui genitori sono senatori."
+    ],
+    [
+     "le cui",
+     "femminile plurale",
+     "Giorgi e Ozzano, le cui analisi sono citate."
+    ],
+    [
+     "preposizione + articolo + cui",
+     "qualsiasi",
+     "Un regista al cui nome tutti sorridono."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "La ragazza la cui padre è medico è simpatica.",
+    "La ragazza il cui padre è medico è simpatica.",
+    "L'articolo concorda con «padre» (maschile), non con «ragazza»."
+   ],
+   [
+    "Kevin, il cui dei capelli è lungo…",
+    "Kevin, i cui capelli sono lunghi…",
+    "Non si usa «di» dopo «cui» possessivo, e l'articolo concorda con «capelli» (plurale)."
+   ],
+   [
+    "Il libro di cui la copertina è rossa…",
+    "Il libro la cui copertina è rossa…",
+    "Con il possesso serve «la cui + nome»: «di cui» da solo non sostituisce il nome posseduto."
+   ],
+   [
+    "La ragazza che il padre è medico…",
+    "La ragazza il cui padre è medico…",
+    "«Che» non può esprimere il possesso: serve «il cui»."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Persone",
+    "gloss": "nome A, articolo + cui + nome B",
+    "ex": [
+     [
+      "Paolo Sorrentino, il cui primo romanzo diventa una serie, lavora ancora con Servillo.",
+      "Paolo Sorrentino, whose first novel is becoming a series, still works with Servillo."
+     ],
+     [
+      "Giorgi e Ozzano, le cui analisi sono molto citate, parlano di guerra culturale.",
+      "Giorgi and Ozzano, whose analyses are widely quoted, talk about a culture war."
+     ]
+    ]
+   },
+   {
+    "h": "Cose e luoghi",
+    "gloss": "possesso anche per oggetti",
+    "ex": [
+     [
+      "Una cabina il cui rumore ricorda gli anni Novanta.",
+      "A booth whose noise recalls the Nineties."
+     ],
+     [
+      "Il quartiere i cui palazzi ricorda ancora è nel Queens.",
+      "The neighbourhood whose buildings he still remembers is in Queens."
+     ]
+    ]
+   },
+   {
+    "h": "Con preposizione",
+    "gloss": "preposizione + articolo + cui",
+    "ex": [
+     [
+      "Il regista al cui film ho pianto è francese.",
+      "The director at whose film I cried is French."
+     ],
+     [
+      "La sala nella cui penombra ci siamo baciati ha chiuso.",
+      "The cinema in whose darkness we kissed has closed."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "La collega ___ (cui) idee sono sempre ottime non parla mai in riunione. (scrivi l'articolo + cui)",
+    "ans": [
+     "le cui",
+     "le cui"
+    ],
+    "label": "Completa",
+    "why": "«Idee» è femminile plurale: le cui."
+   },
+   {
+    "type": "coniuga",
+    "q": "Kevin, ___ piumone ha un nome proprio, dorme ancora. (articolo + cui)",
+    "ans": [
+     "il cui"
+    ],
+    "label": "Completa",
+    "why": "«Piumone» è maschile singolare: il cui."
+   },
+   {
+    "type": "scegli",
+    "q": "«Il regista ___ film ho visto ieri è giapponese.»",
+    "opts": [
+     "di cui",
+     "il cui",
+     "la cui"
+    ],
+    "correct": 1,
+    "why": "«Film» è maschile singolare: il cui film (= il film del quale)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con «il cui / la cui / i cui / le cui»: Ho un'amica. I suoi genitori hanno un ristorante a Torino.",
+    "ans": [
+     "Ho un'amica i cui genitori hanno un ristorante a Torino.",
+     "Ho un'amica, i cui genitori hanno un ristorante a Torino.",
+     "Ho un'amica i cui genitori hanno un ristorante a Torino"
+    ],
+    "why": "«I suoi genitori» → i cui genitori."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con «cui»: Giulia ama una serie. Il protagonista della serie è un cantante napoletano.",
+    "ans": [
+     "Giulia ama una serie il cui protagonista è un cantante napoletano.",
+     "Giulia ama una serie, il cui protagonista è un cantante napoletano.",
+     "Giulia ama una serie il cui protagonista è un cantante napoletano"
+    ],
+    "why": "Il protagonista della serie → il cui protagonista."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con «cui» (con preposizione): Gotye ha un brano. Nel brano si sente la base di Doechii.",
+    "ans": [
+     "Gotye ha un brano nel cui ritmo si sente la base di Doechii.",
+     "Gotye ha un brano in cui si sente la base di Doechii."
+    ],
+    "why": "Qui «in cui» è la risposta semplice: non c'è possesso. Il cui serve solo quando c'è un nome posseduto."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "La città la cui il centro è bellissimo è Torino.",
+     "La città il cui centro è bellissimo è Torino.",
+     "La città di cui il centro è bellissimo è Torino."
+    ],
+    "correct": 1,
+    "why": "Articolo + cui + nome: «il cui centro». Non si mette «di» davanti, e «la cui il» è doppio."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi con «il cui / la cui / i cui / le cui»: una su Kevin o sul suo piumone, una su una persona del lavoro.",
+    "why": ""
+   }
+  ],
+  "week": [
+   [
+    "fut-ant",
+    "Ieri, lunedì",
+    "«Avrà dimenticato le chiavi»: il futuro anteriore",
+    "Prima di un momento futuro e ipotesi sul passato."
+   ],
+   [
+    "ci-ne",
+    "Domenica",
+    "«Ce ne sono», «ne parliamo»: ci e ne",
+    "Quando «ne» sostituisce una parte."
+   ],
+   [
+    "passivo-andare",
+    "Sabato",
+    "«La verità va detta»: il passivo con andare",
+    "Obbligo e cose perse."
+   ]
+  ],
+  "next": [
+   "Congiuntivo dopo i verbi di opinione",
+   "Penso che, credo che, sembra che: quando l'indicativo è un errore e come evitarlo nel parlato."
+  ],
+  "build": {
+   "prompt": "Unisci: Kevin ha un piumone. Il piumone è enorme.",
+   "words": [
+    "Kevin",
+    "il",
+    "cui",
+    "piumone",
+    "è",
+    "enorme"
+   ],
+   "shuffle": [
+    2,
+    5,
+    0,
+    4,
+    1,
+    3
+   ],
+   "hint": "Kevin, il cui piumone è enorme: l'articolo concorda con «piumone»."
+  }
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Presepe: tradizione o polemica? E il vostro albero?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "Mia nonna, il cui presepe occupava mezza stanza, lo montava a novembre.",
+      "My grandmother, whose nativity scene took up half a room, set it up in November."
+     ],
+     [
+      "Secondo me è una tradizione, non una guerra culturale.",
+      "To me it's a tradition, not a culture war."
+     ],
+     [
+      "Non sapevo che il fascismo l'avesse usato così.",
+      "I didn't know fascism had used it like that."
+     ]
+    ],
+    "followups": [
+     "Albero o presepe a casa?",
+     "Chi lo monta, in famiglia?",
+     "Quale tradizione di Natale cambieresti?"
+    ]
+   },
+   {
+    "q": "Fototessera analogica: la facciamo insieme?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "Una foto il cui ricordo mi fa ancora ridere.",
+      "A photo the memory of which still makes me laugh."
+     ],
+     [
+      "Quattro scatti, niente seconda possibilità: che ansia!",
+      "Four shots, no second chance: so stressful!"
+     ],
+     [
+      "Facciamo la fila anche noi?",
+      "Shall we queue too?"
+     ]
+    ],
+    "followups": [
+     "Che faccia fai tu?",
+     "Chi sbaglia posa per primo?",
+     "Dove la attaccheresti?"
+    ]
+   },
+   {
+    "q": "Quale dei dieci film vediamo a Natale?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "Voglio un regista i cui film mi facciano pensare.",
+      "I want a director whose films make me think."
+     ],
+     [
+      "Tre ore lente? Mi addormento, e tu pure.",
+      "Three slow hours? I'd fall asleep, and so would you."
+     ],
+     [
+      "Scegli tu, ma niente horror a mezzanotte.",
+      "You choose, but no horror at midnight."
+     ]
+    ],
+    "followups": [
+     "Mubi o Netflix?",
+     "Chi si addormenta per primo?",
+     "Quale film hai già visto?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Kevin, il cui piumone ha più amici di lui, è già a letto.",
+    "Kevin, whose duvet has more friends than he does, is already in bed."
+   ],
+   [
+    "Il suo pigiama, i cui bottoni mancano da gennaio, è ormai un cimelio.",
+    "His pyjamas, whose buttons have been missing since January, are now a relic."
+   ],
+   [
+    "Kevin e la sveglia: due che non si parlano più.",
+    "Kevin and his alarm: two who no longer speak."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Kevin, il cui piumone è enorme, dorme ancora.",
+   "Una collega le cui idee sono ottime.",
+   "Il regista al cui film ho pianto.",
+   "La città in cui sono nata.",
+   "Boh, ci penso io."
+  ],
+  "questions": [
+   [
+    "Descrivi una persona il cui lavoro ti incuriosisce.",
+    "il cui, la cui, lavora"
+   ],
+   [
+    "Raccontami un film il cui finale ti ha sorpresa.",
+    "il cui, finale, sorpreso"
+   ],
+   [
+    "Che tradizioni di Natale hai in casa tua?",
+    "da noi, si fa, in cui"
+   ],
+   [
+    "Un amico non risponde da ore: che ipotesi fai?",
+    "avrà perso, avrà dimenticato"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In palestra",
+   "Chiedi a qualcuno un consiglio su un esercizio.",
+   [
+    "Scusa, quest'esercizio lo faccio bene così?",
+    "Mi aiuti con il peso?",
+    "Grazie, sei gentilissimo!"
+   ]
+  ],
+  [
+   "Al bar",
+   "Ordina e chiedi cosa consiglia il barista.",
+   [
+    "Un cappuccino e un cornetto, per favore.",
+    "Cosa mi consiglia di dolce?",
+    "Il cornetto il cui ripieno è migliore, quale?"
+   ]
+  ],
+  [
+   "Al cinema",
+   "Chiedi informazioni su un film.",
+   [
+    "Il film il cui regista ha vinto a Cannes è ancora in sala?",
+    "A che ora è l'ultimo spettacolo?",
+    "Due biglietti, per favore."
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Fai una domanda al venditore.",
+   [
+    "La giacca la cui manica è macchiata, è ancora disponibile?",
+    "Fai 25 con spedizione?",
+    "Mi mandi una foto con la luce naturale?"
+   ]
+  ],
+  [
+   "Al mercatino di Natale",
+   "Chiedi un consiglio a un'espositrice.",
+   [
+    "Che cosa mi consiglia per un regalo?",
+    "Fate anche pacchetti regalo?",
+    "Questo presepe quanto costa?"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ]
+  ],
+  "drill": [
+   [
+    "Martedì mattina Giulia ___ in palestra prima del lavoro.",
+    [
+     "è andato",
+     "è andata",
+     "ha andata"
+    ],
+    1,
+    "Sei tu il soggetto e «andare» vuole «essere»: andata.",
+    "andato-andata"
+   ],
+   [
+    "Stasera cena ___ casa di Kevin, poi un film ___ cinema Massimo.",
+    [
+     "in … al",
+     "a … al",
+     "a … in"
+    ],
+    1,
+    "«A casa di», e «al cinema» con l'articolo.",
+    "a-in-luoghi"
+   ],
+   [
+    "Penso che il presepe ___ una tradizione, non una polemica.",
+    [
+     "è",
+     "sia",
+     "sarà"
+    ],
+    1,
+    "Dopo «penso che» serve il congiuntivo: sia.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Non so dov'è Kevin: forse ___ già ___ a letto.",
+    [
+     "è andato",
+     "è andata",
+     "ha andato"
+    ],
+    0,
+    "Ipotesi su Kevin (maschile): è andato; verbo di moto con essere.",
+    "andato-andata"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Whose (his/her) …",
+   "Il cui / la cui / i cui / le cui + nome."
+  ],
+  [
+   "A queue",
+   "Una fila."
+  ],
+  [
+   "Culture war",
+   "Guerra culturale."
+  ],
+  [
+   "Second chance",
+   "Una seconda possibilità."
+  ],
+  [
+   "To make the most of",
+   "Valorizzare."
+  ],
+  [
+   "Arthouse film",
+   "Un film d'autore."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ],
+ "meta": "Fonti: Il Post (Cultura, 13-14 dicembre), riscritto con parole mie. Grammatica («il cui») verificata su Treccani (Vocabolario «cui»; La grammatica italiana, «Pronomi relativi») e sul sito Learn Italian dell'Università della Carolina del Nord; Reddit non era raggiungibile. Nessun export dell'app (data/latest.json assente): niente correzioni e nessun dato personale nuovo; storia e «imparato» sono quelli del pacchetto precedente."
+}
