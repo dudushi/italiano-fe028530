@@ -1,0 +1,1341 @@
+{
+ "version": 2,
+ "date": "2026-12-16",
+ "dateLabel": "Mercoledì 16 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi una truffa che arriva da WhatsApp con il nome del tuo ristorante, le nuove banconote dell'euro (fiumi e uccelli) e l'addio a Lee Majors, l'uomo da sei milioni di dollari. In più, «penso che sia»: il congiuntivo che ti fa suonare sicura.",
+  "notes": [
+   [
+    "Com'è andato il tuo mercoledì? Cosa ti aspetta oggi?",
+    "diario"
+   ],
+   [
+    "Secondo te, Kevin è il tipo che cade in una truffa su WhatsApp?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», il congiuntivo. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Truffe, banconote e serie tv: tre temi con Kevin",
+   "desc": "Prompt e prese in giro con «penso che sia».",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande a cui rispondere. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato il tuo mercoledì? Cosa ti aspetta oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Il messaggio del ristorante che ti chiede 200 euro",
+   "desc": "Una truffa credibile e come riconoscerla.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "food"
+  },
+  {
+   "id": "gr",
+   "title": "«Penso che sia…»: il congiuntivo dopo i verbi di opinione",
+   "desc": "Quando serve il congiuntivo, quando basta «di + infinito».",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona in fila: «Secondo lei, quale regalo di Natale è il più utile?»",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Le nuove banconote dell'euro",
+   "desc": "Fiumi e uccelli: perché hanno scelto proprio questo tema.",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "art"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "È morto Lee Majors",
+   "desc": "Una serie tv che ha fatto la storia della Rai.",
+   "min": 5,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Il messaggio del ristorante che ti chiede 200 euro: è una truffa",
+   "img": "food",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "Dopo un furto di dati dalle piattaforme di prenotazione, arrivano messaggi falsi di ristoranti dove hai davvero prenotato.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/15/truffa-ristorante-caparra-soldi-messaggio/",
+   "why": "Cibo, ristoranti e internet: una notizia utile prima delle cene di Natale, con molto lessico del mondo digitale.",
+   "paragraphs": [
+    "Hai prenotato un tavolo per una cena importante e, qualche giorno dopo, ti arriva un messaggio su WhatsApp: «Per confermare la prenotazione serve una {caparra|0} di 200 euro, che verrà tolta dal conto finale». Il testo cita la data e l'ora giuste, e sembra scritto proprio dal ristorante. Da inizio dicembre messaggi così circolano in tutta Italia.",
+    "Il link nel messaggio porta a una copia del sito del locale, creata solo per {rubare|1} i dati della tua carta di credito. Spesso il numero di chi scrive ha un prefisso messicano, un dettaglio che dovrebbe insospettire. Il problema è che la richiesta è credibile: oggi molti ristoranti, soprattutto i più cari e richiesti, chiedono davvero una caparra e fanno pagare una penale a chi disdice all'ultimo momento.",
+    "I truffatori conoscono i dettagli perché hanno attaccato le piattaforme che i ristoranti usano per gestire le prenotazioni. Il 2 dicembre è stata colpita l'olandese Formitable, il giorno dopo la danese Superb, attiva in venti paesi europei. Secondo l'amministratore delegato di Superb sono stati rubati i dati di circa 30mila persone, ma l'azienda assicura che non ci sono dati di pagamento.",
+    "Diversi locali, da Milano a Venezia, da Bologna a Imola, hanno avvisato i clienti sui social o per telefono: la richiesta non arriva da loro. Il consiglio è semplice: non cliccare sul link, e se hai un dubbio {chiamare|2} direttamente il ristorante per chiedere se la {richiesta|3} è vera. Un po' di diffidenza, in questi casi, è un {rimedio|4} efficace."
+   ],
+   "words": [
+    [
+     "la caparra",
+     "deposit",
+     "Hanno chiesto una caparra per il tavolo."
+    ],
+    [
+     "rubare",
+     "to steal",
+     "Mi hanno rubato la bici."
+    ],
+    [
+     "chiamare",
+     "to call",
+     "Chiamo io il ristorante."
+    ],
+    [
+     "la richiesta",
+     "request",
+     "Ho fatto una richiesta precisa."
+    ],
+    [
+     "il rimedio",
+     "remedy",
+     "Il sonno è il miglior rimedio."
+    ]
+   ],
+   "gloss": {
+    "prenotazione": [
+     "booking",
+     ""
+    ],
+    "prenotato": [
+     "booked",
+     ""
+    ],
+    "tavolo": [
+     "table",
+     ""
+    ],
+    "conto": [
+     "bill",
+     ""
+    ],
+    "circolano": [
+     "are circulating",
+     ""
+    ],
+    "copia": [
+     "copy",
+     ""
+    ],
+    "sito": [
+     "website",
+     ""
+    ],
+    "locale": [
+     "venue, restaurant",
+     ""
+    ],
+    "carta di credito": [
+     "credit card",
+     ""
+    ],
+    "prefisso": [
+     "area code",
+     ""
+    ],
+    "insospettire": [
+     "to make suspicious",
+     ""
+    ],
+    "credibile": [
+     "believable",
+     ""
+    ],
+    "penale": [
+     "penalty fee",
+     ""
+    ],
+    "disdice": [
+     "cancels",
+     ""
+    ],
+    "truffatori": [
+     "scammers",
+     ""
+    ],
+    "truffa": [
+     "scam",
+     ""
+    ],
+    "piattaforme": [
+     "platforms",
+     ""
+    ],
+    "gestire": [
+     "to manage",
+     ""
+    ],
+    "attaccato": [
+     "attacked",
+     ""
+    ],
+    "colpita": [
+     "hit",
+     ""
+    ],
+    "amministratore delegato": [
+     "CEO",
+     ""
+    ],
+    "assicura": [
+     "assures",
+     ""
+    ],
+    "avvisato": [
+     "warned",
+     ""
+    ],
+    "diffidenza": [
+     "distrust",
+     ""
+    ],
+    "efficace": [
+     "effective",
+     ""
+    ],
+    "cliccare": [
+     "to click",
+     ""
+    ],
+    "dubbio": [
+     "doubt",
+     ""
+    ],
+    "sembra": [
+     "seems",
+     ""
+    ],
+    "dati": [
+     "data",
+     ""
+    ],
+    "richiesti": [
+     "in demand",
+     ""
+    ],
+    "all'ultimo momento": [
+     "at the last minute",
+     ""
+    ],
+    "messicano": [
+     "Mexican",
+     ""
+    ],
+    "importante": [
+     "important",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché il messaggio sembra credibile?",
+     [
+      "Perché cita data e ora giuste della prenotazione",
+      "Perché arriva da un numero italiano",
+      "Perché costa poco"
+     ],
+     0,
+     "I truffatori hanno rubato i dati delle prenotazioni."
+    ],
+    [
+     "Cosa si consiglia di fare in caso di dubbio?",
+     [
+      "Pagare subito",
+      "Non cliccare e chiamare il ristorante",
+      "Rispondere al messaggio"
+     ],
+     1,
+     "Contattare direttamente il locale."
+    ],
+    [
+     "«Credo che il messaggio sia falso»: perché «sia»?",
+     [
+      "Perché credere regge il congiuntivo",
+      "Perché è passato",
+      "Perché è un imperativo"
+     ],
+     0,
+     "Dopo un verbo di opinione come credere si usa il congiuntivo."
+    ]
+   ],
+   "tellKevin": "«Se ti arriva un messaggio così, cosa fai?» Raccontate una truffa che avete quasi preso. Usate «credo che» + congiuntivo: «Credo che sia una truffa perché…»"
+  },
+  {
+   "title": "Le nuove banconote dell'euro avranno fiumi e uccelli",
+   "img": "art",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "La BCE ha scelto il disegno delle prossime banconote, le prime rinnovate dal 2002: vincono i fiumi e gli uccelli.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/14/nuove-banconote-euro-scelta/",
+   "why": "Design, grafica e un sondaggio con quasi 10 milioni di risposte: roba da UX researcher.",
+   "paragraphs": [
+    "Lunedì 14 dicembre la presidente della Banca Centrale Europea, Christine Lagarde, ha mostrato il {bozzetto|0} scelto per le nuove banconote. È la prima grande revisione dal 2002, l'anno in cui l'euro è arrivato nelle tasche degli europei. Tra dieci finalisti ha vinto il progetto «H», sul tema «fiumi e uccelli», disegnato da uno studio tedesco.",
+    "La scelta è stata fatta anche con l'aiuto dei cittadini: un sondaggio online, chiuso il 21 settembre, ha raccolto quasi 10 milioni di risposte, e un'altra indagine ha coinvolto un campione di 21mila persone dell'area euro. Cinque finalisti avevano come tema i fiumi e gli uccelli, gli altri cinque la cultura europea. In entrambe le {indagini|1} il primo tema è piaciuto di più.",
+    "Il disegno vincente mostra un corso d'acqua che scende dalla montagna fino al mare, e a ogni taglio corrisponde un uccello che vive in quell'ambiente. Sul retro ci sono le sedi delle principali istituzioni europee. Per ora è solo un'idea da {perfezionare|2}: i nuovi tagli dovrebbero circolare dal 2030, e le banconote attuali continueranno a valere.",
+    "Perché cambiarle? In parte per ragioni pratiche: le nuove saranno più difficili da {contraffare|3} e più resistenti. In parte per un motivo simbolico. Quelle di oggi, disegnate nel 1996, mostrano ponti e palazzi che non esistono davvero: fu un compromesso per non favorire nessun paese. Oggi, invece, le istituzioni vogliono un'immagine in cui tutti si {riconoscano|4}."
+   ],
+   "words": [
+    [
+     "il bozzetto",
+     "sketch, draft design",
+     "Ho visto il bozzetto del logo."
+    ],
+    [
+     "l'indagine",
+     "survey, inquiry",
+     "L'indagine ha coinvolto mille persone."
+    ],
+    [
+     "perfezionare",
+     "to refine",
+     "Devo perfezionare il progetto."
+    ],
+    [
+     "contraffare",
+     "to counterfeit",
+     "È vietato contraffare i marchi."
+    ],
+    [
+     "riconoscersi",
+     "to recognise oneself",
+     "Mi riconosco in questa storia."
+    ]
+   ],
+   "gloss": {
+    "banconote": [
+     "banknotes",
+     ""
+    ],
+    "presidente": [
+     "president",
+     ""
+    ],
+    "revisione": [
+     "overhaul",
+     ""
+    ],
+    "tasche": [
+     "pockets",
+     ""
+    ],
+    "finalisti": [
+     "finalists",
+     ""
+    ],
+    "progetto": [
+     "project",
+     ""
+    ],
+    "tema": [
+     "theme",
+     ""
+    ],
+    "sondaggio": [
+     "poll",
+     ""
+    ],
+    "raccolto": [
+     "collected",
+     ""
+    ],
+    "risposte": [
+     "answers",
+     ""
+    ],
+    "campione": [
+     "sample",
+     ""
+    ],
+    "area euro": [
+     "eurozone",
+     ""
+    ],
+    "cittadini": [
+     "citizens",
+     ""
+    ],
+    "corso d'acqua": [
+     "watercourse",
+     ""
+    ],
+    "scende": [
+     "descends",
+     ""
+    ],
+    "taglio": [
+     "denomination",
+     ""
+    ],
+    "ambiente": [
+     "habitat",
+     ""
+    ],
+    "sedi": [
+     "headquarters",
+     ""
+    ],
+    "istituzioni": [
+     "institutions",
+     ""
+    ],
+    "circolare": [
+     "to circulate",
+     ""
+    ],
+    "valere": [
+     "to remain valid",
+     ""
+    ],
+    "resistenti": [
+     "durable",
+     ""
+    ],
+    "compromesso": [
+     "compromise",
+     ""
+    ],
+    "favorire": [
+     "to favour",
+     ""
+    ],
+    "ponti": [
+     "bridges",
+     ""
+    ],
+    "palazzi": [
+     "buildings",
+     ""
+    ],
+    "attuali": [
+     "current",
+     ""
+    ],
+    "pratiche": [
+     "practical",
+     ""
+    ],
+    "simbolico": [
+     "symbolic",
+     ""
+    ],
+    "disegnate": [
+     "designed",
+     ""
+    ],
+    "disegnato": [
+     "designed",
+     ""
+    ],
+    "studio": [
+     "studio, firm",
+     ""
+    ],
+    "vincente": [
+     "winning",
+     ""
+    ],
+    "scelta": [
+     "choice",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quale tema ha vinto?",
+     [
+      "Cultura europea",
+      "Fiumi e uccelli",
+      "Monumenti"
+     ],
+     1,
+     "Il modello «H»."
+    ],
+    [
+     "Da quando dovrebbero circolare i nuovi tagli?",
+     [
+      "Dal 2027",
+      "Dal 2030",
+      "Dal 2002"
+     ],
+     1,
+     "E le vecchie banconote resteranno valide."
+    ],
+    [
+     "«Vogliono un'immagine in cui tutti si riconoscano»: perché il congiuntivo?",
+     [
+      "Perché è un desiderio/obiettivo",
+      "Perché è passato",
+      "Perché è una domanda"
+     ],
+     0,
+     "Dopo «vogliono» e in una relativa che esprime un obiettivo."
+    ]
+   ],
+   "tellKevin": "«Se disegnassimo noi una banconota, cosa ci metteremmo?» Ognuno propone un tema in 30 secondi. Provate: «Penso che sarebbe bello se…», «Credo che il tema migliore sia…»"
+  },
+  {
+   "title": "È morto Lee Majors, il Colonnello Steve Austin degli anni Settanta",
+   "img": "cinema",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 5,
+   "desc": "L'attore americano aveva 87 anni: era il protagonista de «L'uomo da sei milioni di dollari».",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/13/morto-lee-majors-attore-serie-tv/",
+   "why": "Cultura pop e televisione: una serie che in Italia ha segnato un'epoca, e un po' di storia della TV da raccontare a Kevin.",
+   "paragraphs": [
+    "L'attore statunitense Lee Majors è morto all'età di 87 anni. Il suo vero nome era Harvey Lee Yeary, ma il grande pubblico lo conosce soprattutto per un ruolo: quello del protagonista di *L'uomo da sei milioni di dollari*, la serie trasmessa dalla rete americana ABC tra il 1974 e il 1978.",
+    "In Italia la serie arrivò in tv grazie alla Rai e fu un {successo|0} enorme. Majors interpretava un ex pilota e astronauta della NASA che, dopo un gravissimo incidente, veniva «ricostruito» con arti e organi bionici. Grazie a queste protesi aveva una forza e una velocità fuori dal comune, e le usava per {missioni|1} segrete.",
+    "Dal 1973 al 1982 fu sposato con Farrah Fawcett, la futura star di *Charlie's Angels*, e per molti anni i due furono considerati una delle coppie più {famose|2} di Hollywood. Negli ultimi anni Majors aveva recitato in *Ash vs Evil Dead* e in alcuni film, spesso con piccole apparizioni da cameo.",
+    "Per chi è cresciuto negli anni Settanta e Ottanta, la serie è un ricordo di infanzia: la musichetta, il rallentatore e il suono dei movimenti bionici sono ancora {riconoscibili|3} oggi. Molti serie moderne sui supereroi devono qualcosa a quel {modello|4}."
+   ],
+   "words": [
+    [
+     "il successo",
+     "success, hit",
+     "Il film ha avuto molto successo."
+    ],
+    [
+     "la missione",
+     "mission",
+     "Ho una missione: trovare il cappotto."
+    ],
+    [
+     "famoso",
+     "famous",
+     "È una coppia famosissima."
+    ],
+    [
+     "riconoscibile",
+     "recognisable",
+     "La sigla è subito riconoscibile."
+    ],
+    [
+     "il modello",
+     "model, template",
+     "Questo è il modello da seguire."
+    ]
+   ],
+   "gloss": {
+    "statunitense": [
+     "American",
+     ""
+    ],
+    "protagonista": [
+     "lead",
+     ""
+    ],
+    "rete": [
+     "network",
+     ""
+    ],
+    "trasmessa": [
+     "broadcast",
+     ""
+    ],
+    "interpretava": [
+     "played",
+     ""
+    ],
+    "astronauta": [
+     "astronaut",
+     ""
+    ],
+    "incidente": [
+     "accident",
+     ""
+    ],
+    "ricostruito": [
+     "rebuilt",
+     ""
+    ],
+    "arti": [
+     "limbs",
+     ""
+    ],
+    "organi": [
+     "organs",
+     ""
+    ],
+    "bionici": [
+     "bionic",
+     ""
+    ],
+    "protesi": [
+     "prosthetics",
+     ""
+    ],
+    "forza": [
+     "strength",
+     ""
+    ],
+    "velocità": [
+     "speed",
+     ""
+    ],
+    "fuori dal comune": [
+     "extraordinary",
+     ""
+    ],
+    "segrete": [
+     "secret",
+     ""
+    ],
+    "sposato": [
+     "married",
+     ""
+    ],
+    "coppia": [
+     "couple",
+     ""
+    ],
+    "recitato": [
+     "acted",
+     ""
+    ],
+    "apparizioni": [
+     "appearances",
+     ""
+    ],
+    "cameo": [
+     "cameo",
+     ""
+    ],
+    "infanzia": [
+     "childhood",
+     ""
+    ],
+    "musichetta": [
+     "jingle",
+     ""
+    ],
+    "rallentatore": [
+     "slow motion",
+     ""
+    ],
+    "supereroi": [
+     "superheroes",
+     ""
+    ],
+    "pubblico": [
+     "audience",
+     ""
+    ],
+    "ruolo": [
+     "role",
+     ""
+    ],
+    "ex": [
+     "former",
+     ""
+    ],
+    "pilota": [
+     "pilot",
+     ""
+    ],
+    "star": [
+     "star",
+     ""
+    ],
+    "movimenti": [
+     "movements",
+     ""
+    ],
+    "serie": [
+     "series",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quanti anni aveva Lee Majors?",
+     [
+      "77",
+      "87",
+      "97"
+     ],
+     1,
+     "Aveva 87 anni."
+    ],
+    [
+     "Con chi fu sposato dal 1973 al 1982?",
+     [
+      "Farrah Fawcett",
+      "Cher",
+      "Sharon Stone"
+     ],
+     0,
+     "L'attrice di Charlie's Angels."
+    ],
+    [
+     "«Non credo che la serie sia dimenticata»: modo del verbo?",
+     [
+      "Congiuntivo",
+      "Indicativo",
+      "Condizionale"
+     ],
+     0,
+     "Dopo «non credo che» si usa il congiuntivo."
+    ]
+   ],
+   "tellKevin": "«Qual era la serie tv della tua infanzia?» Raccontate una sigla che ricordate ancora. Usate: «Penso che da piccolo guardassi…», «Credo che la mia preferita fosse…»"
+  }
+ ],
+ "grammar": {
+  "id": "cong-opinione",
+  "b2": "cong-pres",
+  "title": "«Penso che sia…»: il congiuntivo dopo i verbi di opinione",
+  "meta": "Grammatica, 10 minuti",
+  "why": "È l'errore che torna di più nel tuo parlato: «penso che è» invece di «penso che sia». Oggi capisci quando il congiuntivo è la scelta giusta, quando c'è una vera alternativa, e quando basta l'infinito.",
+  "sources": [
+   [
+    "Accademia della Crusca, Consulenza linguistica, «Uso del congiuntivo» (Mara Marzullo, 2003)",
+    "https://accademiadellacrusca.it/it/consulenza/uso-del-congiuntivo/104"
+   ],
+   [
+    "Treccani, La grammatica italiana, «Oggettive, proposizioni»",
+    "https://www.treccani.it/enciclopedia/proposizioni-oggettive_(La-grammatica-italiana)/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "I verbi che esprimono *opinione, volontà o speranza* reggono di norma il *congiuntivo*: «Ritengo che sia giusto così», «Spero che Carlo abbia ragione» (Treccani). Lo stesso vale per *credere* e *pensare* quando vogliono dire «supporre»: «Penso che tu sia stanco» (Crusca)."
+   ],
+   [
+    "Come è costruita la frase",
+    "*verbo di opinione* + **che** + **congiuntivo**. Presente se l'azione è contemporanea («credo che dorma»), passato se è già avvenuta («credo che abbia dormito», «credo che sia andata»). Se il soggetto è lo stesso, si usa invece **di + infinito**: «Penso *di stare* bene», «Maria crede *di riuscirci*» (Treccani)."
+   ],
+   [
+    "Quando c'è un'alternativa",
+    "Con *pensare* il modo cambia il significato. Indicativo = «essere convinto»: «penso anch'io che tu sei stanco»; congiuntivo = «supporre»: «penso che tu sia stanco» (Crusca). Con *pensate* l'indicativo vale «riflettete», il congiuntivo «immaginate» (Treccani). Verbi come *dire* e *sostenere* vanno invece con l'indicativo («Sostengo che avete torto»), ma se sono negati possono passare al congiuntivo: «Non dico che Chiara abbia torto» (Treccani)."
+   ],
+   [
+    "Il parlato",
+    "La Crusca osserva che nel parlato l'indicativo sostituisce spesso il congiuntivo, soprattutto alla seconda persona singolare («credo che hai capito»), e consiglia «che abbia capito». La Crusca presenta la scelta come un valore: sapere il congiuntivo significa «poter scegliere». All'esame, scrivi il congiuntivo."
+   ]
+  ],
+  "forms": {
+   "cap": "Congiuntivo presente e passato dopo «credo che»",
+   "head": [
+    "Verbo",
+    "Presente",
+    "Passato"
+   ],
+   "rows": [
+    [
+     "essere",
+     "sia",
+     "sia stato/a"
+    ],
+    [
+     "avere",
+     "abbia",
+     "abbia avuto"
+    ],
+    [
+     "andare",
+     "vada",
+     "sia andato/a"
+    ],
+    [
+     "fare",
+     "faccia",
+     "abbia fatto"
+    ],
+    [
+     "capire",
+     "capisca",
+     "abbia capito"
+    ],
+    [
+     "potere",
+     "possa",
+     "abbia potuto"
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Penso che è una truffa.",
+    "Penso che sia una truffa.",
+    "«Penso» con valore di supposizione vuole il congiuntivo."
+   ],
+   [
+    "Credo che hai capito.",
+    "Credo che tu abbia capito.",
+    "Il caso tipico segnalato dalla Crusca: seconda persona singolare."
+   ],
+   [
+    "Penso che io sono stanca.",
+    "Penso di essere stanca.",
+    "Stesso soggetto: di + infinito."
+   ],
+   [
+    "Penso che Kevin è andato a letto.",
+    "Penso che Kevin sia andato a letto.",
+    "Passato: «sia andato» (essere + participio)."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Opinione e supposizione",
+    "gloss": "credo/penso/ritengo che + congiuntivo",
+    "ex": [
+     [
+      "Credo che il messaggio sia una truffa.",
+      "I think the message is a scam."
+     ],
+     [
+      "Ritengo che Kevin abbia già dormito abbastanza.",
+      "I consider that Kevin has already slept enough."
+     ]
+    ]
+   },
+   {
+    "h": "Stesso soggetto",
+    "gloss": "penso di + infinito",
+    "ex": [
+     [
+      "Penso di avere il tempo per la palestra.",
+      "I think I have time for the gym."
+     ],
+     [
+      "Kevin crede di cucinare bene.",
+      "Kevin thinks he cooks well."
+     ]
+    ]
+   },
+   {
+    "h": "Negazione e speranza",
+    "gloss": "non dico che / spero che",
+    "ex": [
+     [
+      "Non dico che la serie sia brutta, ma è vecchia.",
+      "I'm not saying the series is bad, but it's old."
+     ],
+     [
+      "Spero che il capo non faccia la riunione.",
+      "I hope the boss doesn't hold the meeting."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Credo che il ristorante ___ (essere) davvero pieno stasera.",
+    "ans": [
+     "sia"
+    ],
+    "label": "Completa",
+    "why": "Opinione: credo che + congiuntivo presente."
+   },
+   {
+    "type": "coniuga",
+    "q": "Penso che Kevin ___ (andare) già a letto: non risponde da un'ora.",
+    "ans": [
+     "sia andato"
+    ],
+    "label": "Completa",
+    "why": "Azione già avvenuta: congiuntivo passato, andare vuole essere."
+   },
+   {
+    "type": "scegli",
+    "q": "«Penso ___ troppo, devo smettere.» (il soggetto è lo stesso)",
+    "opts": [
+     "che penso",
+     "di pensare",
+     "che pensi"
+    ],
+    "correct": 1,
+    "why": "Stesso soggetto: di + infinito."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con «penso che»: Il capo è nervoso.",
+    "ans": [
+     "Penso che il capo sia nervoso.",
+     "Penso che il capo sia nervoso",
+     "Penso che sia nervoso il capo."
+    ],
+    "why": "Penso che + congiuntivo: sia."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con «credo che»: Hai capito male.",
+    "ans": [
+     "Credo che tu abbia capito male.",
+     "Credo che tu abbia capito male",
+     "Credo che abbia capito male."
+    ],
+    "why": "Passato, seconda persona: tu abbia capito."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con «non dico che»: La serie è brutta, ma è vecchia.",
+    "ans": [
+     "Non dico che la serie sia brutta, ma è vecchia.",
+     "Non dico che la serie sia brutta ma è vecchia."
+    ],
+    "why": "Dopo «non dico che» il congiuntivo (Treccani)."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase esprime una *supposizione* (non una convinzione)?",
+    "opts": [
+     "Penso che tu sei stanca.",
+     "Penso che tu sia stanca.",
+     "Penso anch'io che tu sei stanca."
+    ],
+    "correct": 1,
+    "why": "Per la Crusca il congiuntivo = supporre; l'indicativo = essere convinto."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi con «credo che / penso che + congiuntivo»: una su Kevin, una sul tuo lavoro.",
+    "why": ""
+   }
+  ],
+  "week": [
+   [
+    "il-cui",
+    "Ieri, martedì",
+    "«La ragazza il cui cane…»: il cui",
+    "Possesso nelle relative."
+   ],
+   [
+    "fut-ant",
+    "Lunedì",
+    "«Avrà dimenticato le chiavi»: futuro anteriore",
+    "Ipotesi sul passato."
+   ],
+   [
+    "ci-ne",
+    "Domenica",
+    "«Ce ne sono»: ci e ne",
+    "Quando «ne» sostituisce una parte."
+   ]
+  ],
+  "next": [
+   "Il periodo ipotetico (tipo 1)",
+   "Se piove, resto a letto: quando usare indicativo e quando no."
+  ],
+  "build": {
+   "prompt": "Esprimi un'opinione: Kevin dorme ancora (credo).",
+   "words": [
+    "Credo",
+    "che",
+    "Kevin",
+    "dorma",
+    "ancora"
+   ],
+   "shuffle": [
+    3,
+    0,
+    4,
+    2,
+    1
+   ],
+   "hint": "Credo che + congiuntivo: dorma."
+  }
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Ti è mai arrivato un messaggio falso? Cosa hai fatto?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "Credo che sia una truffa: il numero è messicano.",
+      "I think it's a scam: the number is Mexican."
+     ],
+     [
+      "Penso di chiamare direttamente il ristorante.",
+      "I think I'll call the restaurant directly."
+     ],
+     [
+      "Non dico che tu sia ingenuo, ma non cliccare!",
+      "I'm not saying you're naive, but don't click!"
+     ]
+    ],
+    "followups": [
+     "Chi dei due è più ingenuo?",
+     "Hai mai perso soldi online?",
+     "Cosa controlli prima di pagare?"
+    ]
+   },
+   {
+    "q": "Se disegnassimo noi le banconote, cosa ci metteremmo?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "Penso che sarebbe bello un piumone sulla banconota da 50.",
+      "I think a duvet on the 50 note would be nice."
+     ],
+     [
+      "Credo che i fiumi e gli uccelli siano una scelta sicura.",
+      "I think rivers and birds are a safe choice."
+     ],
+     [
+      "Spero che mi paghino in banconote vecchie.",
+      "I hope they pay me in old notes."
+     ]
+    ],
+    "followups": [
+     "Quale taglio useresti di più?",
+     "Preferisci contanti o carta?",
+     "Che uccello metteresti?"
+    ]
+   },
+   {
+    "q": "Qual era la serie tv della tua infanzia?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "Penso che da piccolo guardassi solo cartoni.",
+      "I think as a kid you only watched cartoons."
+     ],
+     [
+      "Credo che la sigla sia ancora nella mia testa.",
+      "I think the theme song is still in my head."
+     ],
+     [
+      "Non dico che fosse bella, ma ci credevo!",
+      "I'm not saying it was good, but I believed in it!"
+     ]
+    ],
+    "followups": [
+     "Quale sigla ricordi meglio?",
+     "Hai un eroe d'infanzia?",
+     "Cosa guardavi con tua nonna?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Penso che Kevin sia già a letto, ma credo che finga di lavorare.",
+    "I think Kevin is already in bed, but I think he's pretending to work."
+   ],
+   [
+    "Credo che il suo piumone abbia più follower di lui.",
+    "I think his duvet has more followers than he does."
+   ],
+   [
+    "Non dico che Kevin sia pigro, dico che la sveglia lo teme.",
+    "I'm not saying Kevin is lazy, I'm saying the alarm fears him."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Credo che sia una truffa.",
+   "Penso che Kevin sia già andato a letto.",
+   "Penso di avere il tempo per la palestra.",
+   "Non dico che sia facile, ma ci provo.",
+   "Boh, ci penso io."
+  ],
+  "questions": [
+   [
+    "Cosa pensi di una serie che tutti guardano? Dai la tua opinione.",
+    "penso che, credo che, sia"
+   ],
+   [
+    "Racconta una truffa che hai evitato o che conosci.",
+    "credo che, sembrava, abbia"
+   ],
+   [
+    "Un collega non risponde da ore: che ipotesi fai?",
+    "penso che, sia, abbia"
+   ],
+   [
+    "Che cosa speri per questo Natale?",
+    "spero che, possa, di + infinito"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In palestra",
+   "Chiedi a qualcuno un consiglio su un esercizio.",
+   [
+    "Scusa, penso di sbagliare la posizione: mi aiuti?",
+    "Credo che il peso sia troppo alto, vero?",
+    "Grazie, sei gentilissimo!"
+   ]
+  ],
+  [
+   "Al bar",
+   "Ordina e chiedi cosa consiglia il barista.",
+   [
+    "Un cappuccino e un cornetto, per favore.",
+    "Cosa mi consiglia? Penso di prendere qualcosa di dolce.",
+    "Credo che il cornetto al pistacchio sia buonissimo, no?"
+   ]
+  ],
+  [
+   "Alla cassa",
+   "Paga e chiedi se accettano la carta.",
+   [
+    "Posso pagare con la carta?",
+    "Credo che manchi lo scontrino.",
+    "Grazie, buona giornata!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Fai una domanda al venditore.",
+   [
+    "Credo che la taglia sia giusta: me la confermi?",
+    "Fai 25 con spedizione?",
+    "Mi mandi una foto con luce naturale?"
+   ]
+  ],
+  [
+   "Al mercatino di Natale",
+   "Chiedi un consiglio a un'espositrice.",
+   [
+    "Che cosa mi consiglia per un regalo?",
+    "Penso che questa sciarpa sia perfetta per mia mamma.",
+    "Fate anche pacchetti regalo?"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ]
+  ],
+  "drill": [
+   [
+    "Mercoledì Giulia ___ in palestra dopo il lavoro.",
+    [
+     "è andato",
+     "è andata",
+     "ha andata"
+    ],
+    1,
+    "Sei tu il soggetto e «andare» vuole «essere»: andata.",
+    "andato-andata"
+   ],
+   [
+    "Sabato pranzo ___ mamma di Kevin, poi caffè ___ bar.",
+    [
+     "in … in",
+     "a … al",
+     "dalla … al"
+    ],
+    2,
+    "«Dalla mamma di Kevin» (da + persona), e «al bar».",
+    "a-in-luoghi"
+   ],
+   [
+    "Credo che la serie ___ ancora famosa in Italia.",
+    [
+     "è",
+     "sia",
+     "sarà"
+    ],
+    1,
+    "Dopo «credo che» (opinione): congiuntivo, sia.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Penso che Kevin ___ già ___ a letto: non risponde.",
+    [
+     "è andato",
+     "sia andato",
+     "sia andata"
+    ],
+    1,
+    "Congiuntivo passato maschile: sia andato. Andare vuole essere.",
+    "andato-andata"
+   ],
+   [
+    "Non so dov'è Kevin: penso che ___ tardi in ufficio oggi.",
+    [
+     "rimane",
+     "rimanga",
+     "rimarrà"
+    ],
+    1,
+    "Penso che + congiuntivo: rimanga.",
+    "congiuntivo-evitato"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "I think it's a scam",
+   "Credo che sia una truffa."
+  ],
+  [
+   "A deposit",
+   "Una caparra."
+  ],
+  [
+   "Banknote",
+   "Una banconota."
+  ],
+  [
+   "To refine / polish",
+   "Perfezionare."
+  ],
+  [
+   "I think I'm wrong",
+   "Penso di sbagliarmi."
+  ],
+  [
+   "To be recognisable",
+   "Essere riconoscibile."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ],
+ "meta": "Fonti: Il Post (15, 14 e 13 dicembre), riscritti con parole mie. Grammatica (congiuntivo dopo i verbi di opinione) verificata su Accademia della Crusca (Consulenza linguistica, «Uso del congiuntivo») e Treccani (La grammatica italiana, «Oggettive»); Reddit non raggiungibile. Nessun export dell'app (data/latest.json assente): niente correzioni e nessun dato personale nuovo; storia e «imparato» ripresi dal pacchetto precedente."
+}
