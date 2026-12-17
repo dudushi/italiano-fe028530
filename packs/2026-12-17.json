@@ -1,0 +1,1132 @@
+{
+ "version": 2,
+ "date": "2026-12-17",
+ "dateLabel": "Giovedì 17 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi i migliori dischi del 2026, gli orsi giapponesi che finiscono nei ristoranti e la Marvel che torna ai vecchi eroi. In più, «Se piove, resto a letto»: il periodo ipotetico della realtà, con l'indicativo.",
+  "notes": [
+   [
+    "Com'è andato il tuo mercoledì? Cosa ti aspetta oggi?",
+    "diario"
+   ],
+   [
+    "Se Kevin dorme ancora, chi prepara il caffè?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», «se» + condizionale. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Dischi, orsi e Marvel: tre temi con Kevin",
+   "desc": "Prompt e prese in giro con «se» + presente.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande a cui rispondere. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato il tuo mercoledì? Cosa ti aspetta oggi, giovedì?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "I migliori dischi del 2026",
+   "desc": "Venti album che le riviste mettono in cima alle classifiche.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "music"
+  },
+  {
+   "id": "gr",
+   "title": "«Se piove, resto a letto»: il periodo ipotetico della realtà",
+   "desc": "Se + indicativo: quando l'ipotesi è reale.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona in fila: «Se dovesse scegliere un solo disco dell'anno, quale sarebbe?»",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "In Giappone mangiano gli orsi",
+   "desc": "Troppi orsi, ristoranti pieni e un dibattito difficile.",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "food"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "La Marvel è tornata indietro",
+   "desc": "Perché Avengers: Doomsday riporta i vecchi eroi.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Cosa c'è nelle liste dei migliori dischi del 2026",
+   "img": "music",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "Pitchfork, Guardian, The Wire e altre riviste a confronto: nessun disco domina, ma alcuni nomi tornano ovunque.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/16/migliori-dischi-2026/",
+   "why": "Musica e cultura pop: da usare con Kevin e per fare conversazione alle feste.",
+   "paragraphs": [
+    "Ogni dicembre le riviste musicali pubblicano la loro {classifica|0} dei migliori dischi dell'anno. Il Post ha messo insieme quelle di Pitchfork, Guardian, Rough Trade, The Quietus, The Wire e altre testate, per capire quali album compaiono più spesso e più in alto. Il risultato è che nel 2026 non c'è un disco dominante: il {consenso|1} si divide tra moltissimi artisti.",
+    "Per Pitchfork e Stereogum il disco dell'anno è *Popstar* di Tinashe, un mix di R&B, pop e dance. The Wire ha scelto invece Wendy Eisenberg, tra progressive, country e canzone tradizionale. Charli xcx, con *Music, Fashion, Film*, lascia l'hyperpop di *BRAT* e si avvicina al rock, ragionando sulla fama. Phoebe Bridgers, con *Lost Weekend*, firma un lavoro {spoglio|2}, più allegro del solito, che parte dalla morte del padre.",
+    "Tra i ritorni spiccano i Boards of Canada, che dopo tredici anni pubblicano *Inferno*, un disco più cupo dei precedenti. Anche Kelela, che di solito fa R&B elettronico, {vira|3} verso le chitarre, mentre Olivia Rodrigo convince la critica con un album considerato più maturo. In fondo alla lista c'è il disco più {di nicchia|4}: quello del Tara Clerkin Trio, un gruppo di Bristol tra trip hop, folk e dub."
+   ],
+   "words": [
+    [
+     "la classifica",
+     "chart, ranking",
+     "Sono primi in classifica da settimane."
+    ],
+    [
+     "il consenso",
+     "consensus",
+     "Non c'è consenso sul vincitore."
+    ],
+    [
+     "spoglio",
+     "stripped-back, bare",
+     "Un arrangiamento spoglio."
+    ],
+    [
+     "virare",
+     "to veer, to shift",
+     "Vira verso il rock."
+    ],
+    [
+     "di nicchia",
+     "niche",
+     "Un gusto di nicchia."
+    ]
+   ],
+   "gloss": {
+    "riviste": [
+     "magazines",
+     ""
+    ],
+    "testate": [
+     "publications",
+     ""
+    ],
+    "compaiono": [
+     "appear",
+     ""
+    ],
+    "dominante": [
+     "dominant",
+     ""
+    ],
+    "fama": [
+     "fame",
+     ""
+    ],
+    "firma": [
+     "signs, delivers",
+     ""
+    ],
+    "ritorni": [
+     "comebacks",
+     ""
+    ],
+    "spiccano": [
+     "stand out",
+     ""
+    ],
+    "cupo": [
+     "dark, gloomy",
+     ""
+    ],
+    "precedenti": [
+     "previous ones",
+     ""
+    ],
+    "maturo": [
+     "mature",
+     ""
+    ],
+    "critica": [
+     "critics",
+     ""
+    ],
+    "canzone": [
+     "song",
+     ""
+    ],
+    "ragionando": [
+     "reflecting",
+     ""
+    ],
+    "lavoro": [
+     "work, record",
+     ""
+    ],
+    "artisti": [
+     "artists",
+     ""
+    ],
+    "album": [
+     "album",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Cosa dice l'articolo sul 2026?",
+     [
+      "Non c'è un disco dominante",
+      "Vince sempre Tinashe",
+      "Mancano le classifiche"
+     ],
+     0,
+     "Il consenso si divide tra molti artisti."
+    ],
+    [
+     "Quale disco arriva dopo tredici anni di silenzio?",
+     [
+      "Inferno dei Boards of Canada",
+      "Popstar di Tinashe",
+      "Lost Weekend di Phoebe Bridgers"
+     ],
+     0,
+     "Il duo elettronico torna dopo tredici anni."
+    ],
+    [
+     "«Se ascolti solo una classifica, perdi molti dischi»: perché «ascolti» e non «ascolterai/ascoltassi»?",
+     [
+      "Periodo ipotetico della realtà: se + presente",
+      "Congiuntivo",
+      "Condizionale"
+     ],
+     0,
+     "Ipotesi reale: se + indicativo presente."
+    ]
+   ],
+   "tellKevin": "«Qual è il tuo disco dell'anno?» Ognuno ne sceglie uno in 30 secondi. Provate: «Se ascolti questo disco, capirai perché…»"
+  },
+  {
+   "title": "In Giappone ci sono così tanti orsi che hanno cominciato a mangiarli",
+   "img": "food",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "Gli avvistamenti di orsi crescono, le autorità organizzano abbattimenti e alcuni ristoranti servono la carne.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/16/giappone-orsi-cucina-ristoranti/",
+   "why": "Cibo, società e una notizia che fa discutere: un buon argomento per parlare con chi non conosci.",
+   "paragraphs": [
+    "In Giappone gli orsi sono sempre di più, e sempre più vicini alle città. Tra il 2025 e il 2026 ci sono stati circa 50mila {avvistamenti|0}, il numero più alto da quando le registrazioni sono cominciate, nel 2009, e tredici attacchi mortali. Per ridurre il rischio, le autorità delle regioni del nord hanno avviato abbattimenti sistematici.",
+    "La carne degli animali abbattuti finisce ormai in alcuni ristoranti, in {stufati|1}, arrosti e piatti alla griglia. Gli chef dicono che la richiesta è alta: un cuoco di Chichibu, Koji Suzuki, racconta di dover a volte mandare via dei clienti, mentre a Hirosaki c'è chi prepara pasta e paté con la carne di orso. I clienti la descrivono come tenera e succosa, senza un forte sapore di selvaggina.",
+    "Il tema divide: secondo alcune tradizioni shintoiste l'orso è un animale sacro, e c'è chi pensa che mangiarlo sia un modo più {rispettoso|2} di onorarlo rispetto a ucciderlo e seppellirlo. Il problema pratico è che gli impianti autorizzati a lavorare la selvaggina sono pochi, soprattutto al nord, quindi gran parte della carne va sprecata.",
+    "Gli scienziati spiegano l'aumento con tre fattori: una popolazione di orsi che cresce in fretta, campagne sempre meno abitate e la mancanza di cibo, che {spinge|3} gli animali verso i paesi. Tokyo, dove la caccia all'orso è vietata dal 2008, valuta di toglierne il divieto da aprile, e alcune scuole vicino alla capitale hanno cominciato a distribuire lo spray antiorso."
+   ],
+   "words": [
+    [
+     "l'avvistamento",
+     "sighting",
+     "C'è stato un avvistamento in paese."
+    ],
+    [
+     "lo stufato",
+     "stew",
+     "Uno stufato di manzo."
+    ],
+    [
+     "rispettoso",
+     "respectful",
+     "Un gesto rispettoso."
+    ],
+    [
+     "spingere",
+     "to push, to drive",
+     "La fame spinge i lupi in paese."
+    ]
+   ],
+   "gloss": {
+    "orsi": [
+     "bears",
+     ""
+    ],
+    "abbattimenti": [
+     "culls",
+     ""
+    ],
+    "autorità": [
+     "authorities",
+     ""
+    ],
+    "rischio": [
+     "risk",
+     ""
+    ],
+    "arrosti": [
+     "roasts",
+     ""
+    ],
+    "griglia": [
+     "grill",
+     ""
+    ],
+    "cuoco": [
+     "cook, chef",
+     ""
+    ],
+    "tenera": [
+     "tender",
+     ""
+    ],
+    "succosa": [
+     "juicy",
+     ""
+    ],
+    "selvaggina": [
+     "game (meat)",
+     ""
+    ],
+    "sacro": [
+     "sacred",
+     ""
+    ],
+    "seppellirlo": [
+     "bury it",
+     ""
+    ],
+    "impianti": [
+     "facilities",
+     ""
+    ],
+    "sprecata": [
+     "wasted",
+     ""
+    ],
+    "campagne": [
+     "countryside",
+     ""
+    ],
+    "vietata": [
+     "banned",
+     ""
+    ],
+    "divieto": [
+     "ban",
+     ""
+    ],
+    "caccia": [
+     "hunting",
+     ""
+    ],
+    "mortali": [
+     "fatal",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché la carne viene sprecata?",
+     [
+      "Gli impianti autorizzati sono pochi",
+      "Nessuno la vuole",
+      "È vietata la vendita"
+     ],
+     0,
+     "Pochi impianti, soprattutto al nord."
+    ],
+    [
+     "Cosa sta valutando Tokyo?",
+     [
+      "Di togliere il divieto di caccia",
+      "Di vietare i ristoranti",
+      "Di importare orsi"
+     ],
+     0,
+     "Da aprile potrebbe togliere il divieto."
+    ],
+    [
+     "«Se vai in Giappone, assaggi l'orso?»: che tipo di periodo ipotetico è?",
+     [
+      "Della realtà",
+      "Dell'irrealtà",
+      "Della possibilità"
+     ],
+     0,
+     "Se + presente: ipotesi reale."
+    ]
+   ],
+   "tellKevin": "«Assaggeresti la carne d'orso?» Ognuno motiva. Provate: «Se è buona, la mangio; se no, ordino la pasta.»"
+  },
+  {
+   "title": "La Marvel voleva rinnovarsi, ma è dovuta tornare indietro",
+   "img": "cinema",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "Dopo anni di film deludenti, Avengers: Doomsday riporta i vecchi volti, a partire da Robert Downey Jr.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/15/avengers-doomsday-marvel/",
+   "why": "Cinema e industria culturale: una storia di UX, di pubblico che non si fida e di scelte sbagliate.",
+   "paragraphs": [
+    "Dopo *Endgame*, nel 2019, la Marvel ha provato a costruire una nuova generazione di eroi e attori, ma il pubblico non ha risposto come sperava. Nel 2023, poi, Jonathan Majors, l'attore che doveva guidare la trama su Kang, è stato accusato di violenza domestica, e lo studio ha dovuto ripensare i suoi film in un incontro a Palm Springs, durante il quale ha considerato di riportare personaggi e attori del passato.",
+    "Il risultato è *Avengers: Doomsday*, in uscita a dicembre 2026, con tanti eroi già visti e Robert Downey Jr. nei panni del Dottor Destino. I registi sono i fratelli Russo e le prevendite fanno pensare a un grande incasso; *Secret Wars* seguirà nel 2027.",
+    "Secondo l'articolo, i motivi della crisi sono più d'uno: troppi film e serie in poco tempo, una qualità spesso più bassa, un multiverso {confuso|0} e la mancanza di nuovi personaggi capaci di conquistare il pubblico come i vecchi. Sono andati meglio i film di grandi registi e quelli più ai margini della saga, come Spider-Man e *Deadpool & Wolverine*.",
+    "Ora la Marvel dice di voler puntare sui personaggi più che sulle star, ma questo film va nella direzione opposta. Se *Doomsday* funzionerà, potrà {rimandare|1} il problema; se non funzionerà, lo studio dovrà trovare davvero una nuova strada. Il suo successo o fallimento deciderà il {futuro|2} dello studio."
+   ],
+   "words": [
+    [
+     "confuso",
+     "confusing, muddled",
+     "La trama è molto confusa."
+    ],
+    [
+     "rimandare",
+     "to postpone",
+     "Rimando la decisione a domani."
+    ],
+    [
+     "il futuro",
+     "future",
+     "Il futuro è incerto."
+    ]
+   ],
+   "gloss": {
+    "rinnovarsi": [
+     "to renew itself",
+     ""
+    ],
+    "tornare indietro": [
+     "to go back",
+     ""
+    ],
+    "pubblico": [
+     "audience",
+     ""
+    ],
+    "trama": [
+     "plot",
+     ""
+    ],
+    "accusato": [
+     "accused",
+     ""
+    ],
+    "violenza domestica": [
+     "domestic violence",
+     ""
+    ],
+    "ripensare": [
+     "to rethink",
+     ""
+    ],
+    "incontro": [
+     "meeting",
+     ""
+    ],
+    "uscita": [
+     "release",
+     ""
+    ],
+    "prevendite": [
+     "presales",
+     ""
+    ],
+    "incasso": [
+     "box office",
+     ""
+    ],
+    "registi": [
+     "directors",
+     ""
+    ],
+    "qualità": [
+     "quality",
+     ""
+    ],
+    "conquistare": [
+     "to win over",
+     ""
+    ],
+    "ai margini": [
+     "on the fringe",
+     ""
+    ],
+    "puntare": [
+     "to bet on",
+     ""
+    ],
+    "fallimento": [
+     "failure",
+     ""
+    ],
+    "strada": [
+     "path",
+     ""
+    ],
+    "saga": [
+     "saga",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché la Marvel è tornata ai vecchi volti?",
+     [
+      "Il pubblico non ha accolto i nuovi eroi",
+      "Costavano meno",
+      "Lo chiedeva la Disney"
+     ],
+     0,
+     "La nuova generazione non ha convinto."
+    ],
+    [
+     "Chi interpreta il Dottor Destino?",
+     [
+      "Robert Downey Jr.",
+      "Jonathan Majors",
+      "Deadpool"
+     ],
+     0,
+     "Torna Downey Jr. in un nuovo ruolo."
+    ],
+    [
+     "«Se Doomsday funzionerà, rimanderà il problema»: perché il futuro dopo «se»?",
+     [
+      "Ipotesi reale proiettata nel futuro",
+      "È un errore",
+      "Congiuntivo"
+     ],
+     0,
+     "Ipotesi reale; di solito però in italiano si usa il presente dopo «se»."
+    ]
+   ],
+   "tellKevin": "«Se potessi riportare un eroe, chi sceglieresti?» Poi: «Se vediamo Doomsday insieme, porto io i popcorn!»"
+  }
+ ],
+ "grammar": {
+  "id": "ipot-1",
+  "b2": "ipot-1",
+  "title": "«Se piove, resto a letto»: il periodo ipotetico della realtà",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Dopo il congiuntivo di ieri, un altro tipo di frase con «se»: quando l'ipotesi è reale o molto probabile non serve il congiuntivo né il condizionale, ma l'indicativo. Un errore frequente a B2 è «se vorrei» o «se avrei».",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Periodo ipotetico»",
+    "https://www.treccani.it/enciclopedia/periodo-ipotetico_(La-grammatica-italiana)/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Il periodo ipotetico è formato dalla *protasi* (la frase con «se») e dall'*apodosi* (la frase principale). Quando l'ipotesi è *reale o molto probabile*, nella protasi si usa l'*indicativo*; nell'apodosi si usa l'*indicativo* o l'*imperativo* (Treccani)."
+   ],
+   [
+    "Come è costruita la frase",
+    "*Se* + indicativo, + indicativo: «Se arriviamo in tempo andremo a giocare a tennis insieme». *Se* + indicativo, + imperativo: «Se c'è forte vento, copriti la bocca con la sciarpa» (Treccani). Nella protasi la frase può stare prima o dopo la principale."
+   ],
+   [
+    "Quando NON usarlo",
+    "Se l'ipotesi è solo immaginata, serve un altro tipo (congiuntivo imperfetto + condizionale, domani). E dopo «se» non si usa il condizionale: «se vorrei» è un errore, meglio «se voglio»."
+   ],
+   [
+    "Nel parlato",
+    "Treccani segnala che l'imperfetto sostituisce il congiuntivo e il condizionale nel parlato solo nel periodo dell'irrealtà nel passato («Se lo sapevo, venivo»), e ne sconsiglia l'uso nello scritto. Per la realtà resta l'indicativo."
+   ]
+  ],
+  "forms": {
+   "cap": "Schema del periodo ipotetico della realtà",
+   "head": [
+    "Protasi (se…)",
+    "Apodosi",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "presente",
+     "presente",
+     "Se piove, resto a letto."
+    ],
+    [
+     "presente",
+     "futuro",
+     "Se arriviamo in tempo, andremo a giocare."
+    ],
+    [
+     "presente",
+     "imperativo",
+     "Se c'è vento, copriti."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Se vorrei, verrei.",
+    "Se voglio, vengo.",
+    "Dopo «se» nella realtà: indicativo, mai condizionale."
+   ],
+   [
+    "Se piova, resto a casa.",
+    "Se piove, resto a casa.",
+    "Realtà: indicativo, non congiuntivo."
+   ],
+   [
+    "Se Kevin si alza presto, io sarò felice di dormire.",
+    "Se Kevin si alza presto, io sono / sarò felice.",
+    "L'apodosi può essere presente o futuro, ma la protasi resta al presente."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Piani e abitudini",
+    "gloss": "se + presente, presente",
+    "ex": [
+     [
+      "Se Kevin dorme fino alle undici, preparo io il brunch.",
+      "If Kevin sleeps until eleven, I make brunch."
+     ],
+     [
+      "Se vado in palestra, torno tardi.",
+      "If I go to the gym, I get back late."
+     ]
+    ]
+   },
+   {
+    "h": "Promesse e avvisi",
+    "gloss": "se + presente, futuro",
+    "ex": [
+     [
+      "Se trovo il cappotto su Vinted, lo comprerò subito.",
+      "If I find the coat on Vinted, I'll buy it right away."
+     ],
+     [
+      "Se ascolti questo disco, capirai perché è in classifica.",
+      "If you listen to this record, you'll understand why it's ranked."
+     ]
+    ]
+   },
+   {
+    "h": "Consigli",
+    "gloss": "se + presente, imperativo",
+    "ex": [
+     [
+      "Se hai dubbi sul messaggio, non cliccare sul link.",
+      "If you doubt the message, don't click the link."
+     ],
+     [
+      "Se hai fame, mangia qualcosa.",
+      "If you're hungry, eat something."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Se Kevin ___ (dormire) ancora alle undici, apro io le tende.",
+    "ans": [
+     "dorme"
+    ],
+    "label": "Completa",
+    "why": "Realtà: se + presente."
+   },
+   {
+    "type": "coniuga",
+    "q": "Se questo weekend ___ (trovare, io) il cappotto vintage, ti mando subito la foto.",
+    "ans": [
+     "trovo"
+    ],
+    "label": "Completa",
+    "why": "Protasi al presente indicativo."
+   },
+   {
+    "type": "scegli",
+    "q": "«Se ___ tempo, passo dalla mamma di Kevin.»",
+    "opts": [
+     "avessi",
+     "ho",
+     "avrei"
+    ],
+    "correct": 1,
+    "why": "Ipotesi reale: se + presente indicativo."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con «se» (realtà): Piove. Resto a letto.",
+    "ans": [
+     "Se piove, resto a letto.",
+     "Se piove resto a letto.",
+     "Resto a letto se piove."
+    ],
+    "why": "Se + presente, presente."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con «se» (promessa, apodosi al futuro): Il capo annulla la riunione. Io vado in palestra prima.",
+    "ans": [
+     "Se il capo annulla la riunione, andrò in palestra prima.",
+     "Se il capo annulla la riunione andrò in palestra prima.",
+     "Andrò in palestra prima se il capo annulla la riunione."
+    ],
+    "why": "Se + presente, futuro."
+   },
+   {
+    "type": "trasforma",
+    "q": "Trasforma in consiglio con l'imperativo: Hai dubbi sul messaggio. Chiama il ristorante.",
+    "ans": [
+     "Se hai dubbi sul messaggio, chiama il ristorante.",
+     "Se hai dubbi sul messaggio chiama il ristorante.",
+     "Chiama il ristorante se hai dubbi sul messaggio."
+    ],
+    "why": "Se + presente, imperativo."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "Se vorrei, vengo.",
+     "Se voglio, vengo.",
+     "Se volessi, vengo."
+    ],
+    "correct": 1,
+    "why": "Dopo «se» nella realtà: indicativo presente."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi con «se + presente»: una su Kevin, una sul tuo weekend.",
+    "why": ""
+   }
+  ],
+  "week": [
+   [
+    "cong-opinione",
+    "Ieri, mercoledì",
+    "«Penso che sia…»: il congiuntivo dopo i verbi di opinione",
+    "Opinione e supposizione."
+   ],
+   [
+    "il-cui",
+    "Martedì",
+    "«La ragazza il cui cane…»: il cui",
+    "Possesso nelle relative."
+   ],
+   [
+    "fut-ant",
+    "Lunedì",
+    "«Avrà dimenticato le chiavi»: futuro anteriore",
+    "Ipotesi sul passato."
+   ]
+  ],
+  "next": [
+   "Il periodo ipotetico (tipo 2)",
+   "Se avessi più tempo, andrei in palestra: l'ipotesi solo immaginata."
+  ],
+  "build": {
+   "prompt": "Se Kevin dorme ancora, preparo io il brunch.",
+   "words": [
+    "Se",
+    "Kevin",
+    "dorme",
+    "ancora",
+    "preparo",
+    "io"
+   ],
+   "shuffle": [
+    4,
+    1,
+    0,
+    3,
+    5,
+    2
+   ],
+   "hint": "Se + presente, presente."
+  }
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Qual è il tuo disco dell'anno?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "Se ascolti questo disco, capirai perché mi piace.",
+      "If you listen to this record, you'll see why I like it."
+     ],
+     [
+      "Penso che Charli xcx sia più interessante di BRAT.",
+      "I think Charli xcx is more interesting than BRAT."
+     ],
+     [
+      "Se c'è una festa, metto io la musica.",
+      "If there's a party, I'll do the music."
+     ]
+    ],
+    "followups": [
+     "Quale concerto ti è piaciuto di più?",
+     "Cosa ascolti quando sei triste?",
+     "Chi ha la playlist peggiore?"
+    ]
+   },
+   {
+    "q": "Mangeresti la carne d'orso?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "Se è buona, la mangio; se no, ordino la pasta.",
+      "If it's good, I eat it; if not, I order pasta."
+     ],
+     [
+      "Credo che sia una scelta difficile.",
+      "I think it's a difficult choice."
+     ],
+     [
+      "Se vai in Giappone, assaggi l'orso?",
+      "If you go to Japan, will you try bear?"
+     ]
+    ],
+    "followups": [
+     "Qual è il piatto più strano che hai mangiato?",
+     "Cosa non mangeresti mai?",
+     "Chi cucina meglio tra noi?"
+    ]
+   },
+   {
+    "q": "Quale film vedremo insieme?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "Se vediamo Doomsday insieme, porto io i popcorn.",
+      "If we see Doomsday together, I'll bring the popcorn."
+     ],
+     [
+      "Penso che i vecchi eroi siano più simpatici.",
+      "I think the old heroes are nicer."
+     ],
+     [
+      "Se ti addormenti al cinema, ti sveglio io.",
+      "If you fall asleep at the cinema, I'll wake you up."
+     ]
+    ],
+    "followups": [
+     "Quale eroe sei?",
+     "Film da cinema o da divano?",
+     "Chi si addormenta per primo?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Se Kevin si alza prima delle undici, chiamo il giornale.",
+    "If Kevin gets up before eleven, I'll call the newspaper."
+   ],
+   [
+    "Se Kevin dice «cinque minuti», sono almeno quaranta.",
+    "If Kevin says 'five minutes', it's at least forty."
+   ],
+   [
+    "Penso che il piumone sia il suo vero partner.",
+    "I think the duvet is his real partner."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Se piove, resto a letto.",
+   "Se trovo il cappotto, lo compro subito.",
+   "Se hai dubbi, chiama il ristorante.",
+   "Penso che Kevin sia ancora a letto.",
+   "Boh, ci penso io."
+  ],
+  "questions": [
+   [
+    "Cosa fai se il capo annulla una riunione?",
+    "se, presente, futuro"
+   ],
+   [
+    "Se trovi un disco bello, cosa fai? Racconta un tuo ascolto.",
+    "se + presente, penso che"
+   ],
+   [
+    "Mangeresti qualcosa di strano? Spiega.",
+    "se, credo che"
+   ],
+   [
+    "Che cosa speri per Natale?",
+    "spero che, di + infinito"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In palestra",
+   "Chiedi a qualcuno un consiglio su un esercizio.",
+   [
+    "Scusa, se faccio così, la posizione è giusta?",
+    "Penso di sbagliare qualcosa.",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Al bar",
+   "Chiedi cosa consiglia il barista.",
+   [
+    "Se prendo il cornetto, cosa mi consiglia da bere?",
+    "Penso che questo sia perfetto.",
+    "Grazie, buona giornata!"
+   ]
+  ],
+  [
+   "In negozio di dischi",
+   "Chiedi un consiglio musicale.",
+   [
+    "Se mi piace questo, cosa mi consiglia?",
+    "Credo che sia un disco molto bello.",
+    "Lo prendo, grazie!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Fai una domanda al venditore.",
+   [
+    "Se compro due cose, fai uno sconto?",
+    "Credo che la taglia sia giusta: me la confermi?",
+    "Mi mandi una foto con luce naturale?"
+   ]
+  ],
+  [
+   "Al mercatino di Natale",
+   "Chiedi un consiglio a un'espositrice.",
+   [
+    "Se prendo due sciarpe, mi fa un prezzo?",
+    "Penso che questa sia perfetta per mia mamma.",
+    "Fate anche pacchetti regalo?"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Stamattina Giulia ___ presto dalla palestra.",
+    [
+     "è tornato",
+     "è tornata",
+     "ha tornata"
+    ],
+    1,
+    "Sei tu il soggetto e «tornare» vuole essere: tornata.",
+    "andato-andata"
+   ],
+   [
+    "Domani vado ___ mamma di Kevin, poi un caffè ___ bar.",
+    [
+     "alla … al",
+     "dalla … al",
+     "in … in"
+    ],
+    1,
+    "«Dalla mamma» (da + persona) e «al bar».",
+    "a-in-luoghi"
+   ],
+   [
+    "Penso che il disco ___ davvero bello.",
+    [
+     "è",
+     "sia",
+     "sarà"
+    ],
+    1,
+    "Dopo «penso che» (opinione): congiuntivo, sia.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se ___ tempo domani, passo da te.",
+    [
+     "avrei",
+     "ho",
+     "avessi"
+    ],
+    1,
+    "Realtà: se + presente indicativo, mai condizionale.",
+    "se-condizionale"
+   ],
+   [
+    "Credo che Kevin ___ ancora a letto, ma se ___ presto, preparo il caffè.",
+    [
+     "è … si alza",
+     "sia … si alza",
+     "sia … si alzi"
+    ],
+    1,
+    "Credo che + congiuntivo (sia); «se» nella realtà + indicativo (si alza).",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "If it rains, I stay in bed",
+   "Se piove, resto a letto."
+  ],
+  [
+   "A ranking / chart",
+   "Una classifica."
+  ],
+  [
+   "A sighting",
+   "Un avvistamento."
+  ],
+  [
+   "To veer towards",
+   "Virare verso."
+  ],
+  [
+   "Niche",
+   "Di nicchia."
+  ],
+  [
+   "If you have doubts, call",
+   "Se hai dubbi, chiama."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ],
+ "meta": "Fonti: Il Post (16 e 15 dicembre; la lettura integrale non era disponibile, quindi i testi sono riscritti con parole mie). Grammatica (periodo ipotetico della realtà) verificata su Treccani, La grammatica italiana, «Periodo ipotetico»; Reddit e Crusca non utili o non raggiungibili. Nessun export dell'app (data/latest.json assente): niente correzioni e nessun dato personale nuovo; storia e «imparato» ripresi dal pacchetto precedente."
+}
