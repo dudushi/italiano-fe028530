@@ -1,0 +1,1140 @@
+{
+ "version": 2,
+ "date": "2026-12-18",
+ "dateLabel": "Venerdì 18 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi la multa record a TikTok, l'horror italiano fuori dagli Oscar e un ripasso di Dune. In più «Se avessi più tempo, andrei in palestra»: il periodo ipotetico della possibilità, con il congiuntivo imperfetto.",
+  "notes": [
+   [
+    "Com'è andato il tuo giovedì? Cosa ti aspetta oggi, venerdì?",
+    "diario"
+   ],
+   [
+    "Se Kevin si svegliasse presto, cosa farebbe?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "«Se» + condizionale, andata/andato, «a» o «in». 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "TikTok, Oscar e Dune: tre temi con Kevin",
+   "desc": "Prompt e prese in giro con «se» + congiuntivo imperfetto.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato il tuo giovedì? Cosa ti aspetta oggi, venerdì?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "TikTok multato dall'Unione Europea",
+   "desc": "1,91 miliardi per lo scorrimento infinito.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "night"
+  },
+  {
+   "id": "gr",
+   "title": "«Se avessi più tempo, andrei in palestra»",
+   "desc": "Il periodo ipotetico della possibilità.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona in fila: «Se potesse togliere una funzione da un'app, quale sceglierebbe?»",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "«L'estranea» fuori dagli Oscar",
+   "desc": "Un horror italiano non passa il primo turno.",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Prima di «Dune – Parte tre»",
+   "desc": "Ripasso della saga di Villeneuve.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "L'Unione Europea ha multato TikTok: troppo difficile smettere di scorrere",
+   "img": "night",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "1,91 miliardi di euro di multa per lo scorrimento infinito e la riproduzione automatica dei video.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/17/tiktok-multa-commissione-europea-dipendenza/",
+   "why": "Internet culture e design: tu che fai la UX researcher sai bene quanto contino queste scelte di progetto.",
+   "paragraphs": [
+    "La Commissione europea ha dato a TikTok una {multa|0} di 1,91 miliardi di euro, la più alta mai decisa per una violazione del Digital Services Act, la legge europea sulla sicurezza e la trasparenza delle piattaforme. Secondo Bruxelles, l'app è costruita in modo da creare {dipendenza|1}: lo {scorrimento infinito|2} e la {riproduzione automatica|3} dei video rendono difficile smettere.",
+    "L'indagine era cominciata nel febbraio 2024. Secondo l'articolo, in Europa TikTok ha circa 190 milioni di utenti, in gran parte minorenni. La commissaria Henna Virkkunen ha paragonato l'app a una slot machine che i più giovani possono usare giorno e notte, e ha spiegato che la società ha sottovalutato i danni e non ha adottato misure davvero efficaci.",
+    "Ora TikTok deve cambiare il modo in cui funziona e presentare un piano d'azione entro maggio 2027. L'azienda non è d'accordo, dice che la Commissione ha ignorato le sue proposte e farà {ricorso|4}. Intanto ha introdotto strumenti per controllare il tempo passato davanti allo schermo e regole più rigide per i {minorenni|5}."
+   ],
+   "words": [
+    [
+     "la multa",
+     "fine",
+     "Ha preso una multa per divieto di sosta."
+    ],
+    [
+     "la dipendenza",
+     "addiction",
+     "Ha una dipendenza dal telefono."
+    ],
+    [
+     "lo scorrimento infinito",
+     "infinite scroll",
+     "Lo scorrimento infinito toglie ogni pausa."
+    ],
+    [
+     "la riproduzione automatica",
+     "autoplay",
+     "Disattivo la riproduzione automatica."
+    ],
+    [
+     "il ricorso",
+     "appeal",
+     "Faremo ricorso contro la decisione."
+    ],
+    [
+     "il minorenne",
+     "minor",
+     "Per i minorenni servono regole più severe."
+    ]
+   ],
+   "gloss": {
+    "commissione": [
+     "commission",
+     ""
+    ],
+    "violazione": [
+     "violation, breach",
+     ""
+    ],
+    "piattaforme": [
+     "platforms",
+     ""
+    ],
+    "trasparenza": [
+     "transparency",
+     ""
+    ],
+    "indagine": [
+     "investigation",
+     ""
+    ],
+    "utenti": [
+     "users",
+     ""
+    ],
+    "commissaria": [
+     "commissioner (f.)",
+     ""
+    ],
+    "paragonato": [
+     "compared",
+     ""
+    ],
+    "sottovalutato": [
+     "underestimated",
+     ""
+    ],
+    "danni": [
+     "harm, damage",
+     ""
+    ],
+    "misure": [
+     "measures",
+     ""
+    ],
+    "efficaci": [
+     "effective",
+     ""
+    ],
+    "piano d'azione": [
+     "action plan",
+     ""
+    ],
+    "azienda": [
+     "company",
+     ""
+    ],
+    "ignorato": [
+     "ignored",
+     ""
+    ],
+    "strumenti": [
+     "tools",
+     ""
+    ],
+    "schermo": [
+     "screen",
+     ""
+    ],
+    "più rigide": [
+     "stricter",
+     ""
+    ],
+    "smettere": [
+     "to stop",
+     ""
+    ],
+    "scorrere": [
+     "to scroll",
+     ""
+    ],
+    "giorno e notte": [
+     "day and night",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quanto vale la multa a TikTok?",
+     [
+      "1,91 miliardi di euro",
+      "190 milioni di euro",
+      "19 miliardi di euro"
+     ],
+     0,
+     "È la multa più alta mai decisa per una violazione del DSA."
+    ],
+    [
+     "Cosa deve presentare TikTok entro maggio 2027?",
+     [
+      "Un piano d'azione",
+      "Un nuovo logo",
+      "Una richiesta di scuse"
+     ],
+     0,
+     "Deve adattare l'app e presentare un piano."
+    ],
+    [
+     "«Se TikTok togliesse lo scorrimento infinito, la gente userebbe meno l'app.» Che schema è?",
+     [
+      "Se + congiuntivo imperfetto, condizionale presente",
+      "Se + presente, presente",
+      "Se + condizionale, condizionale"
+     ],
+     0,
+     "Ipotesi solo possibile o immaginata: congiuntivo imperfetto + condizionale presente."
+    ]
+   ],
+   "tellKevin": "«Se potessi togliere una funzione da un'app, quale sceglieresti?» Provate con: «Se non ci fosse lo scorrimento infinito, dormirei di più.»"
+  },
+  {
+   "title": "«L'estranea» non sarà tra i candidati italiani all'Oscar",
+   "img": "cinema",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Il film di Paolo Strippoli, scelto a settembre dall'Italia, è fuori dai 15 semifinalisti per il miglior film internazionale.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/16/lestranea-escluso-candidati-oscar/",
+   "why": "Cinema e industria culturale: un horror italiano che non passa il primo turno.",
+   "paragraphs": [
+    "L'Academy ha pubblicato la lista dei 15 {semifinalisti|0} per il premio Oscar al miglior film internazionale e *L'estranea*, il film scelto dall'Italia, non c'è. A settembre un comitato di giornalisti, produttori, distributori e altri addetti ai lavori, nominato dall'ANICA per conto dell'Academy, lo aveva indicato come {candidato|1} italiano.",
+    "Il regista, Paolo Strippoli, ha 33 anni ed è specializzato nel *folk horror*. Questo è il suo quarto lungometraggio: un dramma con elementi horror che racconta la {rovina|2} di una famiglia nell'Italia degli ultimi decenni, mescolando storie personali e fenomeni {soprannaturali|3}.",
+    "Nel cast ci sono Jasmine Trinca, Adriano Giannini, Romana Maggiora Vergano, Andrea Genovese e Valeria Bruni Tedeschi. Il film era stato presentato in {concorso|4} alla Mostra del cinema di Venezia, dove aveva vinto due premi minori."
+   ],
+   "words": [
+    [
+     "il semifinalista",
+     "semifinalist",
+     "Sono rimasti solo quindici semifinalisti."
+    ],
+    [
+     "il candidato",
+     "candidate, nominee",
+     "Il candidato italiano è stato scelto a settembre."
+    ],
+    [
+     "la rovina",
+     "ruin, downfall",
+     "La rovina di una famiglia."
+    ],
+    [
+     "soprannaturale",
+     "supernatural",
+     "Un fenomeno soprannaturale."
+    ],
+    [
+     "in concorso",
+     "in competition",
+     "Un film in concorso a Venezia."
+    ]
+   ],
+   "gloss": {
+    "lista": [
+     "list",
+     ""
+    ],
+    "addetti ai lavori": [
+     "industry insiders",
+     ""
+    ],
+    "comitato": [
+     "committee",
+     ""
+    ],
+    "distributori": [
+     "distributors",
+     ""
+    ],
+    "per conto di": [
+     "on behalf of",
+     ""
+    ],
+    "indicato": [
+     "named, pointed to",
+     ""
+    ],
+    "regista": [
+     "director",
+     ""
+    ],
+    "lungometraggio": [
+     "feature film",
+     ""
+    ],
+    "mescolando": [
+     "mixing",
+     ""
+    ],
+    "decenni": [
+     "decades",
+     ""
+    ],
+    "presentato": [
+     "presented, premiered",
+     ""
+    ],
+    "premi minori": [
+     "minor awards",
+     ""
+    ],
+    "miglior film internazionale": [
+     "Best International Feature",
+     ""
+    ],
+    "scelto": [
+     "chosen",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quanti semifinalisti ci sono?",
+     [
+      "15",
+      "5",
+      "50"
+     ],
+     0,
+     "La lista è di 15 film."
+    ],
+    [
+     "Chi ha scelto «L'estranea» a settembre?",
+     [
+      "Un comitato istituito dall'ANICA",
+      "Il regista",
+      "Il pubblico di Venezia"
+     ],
+     0,
+     "Il comitato ha agito su incarico dell'Academy."
+    ],
+    [
+     "«Se L'estranea passasse il turno, sarebbe una sorpresa.» Perché «passasse» e «sarebbe»?",
+     [
+      "Ipotesi possibile: congiuntivo imperfetto + condizionale",
+      "Ipotesi reale: presente + presente",
+      "Passato: trapassato + condizionale passato"
+     ],
+     0,
+     "È il periodo ipotetico della possibilità."
+    ]
+   ],
+   "tellKevin": "«Quale film italiano mandereste voi agli Oscar?» Poi: «Se fossi nella giuria, sceglierei…»"
+  },
+  {
+   "title": "Le cose da ricordare prima di vedere «Dune – Parte tre»",
+   "img": "cinema",
+   "meta": "Da Il Post, 6 minuti",
+   "min": 6,
+   "desc": "Un ripasso della saga di Villeneuve: dove sono rimasti Paul, Chani e gli altri alla fine del secondo film.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/16/riassunto-dune-uno-due/",
+   "why": "Cinema: dopo «Dunesday» di ieri, un ripasso utile per capire di cosa parlano tutti.",
+   "paragraphs": [
+    "Sono passati quasi tre anni dall'ultimo film e il Post ripassa la storia. In un futuro lontano, case nobili al servizio di un imperatore si contendono il pianeta desertico Arrakis, l'unico dove si trova la *spezia*, la sostanza da cui dipende la ricchezza dell'impero. Nel deserto vivono anche giganteschi {vermi|0} delle sabbie.",
+    "Nel primo film l'imperatore toglie Arrakis agli Harkonnen e la dà al duca Leto Atreides, ma è una {trappola|1}: gli Harkonnen, aiutati dai Sardaukar, attaccano e uccidono Leto. Il figlio Paul, interpretato da Timothée Chalamet, scappa nel deserto con la madre Jessica e viene accolto dai Fremen.",
+    "Nel secondo film Paul supera le prove per diventare un vero Fremen, mentre Jessica, incinta, lavora per diffondere la fede in un {salvatore|2}. Chani, la donna che Paul ama, non crede in questo destino. Alla fine Paul uccide il barone e Feyd-Rautha, annuncia che sposerà la principessa Irulan e sale al trono.",
+    "Il risultato è che Paul guida un impero in guerra, ha perso Chani e ha dei seguaci diventati {fanatici|3}. Le Bene Gesserit hanno il loro Kwisatz Haderach, ma non riescono a controllarlo. Per il terzo film restano molte domande aperte."
+   ],
+   "words": [
+    [
+     "il verme",
+     "worm",
+     "Il verme gigante esce dalla sabbia."
+    ],
+    [
+     "la trappola",
+     "trap",
+     "Era una trappola."
+    ],
+    [
+     "il salvatore",
+     "saviour",
+     "Molti aspettano un salvatore."
+    ],
+    [
+     "fanatico",
+     "fanatic",
+     "Un seguace fanatico."
+    ]
+   ],
+   "gloss": {
+    "ripassa": [
+     "goes over, recaps",
+     ""
+    ],
+    "futuro lontano": [
+     "distant future",
+     ""
+    ],
+    "imperatore": [
+     "emperor",
+     ""
+    ],
+    "si contendono": [
+     "compete for",
+     ""
+    ],
+    "spezia": [
+     "spice",
+     ""
+    ],
+    "ricchezza": [
+     "wealth",
+     ""
+    ],
+    "impero": [
+     "empire",
+     ""
+    ],
+    "duca": [
+     "duke",
+     ""
+    ],
+    "scappa": [
+     "flees",
+     ""
+    ],
+    "accolto": [
+     "welcomed",
+     ""
+    ],
+    "prove": [
+     "trials",
+     ""
+    ],
+    "incinta": [
+     "pregnant",
+     ""
+    ],
+    "diffondere": [
+     "to spread",
+     ""
+    ],
+    "fede": [
+     "faith",
+     ""
+    ],
+    "destino": [
+     "destiny",
+     ""
+    ],
+    "barone": [
+     "baron",
+     ""
+    ],
+    "trono": [
+     "throne",
+     ""
+    ],
+    "seguaci": [
+     "followers",
+     ""
+    ],
+    "guerra": [
+     "war",
+     ""
+    ],
+    "domande aperte": [
+     "open questions",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché Arrakis è importante?",
+     [
+      "Ci si trova la spezia",
+      "Ha il mare",
+      "È la capitale"
+     ],
+     0,
+     "La ricchezza dell'impero dipende dalla spezia."
+    ],
+    [
+     "Chi non crede nel destino di Paul?",
+     [
+      "Chani",
+      "Stilgar",
+      "Jessica"
+     ],
+     0,
+     "Chani ha dubbi sul percorso del messia."
+    ],
+    [
+     "«Se Paul ascoltasse Chani, forse la guerra non comincerebbe.» Che schema è?",
+     [
+      "Congiuntivo imperfetto + condizionale presente",
+      "Presente + futuro",
+      "Trapassato + condizionale passato"
+     ],
+     0,
+     "Ipotesi immaginata sul presente."
+    ]
+   ],
+   "tellKevin": "«Se dovessi vivere su Arrakis, resisteresti una settimana?» Rispondete con: «Se ci fosse l'aria condizionata, resisterei.»"
+  }
+ ],
+ "grammar": {
+  "id": "ipot-2",
+  "b2": "ipot-2",
+  "title": "«Se avessi più tempo, andrei in palestra»: il periodo ipotetico della possibilità",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Ieri «se» con l'indicativo per le ipotesi reali. Oggi l'ipotesi immaginata, che sulla realtà non c'è ancora o forse non ci sarà mai: congiuntivo imperfetto e condizionale. È una struttura da B2 piena, e un errore classico è «se avrei».",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Periodo ipotetico»",
+    "https://www.treccani.it/enciclopedia/periodo-ipotetico_(La-grammatica-italiana)/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Quando l'ipotesi è *possibile ma non certa*, nella protasi (la frase con «se») si usa il *congiuntivo imperfetto*; nell'apodosi (la frase principale) il *condizionale presente* o l'*imperativo* (Treccani). Esempio: «Se me lo domandassi tu, verrei a lavorare anche la domenica»."
+   ],
+   [
+    "Come è costruita la frase",
+    "*Se* + congiuntivo imperfetto, + condizionale presente. Con l'imperativo: «Se Paolo ti chiedesse qualcosa, digli che non ne sai nulla» (Treccani). Congiuntivo imperfetto di *essere*: fossi, fossi, fosse, fossimo, foste, fossero; di *avere*: avessi, avessi, avesse, avessimo, aveste, avessero."
+   ],
+   [
+    "Anche l'irrealtà nel presente",
+    "Per un'ipotesi impossibile riferita al presente la forma è la stessa: «Se fossi nei tuoi panni, mi licenzierei» (Treccani). Per il passato serve un altro schema (congiuntivo trapassato + condizionale passato): lo vedremo un'altra volta."
+   ],
+   [
+    "Nel parlato",
+    "Treccani segnala il «periodo ipotetico misto», con i tempi mescolati (per esempio indicativo nella protasi e condizionale nell'apodosi), comune nel parlato ma da evitare nello scritto. Per l'esame e per scrivere meglio, usa lo schema completo."
+   ]
+  ],
+  "forms": {
+   "cap": "Schema del periodo ipotetico (possibilità e irrealtà nel presente)",
+   "head": [
+    "Tipo",
+    "Protasi (se…)",
+    "Apodosi",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "possibilità",
+     "congiuntivo imperfetto",
+     "condizionale presente",
+     "Se studiassi, supereresti l'esame."
+    ],
+    [
+     "possibilità",
+     "congiuntivo imperfetto",
+     "imperativo",
+     "Se Kevin ti chiedesse le chiavi, digli di aspettare."
+    ],
+    [
+     "irrealtà (presente)",
+     "congiuntivo imperfetto",
+     "condizionale presente",
+     "Se fossi nei tuoi panni, mi licenzierei."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Se avrei più tempo, andrei in palestra.",
+    "Se avessi più tempo, andrei in palestra.",
+    "Nella protasi serve il congiuntivo imperfetto, non il condizionale."
+   ],
+   [
+    "Se ho più tempo, andrei in palestra.",
+    "Se avessi più tempo, andrei in palestra.",
+    "Indicativo + condizionale è un «misto»: Treccani lo considera parlato, da evitare nello scritto."
+   ],
+   [
+    "Se fossi in te, andrò a parlare con il capo.",
+    "Se fossi in te, andrei a parlare con il capo.",
+    "Dopo la protasi al congiuntivo imperfetto l'apodosi vuole il condizionale (o l'imperativo)."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Sogni e desideri",
+    "gloss": "se + congiuntivo imperfetto, condizionale",
+    "ex": [
+     [
+      "[[Se avessi più tempo, andrei in palestra ogni mattina|ipot-2]].",
+      "If I had more time, I would go to the gym every morning."
+     ],
+     [
+      "[[Se vincessi alla lotteria, comprerei un appartamento a Torino|ipot-2]].",
+      "If I won the lottery, I'd buy a flat in Turin."
+     ]
+    ]
+   },
+   {
+    "h": "Lavoro",
+    "gloss": "ipotesi sul tuo futuro",
+    "ex": [
+     [
+      "Se il capo fosse più gentile, lavorerei con più piacere.",
+      "If the boss were nicer, I'd work with more pleasure."
+     ],
+     [
+      "Se cambiassi lavoro, cercherei un'agenzia creativa.",
+      "If I changed job, I'd look for a creative agency."
+     ]
+    ]
+   },
+   {
+    "h": "Con Kevin",
+    "gloss": "ipotesi e consigli",
+    "ex": [
+     [
+      "Se Kevin si svegliasse presto, andremmo al mercatino di Natale.",
+      "If Kevin woke up early, we'd go to the Christmas market."
+     ],
+     [
+      "Se Kevin ti chiedesse dove sono le chiavi, digli che sono sul tavolo.",
+      "If Kevin asked where the keys are, tell him they're on the table."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Se ___ (avere, io) più tempo, andrei in palestra ogni mattina.",
+    "ans": [
+     "avessi"
+    ],
+    "label": "Completa",
+    "why": "Protasi: congiuntivo imperfetto di avere."
+   },
+   {
+    "type": "coniuga",
+    "q": "Se Kevin ___ (svegliarsi) presto, andremmo insieme al mercatino di Natale.",
+    "ans": [
+     "si svegliasse"
+    ],
+    "label": "Completa",
+    "why": "Congiuntivo imperfetto, terza persona: si svegliasse."
+   },
+   {
+    "type": "coniuga",
+    "q": "Se cambiassi lavoro, ___ (cercare, io) un'agenzia più creativa.",
+    "ans": [
+     "cercherei"
+    ],
+    "label": "Completa",
+    "why": "Apodosi: condizionale presente."
+   },
+   {
+    "type": "scegli",
+    "q": "«Se il mio capo ___ più gentile, lavorerei con più piacere.»",
+    "opts": [
+     "è",
+     "fosse",
+     "sarebbe"
+    ],
+    "correct": 1,
+    "why": "Protasi con ipotesi immaginata: congiuntivo imperfetto."
+   },
+   {
+    "type": "trasforma",
+    "q": "Esprimi un'ipotesi immaginata: Non ho tempo, quindi non vado alla mostra.",
+    "ans": [
+     "Se avessi tempo, andrei alla mostra.",
+     "Se avessi tempo andrei alla mostra.",
+     "Andrei alla mostra se avessi tempo.",
+     "Se avessi il tempo, andrei alla mostra."
+    ],
+    "why": "Se + congiuntivo imperfetto, condizionale presente."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con «se»: Tu sei nei miei panni. Cambi lavoro.",
+    "ans": [
+     "Se tu fossi nei miei panni, cambieresti lavoro.",
+     "Se fossi nei miei panni, cambieresti lavoro.",
+     "Se tu fossi nei miei panni cambieresti lavoro.",
+     "Se fossi nei miei panni cambieresti lavoro.",
+     "Cambieresti lavoro se fossi nei miei panni."
+    ],
+    "why": "Se + fossi, condizionale presente (come l'esempio di Treccani)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Costruisci con «se» e l'imperativo: Kevin ti chiede dove sono le chiavi. Digli che sono sul tavolo.",
+    "ans": [
+     "Se Kevin ti chiedesse dove sono le chiavi, digli che sono sul tavolo.",
+     "Se Kevin ti chiedesse dove sono le chiavi digli che sono sul tavolo.",
+     "Digli che sono sul tavolo se Kevin ti chiedesse dove sono le chiavi."
+    ],
+    "why": "Se + congiuntivo imperfetto, imperativo."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi con «se + congiuntivo imperfetto + condizionale»: una sul tuo lavoro, una su Kevin.",
+    "why": ""
+   }
+  ],
+  "week": [
+   [
+    "ipot-1",
+    "Ieri, giovedì",
+    "«Se piove, resto a letto»: il periodo ipotetico della realtà",
+    "Se + indicativo."
+   ],
+   [
+    "cong-opinione",
+    "Mercoledì",
+    "«Penso che sia…»: il congiuntivo dopo i verbi di opinione",
+    "Opinione e supposizione."
+   ],
+   [
+    "il-cui",
+    "Martedì",
+    "«La ragazza il cui cane…»: il cui",
+    "Possesso nelle relative."
+   ]
+  ],
+  "next": [
+   "Il periodo ipotetico dell'irrealtà nel passato",
+   "Se l'avessi saputo, sarei venuta: congiuntivo trapassato e condizionale passato."
+  ],
+  "build": {
+   "prompt": "Se avessi tempo, andrei in palestra.",
+   "words": [
+    "Se",
+    "avessi",
+    "tempo",
+    "andrei",
+    "in",
+    "palestra"
+   ],
+   "shuffle": [
+    3,
+    0,
+    5,
+    1,
+    4,
+    2
+   ],
+   "hint": "Se + congiuntivo imperfetto, condizionale."
+  }
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Quale funzione elimineresti da un'app?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "[[Se togliessero lo scorrimento infinito, dormirei di più|ipot-2]].",
+      "If they removed infinite scroll, I'd sleep more."
+     ],
+     [
+      "Penso che l'autoplay sia la cosa peggiore.",
+      "I think autoplay is the worst thing."
+     ],
+     [
+      "[[Se potessi cancellare un'app, cancellerei questa|ipot-2]].",
+      "If I could delete an app, I'd delete this one."
+     ]
+    ],
+    "followups": [
+     "Quanto tempo passi sul telefono?",
+     "Quale app ti ruba più minuti?",
+     "Chi guarda più video?"
+    ]
+   },
+   {
+    "q": "Quale film italiano manderesti agli Oscar?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "[[Se fossi nella giuria, sceglierei un film più leggero|ipot-2]].",
+      "If I were on the jury, I'd pick a lighter film."
+     ],
+     [
+      "Credo che l'horror italiano sia sottovalutato.",
+      "I think Italian horror is underrated."
+     ],
+     [
+      "Se vediamo un horror, dormi da solo stanotte?",
+      "If we watch a horror film, will you sleep alone tonight?"
+     ]
+    ],
+    "followups": [
+     "Hai paura dei film horror?",
+     "Qual è l'ultimo film italiano che hai visto?",
+     "Chi urla di più?"
+    ]
+   },
+   {
+    "q": "Resisteresti su Arrakis?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "[[Se vivessi su Arrakis, non uscirei mai senza acqua|ipot-2]].",
+      "If I lived on Arrakis, I'd never go out without water."
+     ],
+     [
+      "Penso che Paul abbia fatto una scelta sbagliata.",
+      "I think Paul made the wrong choice."
+     ],
+     [
+      "[[Se ci fosse un verme gigante, scapperei subito|ipot-2]].",
+      "If there were a giant worm, I'd run away at once."
+     ]
+    ],
+    "followups": [
+     "Quale personaggio sei?",
+     "Hai già visto i primi due film?",
+     "Chi si addormenta per primo?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "[[Se Kevin si alzasse prima delle undici, chiamerei il giornale|ipot-2]].",
+    "If Kevin got up before eleven, I'd call the newspaper."
+   ],
+   [
+    "[[Se il piumone potesse parlare, sarebbe geloso di me|ipot-2]].",
+    "If the duvet could talk, it would be jealous of me."
+   ],
+   [
+    "Penso che Kevin sia nato sotto le coperte.",
+    "I think Kevin was born under the covers."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Se avessi più tempo, andrei in palestra.",
+   "Se il capo fosse più gentile, lavorerei meglio.",
+   "Se Kevin ti chiedesse le chiavi, digli di aspettare.",
+   "Penso che TikTok sia fatto apposta per non smettere.",
+   "Boh, ci penso io."
+  ],
+  "questions": [
+   [
+    "Cosa faresti se avessi una settimana libera?",
+    "se + congiuntivo imperfetto, condizionale"
+   ],
+   [
+    "Se potessi cambiare una cosa del tuo lavoro, cosa cambieresti?",
+    "se + congiuntivo imperfetto, penso che"
+   ],
+   [
+    "Quale funzione di un'app elimineresti e perché?",
+    "se potessi, credo che"
+   ],
+   [
+    "Che cosa speri per Natale?",
+    "spero che, di + infinito"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In palestra",
+   "Chiedi a qualcuno un consiglio su un esercizio.",
+   [
+    "Scusa, se facessi così, la posizione sarebbe giusta?",
+    "Penso di sbagliare qualcosa.",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Al bar",
+   "Chiedi cosa consiglia il barista.",
+   [
+    "Se dovesse scegliere un solo dolce, quale prenderebbe?",
+    "Penso che questo sia perfetto.",
+    "Grazie, buona giornata!"
+   ]
+  ],
+  [
+   "In libreria",
+   "Chiedi un consiglio su un libro.",
+   [
+    "Se le piacesse un libro come questo, cosa mi consiglierebbe?",
+    "Credo che sia perfetto per un regalo.",
+    "Lo prendo, grazie!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Fai una domanda al venditore.",
+   [
+    "Se comprassi due cose, faresti uno sconto?",
+    "Credo che la taglia sia giusta: me la confermi?",
+    "Mi mandi una foto con luce naturale?"
+   ]
+  ],
+  [
+   "Al mercatino di Natale",
+   "Chiedi un consiglio a un'espositrice.",
+   [
+    "Se prendessi due sciarpe, mi farebbe un prezzo?",
+    "Penso che questa sia perfetta per mia mamma.",
+    "Fate anche pacchetti regalo?"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Ieri Giulia ___ da sola al cinema.",
+    [
+     "è andato",
+     "è andata",
+     "ha andata"
+    ],
+    1,
+    "Il soggetto è femminile e «andare» vuole essere: andata.",
+    "andato-andata"
+   ],
+   [
+    "Sabato vado ___ Torino centro, poi ___ mercatino di Natale.",
+    [
+     "a … al",
+     "in … nel",
+     "in … al"
+    ],
+    2,
+    "«In centro» e «al mercatino».",
+    "a-in-luoghi"
+   ],
+   [
+    "Se ___ più tempo, andrei in palestra ogni mattina.",
+    [
+     "avrei",
+     "ho",
+     "avessi"
+    ],
+    2,
+    "Nel periodo ipotetico della possibilità la protasi ha il congiuntivo imperfetto (Treccani).",
+    "se-condizionale"
+   ],
+   [
+    "Penso che il capo ___ troppo nervoso, ma se ___ più calmo, lavorerei meglio.",
+    [
+     "è … sarebbe",
+     "sia … fosse",
+     "sia … sarebbe"
+    ],
+    1,
+    "Penso che + congiuntivo; se + congiuntivo imperfetto nella protasi, poi condizionale.",
+    "congiuntivo-evitato"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "If I had more time, I would go to the gym",
+   "Se avessi più tempo, andrei in palestra."
+  ],
+  [
+   "Infinite scroll",
+   "Lo scorrimento infinito."
+  ],
+  [
+   "To file an appeal",
+   "Fare ricorso."
+  ],
+  [
+   "To be in competition (at a festival)",
+   "Essere in concorso."
+  ],
+  [
+   "An insider (in an industry)",
+   "Un addetto ai lavori."
+  ],
+  [
+   "If I were in your shoes",
+   "Se fossi nei tuoi panni."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ],
+ "meta": "Fonti: Il Post (16 e 17 dicembre; riscritti con parole mie, il testo integrale non era disponibile). Grammatica (periodo ipotetico della possibilità) verificata su Treccani, La grammatica italiana, «Periodo ipotetico»; Crusca e Reddit non raggiungibili o non utili. Nessun export dell'app (data/latest.json assente): niente correzioni e nessun dato personale nuovo; storia e «imparato» ripresi dal pacchetto precedente."
+}
