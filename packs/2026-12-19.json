@@ -1,0 +1,1219 @@
+{
+ "version": 2,
+ "date": "2026-12-19",
+ "dateLabel": "Sabato 19 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi i regali incartati male, il flop che è diventato cult e i fumetti dell'anno. In più «Se l'avessi saputo, sarei venuta»: il periodo ipotetico dell'irrealtà nel passato, la grammatica dei rimpianti.",
+  "notes": [
+   [
+    "Com'è andato il tuo venerdì? Cosa ti aspetta oggi, sabato?",
+    "diario"
+   ],
+   [
+    "Se Kevin si fosse svegliato presto, cosa avreste fatto?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "«Se» + condizionale, andata/andato, «a» o «in». 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Regali, Hook e fumetti con Kevin",
+   "desc": "Prompt e prese in giro con i rimpianti: «Se avessi…, sarei…».",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato il tuo venerdì? Cosa ti aspetta oggi, sabato?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "In difesa dei regali incartati male",
+   "desc": "Perché un pacco storto può piacere di più.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "food"
+  },
+  {
+   "id": "gr",
+   "title": "«Se l'avessi saputo, sarei venuta»",
+   "desc": "Il periodo ipotetico dell'irrealtà nel passato.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona in fila: «Qual è il miglior regalo che ha ricevuto?»",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Il film di cui Spielberg parla meno volentieri",
+   "desc": "Hook, da flop a cult.",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "I fumetti più interessanti del 2026",
+   "desc": "Dieci titoli tra arte e idee regalo.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "art"
+  }
+ ],
+ "articles": [
+  {
+   "title": "In difesa dei regali incartati male",
+   "img": "food",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Un pacco sgangherato può piacere più di uno perfetto: lo dice la psicologia.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/18/regali-incartati-male/",
+   "why": "Natale, relazioni e psicologia: utile e divertente, e perfetta per prendere in giro Kevin.",
+   "paragraphs": [
+    "Chi non sa fare i pacchetti regalo può stare tranquillo: secondo uno studio americano del 2019, un regalo incartato male può piacere *di più* di uno incartato alla perfezione. La spiegazione sta nelle {aspettative|0}: una carta impeccabile fa pensare a qualcosa di straordinario e il contenuto rischia di {deludere|1}; una confezione {sgualcita|2}, invece, abbassa le attese e il regalo riesce a superarle.",
+    "I ricercatori lo hanno verificato con due esperimenti. Nel primo, a un gruppo di studenti è stata data una tazza: chi l'aveva ricevuta in un pacco {trascurato|3} l'ha giudicata più bella, qualunque logo avesse sopra. Nel secondo, alcune persone dovevano immaginare delle cuffie dentro una scatola ordinata oppure dentro una messa insieme alla meno peggio: nel secondo caso il giudizio era migliore.",
+    "Però c'è un limite: la cura conta ancora, soprattutto con persone che non conosci bene o in situazioni formali. Tra amici stretti un pacco storto può far ridere; davanti al capo o a una suocera è meglio un bel fiocco. Studi degli anni Novanta, inoltre, mostrano che la carta regalo è ciò che trasforma un oggetto in un *regalo* e risveglia i ricordi felici delle feste passate.",
+    "Esiste anche l'eccesso opposto. Una ricerca del 2024 ha visto che chi regala considera un segno di attenzione la confezione a più strati, mentre chi riceve la vive spesso come {ostentazione|4}, oltre che come uno {spreco|5} di carta. Morale: conta il contenuto, e un po' di disordine non rovina il Natale."
+   ],
+   "words": [
+    [
+     "le aspettative",
+     "expectations",
+     "Una carta perfetta alza le aspettative."
+    ],
+    [
+     "deludere",
+     "to disappoint",
+     "Il regalo rischia di deludere."
+    ],
+    [
+     "sgualcito",
+     "crumpled",
+     "Una carta sgualcita abbassa le attese."
+    ],
+    [
+     "trascurato",
+     "careless, sloppy",
+     "Un pacco trascurato."
+    ],
+    [
+     "l'ostentazione",
+     "showing off",
+     "Per chi riceve è ostentazione."
+    ],
+    [
+     "lo spreco",
+     "waste",
+     "Troppa carta è uno spreco."
+    ]
+   ],
+   "gloss": {
+    "studio": [
+     "study",
+     ""
+    ],
+    "incartato": [
+     "wrapped",
+     ""
+    ],
+    "alla perfezione": [
+     "perfectly",
+     ""
+    ],
+    "la spiegazione": [
+     "the explanation",
+     ""
+    ],
+    "impeccabile": [
+     "flawless",
+     ""
+    ],
+    "straordinario": [
+     "extraordinary",
+     ""
+    ],
+    "contenuto": [
+     "contents",
+     ""
+    ],
+    "abbassa": [
+     "lowers",
+     ""
+    ],
+    "attese": [
+     "expectations",
+     ""
+    ],
+    "superarle": [
+     "to exceed them",
+     ""
+    ],
+    "ricercatori": [
+     "researchers",
+     ""
+    ],
+    "verificato": [
+     "tested, checked",
+     ""
+    ],
+    "esperimenti": [
+     "experiments",
+     ""
+    ],
+    "tazza": [
+     "mug",
+     ""
+    ],
+    "giudicata": [
+     "judged",
+     ""
+    ],
+    "cuffie": [
+     "headphones",
+     ""
+    ],
+    "scatola": [
+     "box",
+     ""
+    ],
+    "alla meno peggio": [
+     "any old way",
+     ""
+    ],
+    "giudizio": [
+     "judgement",
+     ""
+    ],
+    "limite": [
+     "limit",
+     ""
+    ],
+    "la cura": [
+     "care, attention",
+     ""
+    ],
+    "stretti": [
+     "close",
+     ""
+    ],
+    "storto": [
+     "crooked",
+     ""
+    ],
+    "suocera": [
+     "mother-in-law",
+     ""
+    ],
+    "fiocco": [
+     "bow",
+     ""
+    ],
+    "risveglia": [
+     "awakens",
+     ""
+    ],
+    "ricordi": [
+     "memories",
+     ""
+    ],
+    "eccesso": [
+     "excess",
+     ""
+    ],
+    "a più strati": [
+     "multi-layered",
+     ""
+    ],
+    "segno di attenzione": [
+     "sign of thoughtfulness",
+     ""
+    ],
+    "confezione": [
+     "packaging",
+     ""
+    ],
+    "la vive": [
+     "experiences it",
+     ""
+    ],
+    "carta": [
+     "paper",
+     ""
+    ],
+    "rovina": [
+     "ruins",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché un regalo incartato male può piacere di più?",
+     [
+      "Abbassa le aspettative",
+      "Costa meno",
+      "Il contenuto è sempre migliore"
+     ],
+     0,
+     "Una confezione trascurata fa aspettare poco, e il regalo supera le attese."
+    ],
+    [
+     "Con chi funziona meglio il pacco storto?",
+     [
+      "Con il capo",
+      "Con gli amici stretti",
+      "Con una persona appena conosciuta"
+     ],
+     1,
+     "Nelle situazioni formali o con persone distanti si preferisce un pacco curato."
+    ],
+    [
+     "«Se l'avessi incartato meglio, avrebbe fatto più effetto.» Perché «avessi incartato» e «avrebbe fatto»?",
+     [
+      "Irrealtà nel passato: congiuntivo trapassato + condizionale passato",
+      "Possibilità: congiuntivo imperfetto + condizionale presente",
+      "Realtà: indicativo + indicativo"
+     ],
+     0,
+     "L'ipotesi riguarda il passato e non si è realizzata: è il periodo ipotetico di oggi."
+    ]
+   ],
+   "tellKevin": "«Qual è il regalo peggio incartato che hai ricevuto?» Poi: «Se tu avessi incartato il mio regalo, l'avresti messo in un sacchetto del supermercato.»"
+  },
+  {
+   "title": "Il film di cui Spielberg parla meno volentieri",
+   "img": "cinema",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "«Hook – Capitan Uncino» fu stroncato dalla critica, ma con gli anni è diventato un cult.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/18/hook-capitan-uncino-spielberg/",
+   "why": "Cinema e culto: un film «sbagliato» che poi è stato rivalutato.",
+   "paragraphs": [
+    "Nel 1989 Steven Spielberg accettò di dirigere *Hook – Capitan Uncino*, anche se non era convinto della {sceneggiatura|0}. Voleva fare da anni un film su Peter Pan: nel 1983 un progetto con la Disney, pensato per Michael Jackson, era {saltato|1}, e il film era poi passato alla TriStar.",
+    "Il cast era enorme: Robin Williams nei panni di un Peter Pan adulto, stanco e dimentico della propria infanzia, Dustin Hoffman come Uncino e Julia Roberts come Campanellino. Le scenografie furono costruite a mano, con tempi lunghi e costi alti: il film arrivò a circa 70 milioni di dollari, più del previsto.",
+    "Uscito nel dicembre 1991, *Hook* incassò più di 300 milioni, ma la critica lo {stroncò|2}. Per anni Spielberg ne ha parlato {malvolentieri|3}, anche se ha ammesso che ai suoi figli piaceva molto.",
+    "Col tempo, però, il film è stato {rivalutato|4}: oggi è considerato un {cult|5} per il cast, per la colonna sonora di John Williams e per i temi della perdita dell'infanzia e delle responsabilità dell'età adulta. Due anni dopo Spielberg girò *Jurassic Park*, con un'idea di effetti speciali opposta a quella artigianale di *Hook*."
+   ],
+   "words": [
+    [
+     "la sceneggiatura",
+     "screenplay",
+     "La sceneggiatura era debole."
+    ],
+    [
+     "saltare",
+     "to fall through",
+     "Il progetto è saltato."
+    ],
+    [
+     "stroncare",
+     "to slam (a work)",
+     "La critica lo ha stroncato."
+    ],
+    [
+     "malvolentieri",
+     "reluctantly",
+     "Ne parla malvolentieri."
+    ],
+    [
+     "rivalutare",
+     "to reassess",
+     "Il film è stato rivalutato."
+    ],
+    [
+     "il cult",
+     "cult classic",
+     "Oggi è un cult."
+    ]
+   ],
+   "gloss": {
+    "accettò": [
+     "accepted",
+     ""
+    ],
+    "dirigere": [
+     "to direct",
+     ""
+    ],
+    "convinto": [
+     "convinced",
+     ""
+    ],
+    "da anni": [
+     "for years",
+     ""
+    ],
+    "progetto": [
+     "project",
+     ""
+    ],
+    "pensato per": [
+     "conceived for",
+     ""
+    ],
+    "passato": [
+     "moved on",
+     ""
+    ],
+    "nei panni di": [
+     "in the role of",
+     ""
+    ],
+    "dimentico": [
+     "forgetful",
+     ""
+    ],
+    "infanzia": [
+     "childhood",
+     ""
+    ],
+    "scenografie": [
+     "sets",
+     ""
+    ],
+    "costruite a mano": [
+     "handmade",
+     ""
+    ],
+    "tempi lunghi": [
+     "long schedule",
+     ""
+    ],
+    "costi": [
+     "costs",
+     ""
+    ],
+    "previsto": [
+     "expected",
+     ""
+    ],
+    "uscito": [
+     "released",
+     ""
+    ],
+    "incassò": [
+     "grossed",
+     ""
+    ],
+    "critica": [
+     "critics",
+     ""
+    ],
+    "ammesso": [
+     "admitted",
+     ""
+    ],
+    "figli": [
+     "children",
+     ""
+    ],
+    "col tempo": [
+     "over time",
+     ""
+    ],
+    "colonna sonora": [
+     "soundtrack",
+     ""
+    ],
+    "perdita": [
+     "loss",
+     ""
+    ],
+    "responsabilità": [
+     "responsibilities",
+     ""
+    ],
+    "età adulta": [
+     "adulthood",
+     ""
+    ],
+    "girò": [
+     "shot (a film)",
+     ""
+    ],
+    "effetti speciali": [
+     "special effects",
+     ""
+    ],
+    "artigianale": [
+     "handcrafted",
+     ""
+    ],
+    "opposta": [
+     "opposite",
+     ""
+    ],
+    "campanellino": [
+     "Tinker Bell",
+     ""
+    ]
+   }
+  },
+  {
+   "title": "I fumetti più interessanti del 2026",
+   "img": "art",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "Una selezione di graphic novel e fumetti d'autore usciti in Italia quest'anno.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/18/fumetti-2026/",
+   "why": "Arte, cultura e idee per un regalo o per il fine settimana.",
+   "paragraphs": [
+    "Come ogni dicembre, i giornali pubblicano le liste dei migliori libri e dischi dell'anno. Il Post fa lo stesso con i fumetti del 2026: non una classifica, ma una {selezione|0} dei titoli che ricorrono di più nelle liste di fine anno e dei vincitori dei festival.",
+    "Tra i premiati c'è *Domenica* di Olivier Schrauwen (Coconino), che ha vinto lo Yellow Kid a Lucca Comics & Games: segue una domenica autunnale di un grafico {sfinito|1} dal lavoro, che non riesce più a godersi il tempo libero. È quasi {privo|2} di dialoghi, perché a parlare sono i pensieri del protagonista.",
+    "Molto originale è *Nanbanjin* di Taiyo Matsumoto e Cyril Pedrosa (J-Pop): un autore giapponese e uno francese raccontano l'arrivo di un marinaio portoghese su un'isola del Giappone. Le due parti si leggono in direzioni opposte e si incontrano in una doppia pagina al centro del libro.",
+    "Per chi cerca qualcosa di intimo c'è *Charity & Sylvia* di Tillie Walden (Bao), la storia vera di due donne che nel Vermont dell'Ottocento vissero insieme per 44 anni, gestendo una sartoria e affrontando i {pregiudizi|3} dell'epoca. Più sperimentale è *Drome* di Jesse Lonergan (Tunué), vincitore dell'Eisner Award, che reinventa un mito della creazione quasi senza parole. Tra gli {esordi|4}, *Squame* di Eugenia Erba (Eris) racconta un gruppo di amici queer di periferia che ascoltano punk e si sostengono come una famiglia: lo stile ricorda *Love and Rockets*."
+   ],
+   "words": [
+    [
+     "la selezione",
+     "selection",
+     "Una selezione dei titoli migliori."
+    ],
+    [
+     "sfinito",
+     "exhausted",
+     "Un grafico sfinito dal lavoro."
+    ],
+    [
+     "privo di",
+     "lacking, without",
+     "Un fumetto privo di dialoghi."
+    ],
+    [
+     "il pregiudizio",
+     "prejudice",
+     "Affrontano i pregiudizi."
+    ],
+    [
+     "l'esordio",
+     "debut",
+     "Un esordio molto atteso."
+    ]
+   ],
+   "gloss": {
+    "dicembre": [
+     "December",
+     ""
+    ],
+    "classifica": [
+     "ranking",
+     ""
+    ],
+    "ricorrono": [
+     "recur",
+     ""
+    ],
+    "premiati": [
+     "winners",
+     ""
+    ],
+    "vincitori": [
+     "winners",
+     ""
+    ],
+    "autunnale": [
+     "autumnal",
+     ""
+    ],
+    "grafico": [
+     "graphic designer",
+     ""
+    ],
+    "godersi": [
+     "to enjoy",
+     ""
+    ],
+    "tempo libero": [
+     "free time",
+     ""
+    ],
+    "protagonista": [
+     "protagonist",
+     ""
+    ],
+    "originale": [
+     "original",
+     ""
+    ],
+    "marinaio": [
+     "sailor",
+     ""
+    ],
+    "isola": [
+     "island",
+     ""
+    ],
+    "direzioni opposte": [
+     "opposite directions",
+     ""
+    ],
+    "si incontrano": [
+     "meet",
+     ""
+    ],
+    "doppia pagina": [
+     "double-page spread",
+     ""
+    ],
+    "intimo": [
+     "intimate",
+     ""
+    ],
+    "storia vera": [
+     "true story",
+     ""
+    ],
+    "Ottocento": [
+     "nineteenth century",
+     ""
+    ],
+    "sartoria": [
+     "tailor's shop",
+     ""
+    ],
+    "gestendo": [
+     "running",
+     ""
+    ],
+    "epoca": [
+     "era",
+     ""
+    ],
+    "sperimentale": [
+     "experimental",
+     ""
+    ],
+    "mito della creazione": [
+     "creation myth",
+     ""
+    ],
+    "quasi senza parole": [
+     "almost wordless",
+     ""
+    ],
+    "periferia": [
+     "suburbs",
+     ""
+    ],
+    "si sostengono": [
+     "support each other",
+     ""
+    ],
+    "ricorda": [
+     "recalls",
+     ""
+    ],
+    "fumetti": [
+     "comics",
+     ""
+    ],
+    "festival": [
+     "festival",
+     ""
+    ]
+   }
+  }
+ ],
+ "grammar": {
+  "id": "ipot-3",
+  "b2": "ipot-3",
+  "title": "«Se l'avessi saputo, sarei venuta»: il periodo ipotetico dell'irrealtà nel passato",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Ieri l'ipotesi immaginata nel presente. Oggi l'ipotesi che non si è realizzata nel passato, la struttura del rimpianto: congiuntivo trapassato e condizionale passato. È la forma più difficile del periodo ipotetico, ed è quella che fa sembrare davvero «da B2».",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Periodo ipotetico»",
+    "https://www.treccani.it/enciclopedia/periodo-ipotetico_(La-grammatica-italiana)/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Quando l'ipotesi riguarda il *passato* e non si è realizzata, la protasi (la frase con «se») ha il *congiuntivo trapassato* e l'apodosi (la frase principale) il *condizionale passato* (Treccani). Esempio di Treccani: «Se fossi stato nei tuoi panni, mi sarei licenziato»."
+   ],
+   [
+    "Come è costruita la frase",
+    "*Se* + congiuntivo trapassato (avessi / fossi + participio passato), + condizionale passato (avrei / sarei + participio passato). Con «essere» il participio concorda con il soggetto: «Se fossi andata alla festa, mi sarei divertita»; con «avere» no."
+   ],
+   [
+    "Quando non si usa",
+    "Non si usa per fatti reali (là va l'indicativo: «Se piove, resto a letto») né per ipotesi sul presente o sul futuro (là va il congiuntivo imperfetto, come ieri). Qui l'ipotesi è chiusa: è ormai tardi per cambiarla."
+   ],
+   [
+    "Nel parlato",
+    "Treccani segnala che nella lingua parlata è molto comune l'imperfetto indicativo al posto delle due forme: «Se me lo dicevi per tempo, venivo anch'io alla tua festa». È anche frequente il periodo ipotetico misto («Se ce lo avessero detto prima, non venivamo»; «Se lo sapevamo, non saremmo venuti»). Treccani lo sconsiglia nello scritto: per l'esame e per scrivere usa lo schema completo."
+   ]
+  ],
+  "forms": {
+   "cap": "Schema del periodo ipotetico dell'irrealtà nel passato",
+   "head": [
+    "",
+    "Protasi (se…)",
+    "Apodosi",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "scritto, formale",
+     "congiuntivo trapassato",
+     "condizionale passato",
+     "Se avessi saputo del traffico, sarei partita prima."
+    ],
+    [
+     "con essere",
+     "fossi + participio (concorda)",
+     "sarei + participio (concorda)",
+     "Se fossi arrivata prima, mi sarei seduta in prima fila."
+    ],
+    [
+     "parlato",
+     "imperfetto indicativo",
+     "imperfetto indicativo",
+     "Se me lo dicevi, venivo con te."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Se avrei saputo, sarei venuta.",
+    "Se avessi saputo, sarei venuta.",
+    "Nella protasi serve il congiuntivo trapassato, non il condizionale."
+   ],
+   [
+    "Se avessi saputo, venirei.",
+    "Se avessi saputo, sarei venuta.",
+    "Per il passato l'apodosi vuole il condizionale *passato*."
+   ],
+   [
+    "Se fossi andato alla festa, mi sarei divertita. (parlando di sé al femminile)",
+    "Se fossi andata alla festa, mi sarei divertita.",
+    "Con «essere» il participio concorda con il soggetto."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Rimpianti",
+    "gloss": "se + congiuntivo trapassato, condizionale passato",
+    "ex": [
+     [
+      "[[Se avessi dormito di più, oggi sarei meno stanca|ipot-3]].",
+      "If I had slept more, I'd be less tired today."
+     ],
+     [
+      "[[Se fossi uscita prima, non avrei perso il tram|ipot-3]].",
+      "If I had left earlier, I wouldn't have missed the tram."
+     ]
+    ]
+   },
+   {
+    "h": "Lavoro",
+    "gloss": "ipotesi chiuse",
+    "ex": [
+     [
+      "Se avessi risposto subito al capo, la riunione sarebbe finita prima.",
+      "If I'd answered the boss right away, the meeting would have ended sooner."
+     ],
+     [
+      "Se avessi saputo dell'agenzia, avrei mandato il portfolio.",
+      "If I'd known about the agency, I'd have sent my portfolio."
+     ]
+    ]
+   },
+   {
+    "h": "Con Kevin",
+    "gloss": "prese in giro",
+    "ex": [
+     [
+      "Se Kevin si fosse alzato alle nove, avremmo fatto il brunch.",
+      "If Kevin had got up at nine, we'd have had brunch."
+     ],
+     [
+      "Se l'avessi svegliato, mi avrebbe tirato un cuscino.",
+      "If I'd woken him up, he'd have thrown a pillow at me."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Se ___ (sapere, io) che Kevin dormiva ancora, non l'avrei chiamato.",
+    "ans": [
+     "avessi saputo"
+    ],
+    "label": "Completa",
+    "why": "Protasi: congiuntivo trapassato (avessi + participio)."
+   },
+   {
+    "type": "coniuga",
+    "q": "Se Kevin ___ (svegliarsi) prima, saremmo arrivati al mercatino con più tempo.",
+    "ans": [
+     "si fosse svegliato"
+    ],
+    "label": "Completa",
+    "why": "Riflessivo: ausiliare essere, si fosse svegliato."
+   },
+   {
+    "type": "coniuga",
+    "q": "Se non avessi perso il tram, ___ (arrivare, io) puntuale.",
+    "ans": [
+     "sarei arrivata",
+     "sarei arrivato"
+    ],
+    "label": "Completa",
+    "why": "Condizionale passato di arrivare: sarei arrivata (concorda con il soggetto)."
+   },
+   {
+    "type": "scegli",
+    "q": "«Se ___ il cappotto su Vinted un'ora prima, l'avrei pagato meno.»",
+    "opts": [
+     "compravo",
+     "avessi comprato",
+     "avrei comprato"
+    ],
+    "correct": 1,
+    "why": "Protasi dell'irrealtà nel passato: congiuntivo trapassato."
+   },
+   {
+    "type": "trasforma",
+    "q": "Esprimi un rimpianto: Non ho studiato, quindi non ho passato l'esame.",
+    "ans": [
+     "Se avessi studiato, avrei passato l'esame.",
+     "Se avessi studiato avrei passato l'esame.",
+     "Avrei passato l'esame se avessi studiato.",
+     "Se avessi studiato, avrei superato l'esame.",
+     "Se avessi studiato avrei superato l'esame."
+    ],
+    "why": "Se + congiuntivo trapassato, condizionale passato."
+   },
+   {
+    "type": "trasforma",
+    "q": "Dal parlato allo scritto: Se me lo dicevi, venivo con te.",
+    "ans": [
+     "Se me lo avessi detto, sarei venuta con te.",
+     "Se me lo avessi detto, sarei venuto con te.",
+     "Se me l'avessi detto, sarei venuta con te.",
+     "Se me l'avessi detto, sarei venuto con te.",
+     "Se me lo avessi detto sarei venuta con te.",
+     "Se me l'avessi detto sarei venuta con te.",
+     "Se me lo avessi detto sarei venuto con te.",
+     "Se me l'avessi detto sarei venuto con te."
+    ],
+    "why": "Lo scritto vuole lo schema completo (Treccani): congiuntivo trapassato + condizionale passato."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con «se»: Kevin non ha messo la sveglia. Siamo arrivati tardi al brunch.",
+    "ans": [
+     "Se Kevin avesse messo la sveglia, non saremmo arrivati tardi al brunch.",
+     "Se Kevin avesse messo la sveglia non saremmo arrivati tardi al brunch.",
+     "Se Kevin avesse messo la sveglia, non saremmo arrivate tardi al brunch.",
+     "Non saremmo arrivati tardi al brunch se Kevin avesse messo la sveglia."
+    ],
+    "why": "Il fatto negativo diventa protasi affermativa; la conseguenza diventa negativa."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi di rimpianto con «se + congiuntivo trapassato + condizionale passato»: una sul lavoro, una su Kevin.",
+    "why": ""
+   }
+  ],
+  "week": [
+   [
+    "ipot-2",
+    "Ieri, venerdì",
+    "«Se avessi più tempo, andrei in palestra»: il periodo ipotetico della possibilità",
+    "Se + congiuntivo imperfetto."
+   ],
+   [
+    "ipot-1",
+    "Giovedì",
+    "«Se piove, resto a letto»: il periodo ipotetico della realtà",
+    "Se + indicativo."
+   ],
+   [
+    "cong-opinione",
+    "Mercoledì",
+    "«Penso che sia…»: il congiuntivo dopo i verbi di opinione",
+    "Opinione e supposizione."
+   ]
+  ],
+  "next": [
+   "Il periodo ipotetico misto",
+   "Se avessi studiato, ora sarei laureata: passato e presente nella stessa frase."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Qual è il regalo peggio incartato che hai ricevuto?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "[[Se avessi saputo che era un regalo, l'avrei aperto con più cura|ipot-3]].",
+      "If I'd known it was a gift, I'd have opened it more carefully."
+     ],
+     [
+      "Penso che un pacco storto abbia più fascino.",
+      "I think a crooked parcel has more charm."
+     ],
+     [
+      "[[Se tu l'avessi incartato, sarebbe finito in un sacchetto|ipot-3]].",
+      "If you'd wrapped it, it would have ended up in a bag."
+     ]
+    ],
+    "followups": [
+     "Chi incarta meglio, tu o Kevin?",
+     "Qual è il miglior regalo che hai fatto?",
+     "Quanta carta usi?"
+    ]
+   },
+   {
+    "q": "Quale film ti ha deluso e poi hai rivalutato?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "[[Se avessi dato una seconda possibilità a quel film, mi sarebbe piaciuto prima|ipot-3]].",
+      "If I'd given that film a second chance, I'd have liked it sooner."
+     ],
+     [
+      "Credo che Hook sia più bello di come lo ricordo.",
+      "I think Hook is better than I remember."
+     ],
+     [
+      "Se vediamo un film brutto, lo stronchiamo insieme?",
+      "If we watch a bad film, shall we slam it together?"
+     ]
+    ],
+    "followups": [
+     "Qual è il tuo cult?",
+     "Hai visto Hook da bambina?",
+     "Chi si addormenta per primo?"
+    ]
+   },
+   {
+    "q": "Quale fumetto regaleresti a Kevin?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "[[Se avessi scoperto prima i fumetti d'autore, ne avrei comprati di più|ipot-3]].",
+      "If I'd discovered art comics sooner, I'd have bought more."
+     ],
+     [
+      "Penso che «Domenica» sia perfetto per chi lavora troppo.",
+      "I think Domenica is perfect for people who work too much."
+     ],
+     [
+      "Ti regalo un fumetto senza dialoghi: così non puoi commentare.",
+      "I'll give you a wordless comic so you can't comment."
+     ]
+    ],
+    "followups": [
+     "Leggi fumetti?",
+     "Quale disegnatore ti piace?",
+     "Dove li compreresti a Torino?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "[[Se Kevin si fosse svegliato presto, sarebbe svenuto|ipot-3]].",
+    "If Kevin had woken up early, he'd have fainted."
+   ],
+   [
+    "[[Se il piumone avesse potuto parlare, avrebbe chiesto aiuto|ipot-3]].",
+    "If the duvet could have talked, it would have asked for help."
+   ],
+   [
+    "Penso che Kevin sia nato sotto le coperte.",
+    "I think Kevin was born under the covers."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Se avessi saputo, sarei venuta.",
+   "Se fossi uscita prima, non avrei perso il tram.",
+   "Se Kevin avesse messo la sveglia, saremmo arrivati in tempo.",
+   "Penso che un pacco storto sia più simpatico.",
+   "Boh, ci penso io."
+  ],
+  "questions": [
+   [
+    "Che cosa avresti fatto diversamente questa settimana?",
+    "se + congiuntivo trapassato, condizionale passato"
+   ],
+   [
+    "Se avessi potuto scegliere un regalo, quale avresti voluto?",
+    "se avessi, avrei"
+   ],
+   [
+    "Qual è un film che hai rivalutato col tempo?",
+    "penso che, rivalutare"
+   ],
+   [
+    "Che cosa speri per Natale?",
+    "spero che, di + infinito"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In libreria",
+   "Chiedi un consiglio su un fumetto.",
+   [
+    "Se dovesse scegliere un fumetto di quest'anno, quale sarebbe?",
+    "Penso che questo sia perfetto per un regalo.",
+    "Lo prendo, grazie!"
+   ]
+  ],
+  [
+   "Al mercatino di Natale",
+   "Chiedi come incartare un regalo.",
+   [
+    "Se prendessi questa sciarpa, me la incarterebbe?",
+    "Credo che la carta rossa sia più carina.",
+    "Grazie, buona giornata!"
+   ]
+  ],
+  [
+   "Al bar",
+   "Chiedi cosa consiglia il barista.",
+   [
+    "Se dovesse scegliere un solo dolce, quale prenderebbe?",
+    "Se l'avessi saputo, sarei venuta prima!",
+    "Grazie, buona giornata!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Fai una domanda al venditore.",
+   [
+    "Se comprassi due cose, faresti uno sconto?",
+    "Credo che la taglia sia giusta: me la confermi?",
+    "Mi mandi una foto con luce naturale?"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Marta e Giulia sono ___ al concerto ieri sera.",
+    [
+     "andate",
+     "andati",
+     "andata"
+    ],
+    0,
+    "Il soggetto è femminile plurale e «andare» vuole essere: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Domani vado ___ palestra e poi ___ Milano a trovare Elena.",
+    [
+     "in … a",
+     "a … in",
+     "alla … a"
+    ],
+    0,
+    "«In palestra» e «a» davanti al nome di una città.",
+    "a-in-luoghi"
+   ],
+   [
+    "Penso che il regalo ___ troppo costoso per lui.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «penso che» si usa il congiuntivo.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se ___ saputo del traffico, sarei partita prima.",
+    [
+     "avrei",
+     "avessi",
+     "ho"
+    ],
+    1,
+    "Nella protasi dell'irrealtà nel passato serve il congiuntivo trapassato: avessi saputo (Treccani).",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "If I had known, I would have come",
+   "Se l'avessi saputo, sarei venuta."
+  ],
+  [
+   "A badly wrapped gift",
+   "Un regalo incartato male."
+  ],
+  [
+   "To slam (a film)",
+   "Stroncare un film."
+  ],
+  [
+   "To reassess",
+   "Rivalutare."
+  ],
+  [
+   "To fall through (a plan)",
+   "Saltare (un progetto)."
+  ],
+  [
+   "Reluctantly",
+   "Malvolentieri."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   64
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   31
+  ]
+ ],
+ "meta": "Fonti: Il Post (18 dicembre; riscritti con parole mie, il testo integrale non era disponibile). Grammatica (periodo ipotetico dell'irrealtà nel passato) verificata su Treccani, La grammatica italiana, «Periodo ipotetico»; nessuna pagina Crusca o Reddit utile trovata. Nessun export dell'app (data/latest.json assente): niente correzioni e nessun dato personale nuovo; storia e «imparato» ripresi dal pacchetto precedente."
+}
