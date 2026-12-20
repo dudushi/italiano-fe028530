@@ -1,0 +1,1310 @@
+{
+ "version": 2,
+ "date": "2026-12-20",
+ "dateLabel": "Domenica 20 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi «Dune» nei guai in Cina, le banconote senza personaggi e il regista che ha reso d'autore i blockbuster. In più «Se avessi studiato, ora sarei laureata»: il periodo ipotetico misto, quando il passato cambia il presente.",
+  "notes": [
+   [
+    "Com'è andato il tuo sabato? Cosa ti aspetta oggi, domenica?",
+    "diario"
+   ],
+   [
+    "Se Kevin si fosse alzato presto, cosa avreste fatto oggi?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "«Se» + condizionale, andata/andato, «a» o «in». 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Dune, banconote e rimpianti con Kevin",
+   "desc": "Prompt e prese in giro con il misto: «Se avessi…, adesso…».",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato il tuo sabato? Cosa ti aspetta oggi, domenica?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "In Cina «Dune» ha problemi",
+   "desc": "Il Dalai Lama, i cinema e la censura.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "gr",
+   "title": "«Se avessi studiato, ora sarei laureata»",
+   "desc": "Il periodo ipotetico misto.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona in fila: «Qual è il suo film preferito di quest'anno?»",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Cosa mettiamo sulle banconote",
+   "desc": "Uccelli, fiumi e identità europea.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "art"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "I blockbuster d'autore di Villeneuve",
+   "desc": "Stile, colori e Arrival.",
+   "min": 8,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "In Cina il nuovo «Dune» ha problemi ancora prima di uscire",
+   "img": "cinema",
+   "meta": "Da Il Post, 3 minuti",
+   "min": 6,
+   "desc": "Una frase sul Dalai Lama e le anteprime cancellate: il cinema nel mezzo della politica.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/19/dune-cina/",
+   "why": "Cinema e notizia di cui si parla: ti serve per avere opinioni su un tema d'attualità.",
+   "paragraphs": [
+    "In Cina l'uscita di *Dune – Parte tre* rischia di partire male. Il distributore cinese ha dovuto {scusarsi|0} per alcune dichiarazioni della costumista Jacqueline West, che in qualche intervista aveva legato un costume di Paul Atreides, il personaggio di Timothée Chalamet, al Dalai Lama. Poco dopo sono state annullate, con pochissimo {preavviso|1}, la prima di Pechino, a cui doveva partecipare il regista Denis Villeneuve, e alcune anteprime in altre città.",
+    "L'annuncio è arrivato sabato dall'account ufficiale del film su Weibo, il social network più usato del paese, e parlava solo di «modifiche all'organizzazione degli eventi». Per ora non c'è nessun {rinvio|2} dell'uscita, prevista per il 31 dicembre, e né il governo né la censura né i cinema coinvolti hanno commentato.",
+    "Il tema è molto {delicato|3}. Il Dalai Lama, che ha 91 anni, è la massima autorità del buddhismo tibetano e vive in India dal 1959; per Pechino è un sostenitore dell'indipendenza del Tibet, e la questione della sua {successione|4} è sensibile. Il Global Times, vicino al Partito Comunista, ha parlato di «forze separatiste».",
+    "Per Hollywood la posta in gioco è alta: la Cina è uno dei mercati più importanti e i primi due film hanno incassato lì circa 40 e 53 milioni di dollari. Un cambio di piani sarebbe un problema per la produzione, Legendary Entertainment. Intanto negli Stati Uniti il film è uscito nello stesso weekend di *Avengers: Doomsday*, e il fine settimana è stato ribattezzato «Dunesday»."
+   ],
+   "words": [
+    [
+     "scusarsi",
+     "to apologise",
+     "Il distributore ha dovuto scusarsi."
+    ],
+    [
+     "il preavviso",
+     "notice",
+     "Annullate con pochissimo preavviso."
+    ],
+    [
+     "il rinvio",
+     "postponement",
+     "Non c'è nessun rinvio."
+    ],
+    [
+     "delicato",
+     "sensitive, delicate",
+     "Il tema è molto delicato."
+    ],
+    [
+     "la successione",
+     "succession",
+     "La successione del Dalai Lama."
+    ],
+    [
+     "la posta in gioco",
+     "what's at stake",
+     "La posta in gioco è alta."
+    ]
+   ],
+   "gloss": {
+    "rischia di": [
+     "risks (doing)",
+     ""
+    ],
+    "distributore": [
+     "distributor",
+     ""
+    ],
+    "costumista": [
+     "costume designer",
+     ""
+    ],
+    "dichiarazioni": [
+     "statements",
+     ""
+    ],
+    "legato": [
+     "linked",
+     ""
+    ],
+    "anteprime": [
+     "previews",
+     ""
+    ],
+    "annullate": [
+     "cancelled",
+     ""
+    ],
+    "prima": [
+     "premiere",
+     ""
+    ],
+    "regista": [
+     "director",
+     ""
+    ],
+    "annuncio": [
+     "announcement",
+     ""
+    ],
+    "account ufficiale": [
+     "official account",
+     ""
+    ],
+    "modifiche": [
+     "changes",
+     ""
+    ],
+    "organizzazione": [
+     "organisation",
+     ""
+    ],
+    "uscita": [
+     "release",
+     ""
+    ],
+    "prevista": [
+     "scheduled",
+     ""
+    ],
+    "censura": [
+     "censorship",
+     ""
+    ],
+    "coinvolti": [
+     "involved",
+     ""
+    ],
+    "commentato": [
+     "commented",
+     ""
+    ],
+    "massima autorità": [
+     "highest authority",
+     ""
+    ],
+    "buddhismo": [
+     "Buddhism",
+     ""
+    ],
+    "sostenitore": [
+     "supporter",
+     ""
+    ],
+    "indipendenza": [
+     "independence",
+     ""
+    ],
+    "sensibile": [
+     "sensitive",
+     ""
+    ],
+    "vicino a": [
+     "close to",
+     ""
+    ],
+    "forze separatiste": [
+     "separatist forces",
+     ""
+    ],
+    "mercato": [
+     "market",
+     ""
+    ],
+    "incassato": [
+     "earned (box office)",
+     ""
+    ],
+    "produzione": [
+     "production company",
+     ""
+    ],
+    "ribattezzato": [
+     "renamed",
+     ""
+    ],
+    "fine settimana": [
+     "weekend",
+     ""
+    ],
+    "poco dopo": [
+     "shortly after",
+     ""
+    ],
+    "per ora": [
+     "for now",
+     ""
+    ],
+    "né": [
+     "nor",
+     ""
+    ],
+    "vive": [
+     "lives",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché sono state cancellate le anteprime in Cina?",
+     [
+      "Per problemi tecnici",
+      "Dopo dichiarazioni della costumista sul Dalai Lama",
+      "Perché il film è troppo lungo"
+     ],
+     1,
+     "Il collegamento tra un costume e il Dalai Lama ha messo in difficoltà il distributore."
+    ],
+    [
+     "Che cosa si sa dell'uscita cinese?",
+     [
+      "È stata rinviata a gennaio",
+      "Non c'è nessun rinvio annunciato, resta il 31 dicembre",
+      "Il film è stato vietato"
+     ],
+     1,
+     "L'articolo dice che per ora non c'è un rinvio."
+    ],
+    [
+     "«Se i cinesi avessero visto il film, avrebbero giudicato diversamente.» Che periodo ipotetico è?",
+     [
+      "Irrealtà nel passato: trapassato + condizionale passato",
+      "Possibilità: imperfetto + condizionale presente",
+      "Realtà: indicativo"
+     ],
+     0,
+     "Ipotesi passata non realizzata: avessero visto → avrebbero giudicato."
+    ]
+   ],
+   "tellKevin": "«Secondo te un film dovrebbe cambiare per essere venduto in Cina?» Poi: «Se Villeneuve fosse andato a Pechino, avrebbe dovuto salutare tutti in cinese.»"
+  },
+  {
+   "title": "Cosa dice di noi quello che mettiamo sulle banconote",
+   "img": "art",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 7,
+   "desc": "Uccelli e fiumi al posto di ponti e personaggi: perché le banconote sono diventate neutre.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/18/criteri-soggetti-banconote/",
+   "why": "Design, identità e politica: un tema da UX researcher, con un po' di storia europea.",
+   "paragraphs": [
+    "Le banconote in euro che usiamo oggi mostrano ponti, acquedotti e finestre che non esistono davvero: sono {astrazioni|0} di stili come il romanico, il barocco e il rinascimento. Furono un compromesso negli anni Novanta tra paesi con storie e personaggi storici molto diversi, e nessuno doveva sentirsi escluso.",
+    "Le prossime, previste dal 2030, avranno fiumi e uccelli. Il soggetto è stato il più votato in un sondaggio online con 10 milioni di risposte e in un'indagine su 21mila cittadini. Alcuni politici avrebbero preferito Maria Callas, Beethoven o Leonardo da Vinci; altri criticano la scelta di specie poco familiari, come il martin pescatore, il picchio muraiolo o la cicogna bianca. Sulla banconota da 20 euro ci sono tre {gruccioni|1}.",
+    "L'idea di rifiutare i personaggi non è nuova. I fiorini olandesi passarono da simboli {nazionali|2} a girasoli, beccaccini e fari, e nel 1989 a figure geometriche astratte, anticipando il metodo dell'euro. La Banca d'Inghilterra ha scelto quattro animali per il retro delle nuove banconote: pulcinella di mare, barbagianni, bombo e riccio. Negli Stati Uniti, invece, si discute dal 2016 di togliere Andrew Jackson dai 20 dollari per il suo ruolo nella schiavitù, ma il progetto con Harriet Tubman fu {sospeso|3}.",
+    "Una ricerca del 2024 su 4.541 banconote di 207 paesi ha trovato che circa una su sei raffigurava un animale selvatico, soprattutto uccelli. Per alcuni, scegliere animali e paesaggi aiuta a {superare|4} divisioni e a evitare soggetti che potrebbero diventare controversi; per i critici è invece il segno che le istituzioni non riescono più a trovare riferimenti culturali {condivisi|5}."
+   ],
+   "words": [
+    [
+     "l'astrazione",
+     "abstraction",
+     "Ponti che sono astrazioni."
+    ],
+    [
+     "il gruccione",
+     "bee-eater",
+     "Tre gruccioni sul 20 euro."
+    ],
+    [
+     "nazionale",
+     "national",
+     "Simboli nazionali."
+    ],
+    [
+     "sospeso",
+     "suspended",
+     "Il progetto fu sospeso."
+    ],
+    [
+     "superare",
+     "to overcome",
+     "Superare le divisioni."
+    ],
+    [
+     "condiviso",
+     "shared",
+     "Riferimenti culturali condivisi."
+    ]
+   ],
+   "gloss": {
+    "banconote": [
+     "banknotes",
+     ""
+    ],
+    "ponti": [
+     "bridges",
+     ""
+    ],
+    "acquedotti": [
+     "aqueducts",
+     ""
+    ],
+    "finestre": [
+     "windows",
+     ""
+    ],
+    "romanico": [
+     "Romanesque",
+     ""
+    ],
+    "barocco": [
+     "Baroque",
+     ""
+    ],
+    "compromesso": [
+     "compromise",
+     ""
+    ],
+    "escluso": [
+     "excluded",
+     ""
+    ],
+    "soggetto": [
+     "subject",
+     ""
+    ],
+    "sondaggio": [
+     "poll",
+     ""
+    ],
+    "indagine": [
+     "survey",
+     ""
+    ],
+    "specie": [
+     "species",
+     ""
+    ],
+    "poco familiari": [
+     "unfamiliar",
+     ""
+    ],
+    "martin pescatore": [
+     "kingfisher",
+     ""
+    ],
+    "picchio muraiolo": [
+     "wallcreeper",
+     ""
+    ],
+    "cicogna bianca": [
+     "white stork",
+     ""
+    ],
+    "rifiutare": [
+     "to refuse",
+     ""
+    ],
+    "fiorini": [
+     "guilders",
+     ""
+    ],
+    "girasoli": [
+     "sunflowers",
+     ""
+    ],
+    "beccaccini": [
+     "snipes",
+     ""
+    ],
+    "fari": [
+     "lighthouses",
+     ""
+    ],
+    "anticipando": [
+     "anticipating",
+     ""
+    ],
+    "retro": [
+     "back",
+     ""
+    ],
+    "pulcinella di mare": [
+     "puffin",
+     ""
+    ],
+    "barbagianni": [
+     "barn owl",
+     ""
+    ],
+    "bombo": [
+     "bumblebee",
+     ""
+    ],
+    "riccio": [
+     "hedgehog",
+     ""
+    ],
+    "schiavitù": [
+     "slavery",
+     ""
+    ],
+    "ricerca": [
+     "study",
+     ""
+    ],
+    "raffigurava": [
+     "depicted",
+     ""
+    ],
+    "selvatico": [
+     "wild",
+     ""
+    ],
+    "paesaggi": [
+     "landscapes",
+     ""
+    ],
+    "divisioni": [
+     "divisions",
+     ""
+    ],
+    "controversi": [
+     "controversial",
+     ""
+    ],
+    "critici": [
+     "critics",
+     ""
+    ],
+    "istituzioni": [
+     "institutions",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Che cosa mostreranno le prossime banconote in euro?",
+     [
+      "Personaggi storici",
+      "Fiumi e uccelli",
+      "Monumenti reali"
+     ],
+     1,
+     "Il soggetto più votato è stato quello di fiumi e uccelli."
+    ],
+    [
+     "Perché i ponti delle attuali banconote sono «astrazioni»?",
+     [
+      "Sono disegnati male",
+      "Non esistono davvero: sono un compromesso tra paesi",
+      "Sono ponti romani"
+     ],
+     1,
+     "Per non favorire nessun paese si sono usati ponti inventati."
+    ],
+    [
+     "«Se avessero scelto Callas, i politici sarebbero stati più contenti.» Struttura?",
+     [
+      "Trapassato + condizionale passato",
+      "Imperfetto + condizionale presente",
+      "Indicativo + indicativo"
+     ],
+     0,
+     "Ipotesi non realizzata nel passato."
+    ]
+   ],
+   "tellKevin": "«Quale animale metteresti tu sulla banconota?» Poi: «Se ci fossi io sulle banconote, tu non spenderesti più niente.»"
+  },
+  {
+   "title": "I blockbuster d'autore di Denis Villeneuve",
+   "img": "cinema",
+   "meta": "Da Il Post, 6 minuti",
+   "min": 8,
+   "desc": "Da «Arrival» a «Dune»: come un regista d'autore è diventato il re dei blockbuster.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/17/denis-villeneuve/",
+   "why": "Cinema e stile visivo: una conversazione perfetta con Kevin.",
+   "paragraphs": [
+    "Prima di *Dune*, di *Blade Runner 2049* e del prossimo film di James Bond, Denis Villeneuve girava in Canada film per cinefili, presentati nei festival europei. Oggi è tra i registi più richiesti per reinterpretare grandi saghe, e secondo l'articolo pochi come lui hanno portato la sensibilità del cinema d'autore nei {blockbuster|0}.",
+    "Il suo stile si riconosce subito. Ogni film ha una {tavolozza|1} di colori precisa: in *Blade Runner 2049* i toni caldi e freddi dell'originale convivono con colori fluorescenti, mentre in *Dune – Parte due* il regista inventa un pianeta in bianco e nero molto contrastato. Nelle scene d'azione è {essenziale|2}: la tensione nasce da ciò che potrebbe succedere, non da ciò che succede, come nel primo contatto di *Arrival*.",
+    "Il film che ha cambiato tutto è proprio *Arrival* (2016), tratto da un racconto di Ted Chiang e interpretato da Amy Adams nei panni di una linguista. Le grandi case di produzione lo consideravano un film di nicchia travestito da film di massa, ma fu un {successo|3}. In precedenza Villeneuve aveva fatto *Polytechnique*, *La donna che canta*, candidato all'Oscar per il Canada, e in America *Prisoners*, *Enemy* e *Sicario*.",
+    "Tra i pochi registi con budget enormi, controllo sul montaggio finale e uno stile {riconoscibile|4} l'articolo cita Christopher Nolan e Quentin Tarantino. In *Dune – Parte tre* il protagonista è moralmente {ambiguo|5}: sta allo spettatore decidere se le sue azioni siano giustificabili."
+   ],
+   "words": [
+    [
+     "il blockbuster",
+     "big-budget hit",
+     "Il blockbuster d'autore."
+    ],
+    [
+     "la tavolozza",
+     "palette",
+     "Una tavolozza di colori precisa."
+    ],
+    [
+     "essenziale",
+     "minimal, essential",
+     "Nell'azione è essenziale."
+    ],
+    [
+     "il successo",
+     "success",
+     "Fu un successo."
+    ],
+    [
+     "riconoscibile",
+     "recognisable",
+     "Uno stile riconoscibile."
+    ],
+    [
+     "ambiguo",
+     "ambiguous",
+     "Un protagonista ambiguo."
+    ]
+   ],
+   "gloss": {
+    "girava": [
+     "was shooting",
+     ""
+    ],
+    "cinefili": [
+     "film buffs",
+     ""
+    ],
+    "festival": [
+     "festival",
+     ""
+    ],
+    "richiesti": [
+     "in demand",
+     ""
+    ],
+    "reinterpretare": [
+     "to reinterpret",
+     ""
+    ],
+    "saghe": [
+     "sagas",
+     ""
+    ],
+    "sensibilità": [
+     "sensibility",
+     ""
+    ],
+    "si riconosce": [
+     "is recognisable",
+     ""
+    ],
+    "toni": [
+     "tones",
+     ""
+    ],
+    "convivono": [
+     "coexist",
+     ""
+    ],
+    "fluorescenti": [
+     "fluorescent",
+     ""
+    ],
+    "pianeta": [
+     "planet",
+     ""
+    ],
+    "contrastato": [
+     "high-contrast",
+     ""
+    ],
+    "scene d'azione": [
+     "action scenes",
+     ""
+    ],
+    "tensione": [
+     "tension",
+     ""
+    ],
+    "primo contatto": [
+     "first contact",
+     ""
+    ],
+    "racconto": [
+     "short story",
+     ""
+    ],
+    "nei panni di": [
+     "in the role of",
+     ""
+    ],
+    "linguista": [
+     "linguist",
+     ""
+    ],
+    "case di produzione": [
+     "studios",
+     ""
+    ],
+    "di nicchia": [
+     "niche",
+     ""
+    ],
+    "travestito": [
+     "disguised",
+     ""
+    ],
+    "di massa": [
+     "mainstream",
+     ""
+    ],
+    "candidato": [
+     "nominated",
+     ""
+    ],
+    "in precedenza": [
+     "previously",
+     ""
+    ],
+    "montaggio finale": [
+     "final cut",
+     ""
+    ],
+    "stile": [
+     "style",
+     ""
+    ],
+    "enormi": [
+     "huge",
+     ""
+    ],
+    "protagonista": [
+     "lead",
+     ""
+    ],
+    "moralmente": [
+     "morally",
+     ""
+    ],
+    "spettatore": [
+     "viewer",
+     ""
+    ],
+    "giustificabili": [
+     "justifiable",
+     ""
+    ],
+    "sta a": [
+     "it's up to",
+     ""
+    ]
+   },
+   "tellKevin": "«Qual è il tuo film di Villeneuve preferito?» Poi: «Se avessi visto Arrival da piccolo, adesso parleresti una lingua aliena.»"
+  }
+ ],
+ "grammar": {
+  "id": "ipot-misto",
+  "b2": "ipot-misto",
+  "title": "«Se avessi studiato, ora sarei laureata»: il periodo ipotetico misto",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Hai visto l'irrealtà nel passato: tutto è nel passato. Oggi un'ipotesi del passato che non si è realizzata ha una conseguenza che vale ancora adesso. È il «se» dei rimpianti che durano, molto usato quando si parla di vita e lavoro.",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Periodo ipotetico»",
+    "https://www.treccani.it/enciclopedia/periodo-ipotetico_(La-grammatica-italiana)/"
+   ],
+   [
+    "Cristina Mazzoni (University of Vermont), «Il periodo ipotetico», materiale didattico di grammatica",
+    "https://www.uvm.edu/~cmazzoni/3grammatica/grammatica/hypothetical.html"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Il periodo ipotetico *misto* unisce i tempi di due tipi: la condizione è nel *passato* e non si è realizzata (*se* + congiuntivo trapassato), ma la conseguenza vale nel *presente* (condizionale presente). Esempio dalla pagina di Cristina Mazzoni: «Se fossimo nati in Italia, ora parleremmo l'italiano perfettamente»."
+   ],
+   [
+    "Come è costruita la frase",
+    "*Se* + congiuntivo trapassato (avessi / fossi + participio), + condizionale presente (-rei). Un segnale tipico nella frase principale è un avverbio di tempo presente: *ora, adesso, oggi, ancora*. «Se avessi studiato legge, adesso farei l'avvocata»."
+   ],
+   [
+    "Quando NON si usa",
+    "Se anche la conseguenza è passata, resta il condizionale *passato* («Se avessi saputo, sarei venuta»). Se l'ipotesi è sul presente o sul futuro, usa il congiuntivo imperfetto («Se avessi tempo, verrei»). Dopo «se» non va mai il condizionale."
+   ],
+   [
+    "Un altro «misto» e il parlato",
+    "Treccani descrive anche un misto diverso, nel parlato: congiuntivo + indicativo («Se ce lo avessero detto prima, non venivamo») o indicativo + condizionale («Se lo sapevamo, non saremmo venuti»), e lo sconsiglia nello scritto. Qui parliamo del misto con trapassato + condizionale presente, che è corretto anche nello scritto."
+   ]
+  ],
+  "forms": {
+   "cap": "Il periodo ipotetico misto (passato → presente)",
+   "head": [
+    "",
+    "Protasi (se…)",
+    "Apodosi",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "Struttura",
+     "congiuntivo trapassato",
+     "condizionale presente",
+     "Se avessi studiato, ora sarei laureata."
+    ],
+    [
+     "Con essere",
+     "fossi + participio (concorda)",
+     "condizionale presente",
+     "Se fossi nata a Roma, parlerei diversamente."
+    ],
+    [
+     "Segnali",
+     "passato",
+     "ora / adesso / oggi / ancora",
+     "Se avessi dormito, adesso starei meglio."
+    ],
+    [
+     "Non misto",
+     "congiuntivo trapassato",
+     "condizionale passato",
+     "Se avessi saputo, sarei venuta."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Se avessi dormito, oggi sarei stata meno stanca.",
+    "Se avessi dormito, oggi sarei meno stanca.",
+    "«Oggi» indica il presente: condizionale presente."
+   ],
+   [
+    "Se avrei studiato, ora sarei laureata.",
+    "Se avessi studiato, ora sarei laureata.",
+    "Nella protasi non si mette mai il condizionale."
+   ],
+   [
+    "Se sarei nata a Roma, parlerei romano.",
+    "Se fossi nata a Roma, parlerei romano.",
+    "Il congiuntivo trapassato di nascere vuole «essere»."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Vita e lavoro",
+    "gloss": "passato → presente",
+    "ex": [
+     [
+      "[[Se avessi accettato quell'offerta, adesso non lavorerei in un posto tossico|ipot-misto]].",
+      "If I had accepted that offer, I wouldn't work in a toxic place now."
+     ],
+     [
+      "[[Se avessi cominciato la ricerca prima, ora avrei già i risultati|ipot-misto]].",
+      "If I'd started the research earlier, I'd have the results by now."
+     ]
+    ]
+   },
+   {
+    "h": "Con Kevin",
+    "gloss": "prese in giro",
+    "ex": [
+     [
+      "[[Se Kevin si fosse alzato alle sette, oggi sarebbe un uomo diverso|ipot-misto]].",
+      "If Kevin had got up at seven, he'd be a different man today."
+     ],
+     [
+      "[[Se non avessi comprato quel piumone, saremmo ancora in piedi|ipot-misto]].",
+      "If we hadn't bought that duvet, we'd still be up."
+     ]
+    ]
+   },
+   {
+    "h": "Vinted e moda",
+    "gloss": "conseguenza ancora oggi",
+    "ex": [
+     [
+      "[[Se avessi preso quel cappotto, adesso avrei un pezzo vintage in più|ipot-misto]].",
+      "If I'd bought that coat, I'd have one more vintage piece now."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Se ___ (studiare, io) di più all'università, adesso avrei un lavoro migliore.",
+    "ans": [
+     "avessi studiato"
+    ],
+    "label": "Completa",
+    "why": "Protasi passata irreale: congiuntivo trapassato."
+   },
+   {
+    "type": "coniuga",
+    "q": "Se non avessimo perso il tram, ora ___ (stare, noi) già al mercatino.",
+    "ans": [
+     "saremmo"
+    ],
+    "label": "Completa",
+    "why": "Conseguenza nel presente: condizionale presente di stare."
+   },
+   {
+    "type": "coniuga",
+    "q": "Se Kevin ___ (andare) a letto presto ieri sera, oggi sarebbe più sveglio.",
+    "ans": [
+     "fosse andato"
+    ],
+    "label": "Completa",
+    "why": "Trapassato con essere: fosse andato."
+   },
+   {
+    "type": "coniuga",
+    "q": "Se avessi accettato quell'offerta, adesso ___ (vivere, io) a Milano.",
+    "ans": [
+     "vivrei"
+    ],
+    "label": "Completa",
+    "why": "Conseguenza presente: condizionale presente."
+   },
+   {
+    "type": "trasforma",
+    "q": "Trasforma in periodo misto con «se»: Non ho studiato legge, quindi adesso non faccio l'avvocata.",
+    "ans": [
+     "Se avessi studiato legge, adesso farei l'avvocata.",
+     "Se avessi studiato legge, ora farei l'avvocata.",
+     "Adesso farei l'avvocata se avessi studiato legge."
+    ],
+    "why": "Condizione passata irreale + conseguenza nel presente: trapassato + condizionale presente."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con «se»: Kevin ha dormito fino a mezzogiorno, perciò oggi siamo in ritardo.",
+    "ans": [
+     "Se Kevin non avesse dormito fino a mezzogiorno, oggi non saremmo in ritardo.",
+     "Se Kevin non avesse dormito fino a mezzogiorno, non saremmo in ritardo oggi."
+    ],
+    "why": "La negazione si inverte: dormito → non avesse dormito; in ritardo → non saremmo in ritardo."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è un periodo ipotetico misto?",
+    "opts": [
+     "Se avessi saputo, sarei venuta.",
+     "Se avessi accettato, adesso lavorerei a Milano.",
+     "Se avessi tempo, verrei."
+    ],
+    "correct": 1,
+    "why": "Passato (avessi accettato) + presente (adesso lavorerei)."
+   },
+   {
+    "type": "scegli",
+    "q": "«Se ___ nata a Roma, parlerei romano.»",
+    "opts": [
+     "fossi",
+     "avrei",
+     "sarei"
+    ],
+    "correct": 0,
+    "why": "Dopo «se» serve il congiuntivo trapassato: fossi nata (e il participio concorda)."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su una scelta del passato che ha ancora conseguenze oggi, usando se + congiuntivo trapassato e condizionale presente."
+   }
+  ],
+  "week": [
+   [
+    "ipot-3",
+    "Ieri, sabato",
+    "«Se l'avessi saputo, sarei venuta»: l'irrealtà nel passato",
+    "Trapassato + condizionale passato."
+   ],
+   [
+    "ipot-2",
+    "Venerdì",
+    "«Se avessi più tempo, andrei in palestra»",
+    "Imperfetto + condizionale presente."
+   ],
+   [
+    "ipot-1",
+    "Giovedì",
+    "«Se piove, resto a letto»",
+    "Se + indicativo."
+   ]
+  ],
+  "next": [
+   "Il congiuntivo dopo i connettivi",
+   "Benché, nonostante, purché: scegliere l'indicativo o il congiuntivo."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cosa faresti oggi se avessi accettato un'altra offerta di lavoro?",
+    "why": "Dalla grammatica del giorno.",
+    "phrases": [
+     [
+      "[[Se avessi accettato quell'offerta, adesso non sarei così stanca|ipot-misto]].",
+      "If I'd accepted that offer, I wouldn't be so tired now."
+     ],
+     [
+      "Penso che il mio capo sia più nervoso del solito.",
+      "I think my boss is more nervous than usual."
+     ],
+     [
+      "[[Se non avessi cambiato lavoro, adesso non conoscerei Kevin|ipot-misto]].",
+      "If I hadn't changed jobs, I wouldn't know Kevin now."
+     ]
+    ],
+    "followups": [
+     "Cambieresti lavoro?",
+     "Cosa faresti in un'altra città?",
+     "Cosa ti manca di più?"
+    ]
+   },
+   {
+    "q": "Qual è il film di Villeneuve che ti ha colpita di più?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "Penso che Arrival sia il suo film più riuscito.",
+      "I think Arrival is his best film."
+     ],
+     [
+      "[[Se avessi visto Dune al cinema, mi sarei emozionata di più|ipot-3]].",
+      "If I'd seen Dune in the cinema, I'd have been more moved."
+     ],
+     [
+      "La sua palette di colori è riconoscibile.",
+      "His colour palette is recognisable."
+     ]
+    ],
+    "followups": [
+     "Preferisci il primo o il secondo Dune?",
+     "Con chi lo guardi?",
+     "Cosa ne pensi della Cina?"
+    ]
+   },
+   {
+    "q": "Che animale metteresti sulle banconote?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "Metterei un gatto, ma Kevin sceglierebbe il piumone.",
+      "I'd put a cat, but Kevin would choose the duvet."
+     ],
+     [
+      "Credo che un uccello sia più neutro di una persona.",
+      "I think a bird is more neutral than a person."
+     ],
+     [
+      "[[Se Callas fosse stata scelta, le banconote sarebbero più famose|ipot-3]].",
+      "If Callas had been chosen, the notes would be famous."
+     ]
+    ],
+    "followups": [
+     "Collezioni qualcosa?",
+     "Quale monumento sceglieresti?",
+     "Ti piacciono gli uccelli?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "[[Se Kevin si fosse alzato presto, adesso non sarebbe sul divano|ipot-misto]].",
+    "If Kevin had got up early, he wouldn't be on the sofa now."
+   ],
+   [
+    "[[Se non avessi comprato quel piumone, Kevin sarebbe già in piedi|ipot-misto]].",
+    "If you hadn't bought that duvet, Kevin would be up by now."
+   ],
+   [
+    "Penso che Kevin abbia scambiato il letto per un ufficio.",
+    "I think Kevin has mistaken the bed for an office."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Se avessi studiato, adesso sarei laureata.",
+   "Se Kevin si fosse svegliato prima, oggi saremmo in orario.",
+   "Se avessi accettato, adesso lavorerei a Milano.",
+   "Penso che Arrival sia un film bellissimo.",
+   "Boh, ci penso io."
+  ],
+  "questions": [
+   [
+    "Quale scelta del passato ha cambiato la tua vita oggi?",
+    "se + trapassato, condizionale presente"
+   ],
+   [
+    "Se avessi fatto un altro lavoro, dove vivresti adesso?",
+    "se avessi fatto, vivrei"
+   ],
+   [
+    "Cosa pensi che dovrebbe mostrare una banconota?",
+    "penso che, dovrebbe"
+   ],
+   [
+    "Quale film hai rivalutato negli ultimi anni?",
+    "rivalutare, credo che"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In un negozio di dischi",
+   "Chiedi un consiglio su un disco di Natale.",
+   [
+    "Se dovesse scegliere un disco per una festa, quale prenderebbe?",
+    "Penso che questo sia perfetto.",
+    "Lo prendo, grazie!"
+   ]
+  ],
+  [
+   "Al mercatino di Natale",
+   "Chiedi dov'è la cioccolata calda migliore.",
+   [
+    "Scusi, sa dove si beve una buona cioccolata?",
+    "Credo che sia quella in fondo, vero?",
+    "Grazie, buona domenica!"
+   ]
+  ],
+  [
+   "Al bar",
+   "Chiedi al barista cosa consiglia.",
+   [
+    "Se dovesse scegliere un solo dolce, quale sarebbe?",
+    "Se l'avessi saputo, sarei venuta prima!",
+    "Grazie, buona domenica!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Fai una domanda al venditore.",
+   [
+    "Buongiorno, il cappotto è ancora disponibile?",
+    "Se lo prendessi oggi, me lo spedirebbe domani?",
+    "Grazie mille!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Le mie amiche sono ___ a Milano per il weekend.",
+    [
+     "andate",
+     "andati",
+     "andata"
+    ],
+    0,
+    "Soggetto femminile plurale con essere: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Stasera andiamo ___ cinema e poi mangiamo ___ Roma Nord.",
+    [
+     "al … a",
+     "in … a",
+     "al … in"
+    ],
+    0,
+    "«Al cinema» e «a» + nome di quartiere/città.",
+    "a-in-luoghi"
+   ],
+   [
+    "Credo che Kevin ___ ancora a letto.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «credo che» si usa il congiuntivo.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se ___ più tempo, farei più sport.",
+    [
+     "avessi",
+     "avrei",
+     "ho avuto"
+    ],
+    0,
+    "Dopo «se» non va mai il condizionale: congiuntivo imperfetto.",
+    "se-condizionale"
+   ],
+   [
+    "Se ___ studiato, adesso sarei laureata.",
+    [
+     "avrei",
+     "avessi",
+     "avevo"
+    ],
+    1,
+    "Nella protasi del misto serve il congiuntivo trapassato: avessi studiato.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "If I had studied, I'd be a graduate now",
+   "Se avessi studiato, adesso sarei laureata."
+  ],
+  [
+   "To apologise",
+   "Scusarsi."
+  ],
+  [
+   "What's at stake",
+   "La posta in gioco."
+  ],
+  [
+   "Short notice",
+   "Con poco preavviso."
+  ],
+  [
+   "Recognisable style",
+   "Uno stile riconoscibile."
+  ],
+  [
+   "It's up to you",
+   "Sta a te decidere."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: Il Post (17-19 dicembre): le pagine sono state lette come riassunti e riscritte con parole mie, con link all'originale. Grammatica (periodo ipotetico misto) verificata su Treccani, La grammatica italiana, «Periodo ipotetico» (misto del parlato, sconsigliato nello scritto) e sul materiale di grammatica di Cristina Mazzoni (University of Vermont) per trapassato + condizionale presente; nessuna pagina Crusca o Reddit utile trovata. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
