@@ -1,0 +1,1333 @@
+{
+ "version": 2,
+ "date": "2026-12-21",
+ "dateLabel": "Lunedì 21 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi Paul Atreides: eroe o cattivo?, la parola «artigianale» sul panettone e i regali incartati male. In più «Benché sia tardi, resto»: i connettivi concessivi, per dire «nonostante tutto» con il modo giusto.",
+  "notes": [
+   [
+    "Com'è andata la domenica? Cosa ti aspetta oggi, lunedì?",
+    "diario"
+   ],
+   [
+    "Anche se Kevin dorme ancora, cosa fai oggi?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Congiuntivo, andata/andato, «a» o «in». 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Dune, panettone e regali con Kevin",
+   "desc": "Prompt e prese in giro con benché e anche se.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andata la domenica? Cosa ti aspetta oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Paul Atreides è il cattivo di Dune?",
+   "desc": "Eroe, antieroe o cattivo.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "gr",
+   "title": "«Benché sia tardi, resto»",
+   "desc": "I connettivi concessivi.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona in fila: «Quale panettone consiglia?»",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Cosa vuol dire «panettone artigianale»",
+   "desc": "Una legge e una parola.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "food"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "In difesa dei regali incartati male",
+   "desc": "Psicologia dei pacchetti.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "art"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Paul Atreides è il cattivo di Dune?",
+   "img": "cinema",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "Eroe, antieroe o cattivo? Il dibattito sul protagonista di «Dune» dura dagli anni Sessanta.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/20/paul-atreides-cattivo-antieroe/",
+   "why": "Cinema, libri e un dibattito vero: perfetto per esercitarti a dare opinioni con «penso che» e «benché».",
+   "paragraphs": [
+    "Da sessant'anni i fan di *Dune* si chiedono se Paul Atreides sia davvero l'eroe della storia. Con l'uscita di *Dune – Parte tre* la discussione è tornata e ora riguarda anche i film di Denis Villeneuve. Le risposte possibili sono almeno quattro.",
+    "Per alcuni Paul è un {cattivo|0}, anzi un antagonista che si scopre solo quando i ruoli si rovesciano. Altri lo paragonano a Walter White di *Breaking Bad* e parlano di {antieroe|1}. La maggior parte dei critici, però, preferisce l'idea dell'eroe tragico, {travolto|2} dai propri limiti. Infine c'è chi pensa che la domanda non abbia senso finché non si conosce il resto della saga.",
+    "Nel primo romanzo i Fremen credono che Paul sia il messia di una {profezia|3} costruita dalle Bene Gesserit per i loro scopi politici. Nel secondo, Paul governa senza scrupoli e sa che il suo mito è stato creato a tavolino; la sua guerra santa provoca la morte di miliardi di persone. Secondo l'articolo, l'autore Frank Herbert voleva che i lettori si affezionassero a Paul per poi vederne la {deriva|4}: un avvertimento contro il culto dei leader carismatici.",
+    "Nei film Villeneuve dà più spazio a Chani, che qui è scettica verso la profezia: guardando la storia con i suoi occhi, il pubblico osserva l'ascesa di Paul con {sospetto|5}. Il regista ha definito la saga una critica all'idea del salvatore. Resta il fatto che la lettura più diffusa è quella dell'eroe tragico, e che la questione, per ora, rimane aperta."
+   ],
+   "words": [
+    [
+     "il cattivo",
+     "villain, bad guy",
+     "Per alcuni Paul è il cattivo."
+    ],
+    [
+     "l'antieroe",
+     "antihero",
+     "Walter White è un antieroe."
+    ],
+    [
+     "travolto",
+     "overwhelmed, swept away",
+     "Un eroe travolto dai propri limiti."
+    ],
+    [
+     "la profezia",
+     "prophecy",
+     "La profezia dei Fremen."
+    ],
+    [
+     "la deriva",
+     "drift, downward slide",
+     "Mostrare la deriva di Paul."
+    ],
+    [
+     "il sospetto",
+     "suspicion",
+     "Guarda la sua ascesa con sospetto."
+    ]
+   ],
+   "gloss": {
+    "fan": [
+     "fans",
+     ""
+    ],
+    "discussione": [
+     "debate",
+     ""
+    ],
+    "riguarda": [
+     "concerns",
+     ""
+    ],
+    "antagonista": [
+     "antagonist",
+     ""
+    ],
+    "si scopre": [
+     "reveals itself",
+     ""
+    ],
+    "si rovesciano": [
+     "get reversed",
+     ""
+    ],
+    "paragonano": [
+     "compare",
+     ""
+    ],
+    "critici": [
+     "critics",
+     ""
+    ],
+    "tragico": [
+     "tragic",
+     ""
+    ],
+    "limiti": [
+     "limits",
+     ""
+    ],
+    "saga": [
+     "saga",
+     ""
+    ],
+    "fremen": [
+     "Fremen (desert people)",
+     ""
+    ],
+    "messia": [
+     "messiah",
+     ""
+    ],
+    "scopi": [
+     "goals",
+     ""
+    ],
+    "senza scrupoli": [
+     "ruthlessly",
+     ""
+    ],
+    "a tavolino": [
+     "deliberately, on paper",
+     ""
+    ],
+    "guerra santa": [
+     "holy war",
+     ""
+    ],
+    "provoca": [
+     "causes",
+     ""
+    ],
+    "si affezionassero": [
+     "grew attached",
+     ""
+    ],
+    "avvertimento": [
+     "warning",
+     ""
+    ],
+    "carismatici": [
+     "charismatic",
+     ""
+    ],
+    "scettica": [
+     "sceptical",
+     ""
+    ],
+    "ascesa": [
+     "rise",
+     ""
+    ],
+    "salvatore": [
+     "saviour",
+     ""
+    ],
+    "diffusa": [
+     "widespread",
+     ""
+    ],
+    "questione": [
+     "question, issue",
+     ""
+    ],
+    "rimane": [
+     "remains",
+     ""
+    ],
+    "regista": [
+     "director",
+     ""
+    ],
+    "pubblico": [
+     "audience",
+     ""
+    ],
+    "romanzo": [
+     "novel",
+     ""
+    ],
+    "leader": [
+     "leaders",
+     ""
+    ],
+    "resta il fatto": [
+     "the fact remains",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Qual è la lettura preferita dalla maggior parte dei critici?",
+     [
+      "Paul è un cattivo",
+      "Paul è un eroe tragico",
+      "Paul è un personaggio secondario"
+     ],
+     1,
+     "L'articolo dice che i critici preferiscono l'eroe tragico, travolto dai propri limiti."
+    ],
+    [
+     "Perché Villeneuve dà più spazio a Chani?",
+     [
+      "Perché è scettica verso la profezia",
+      "Perché è la protagonista",
+      "Perché è la cattiva"
+     ],
+     0,
+     "Vista dai suoi occhi, l'ascesa di Paul diventa sospetta."
+    ],
+    [
+     "«Benché Paul ___ un eroe per i Fremen, la storia lo smentisce.» Quale forma?",
+     [
+      "è",
+      "sia",
+      "sarebbe"
+     ],
+     1,
+     "Dopo «benché» serve il congiuntivo: sia."
+    ]
+   ],
+   "tellKevin": "«Secondo te Paul è un eroe o un cattivo?» Poi: «Benché Paul sembri un eroe, io lo trovo un po' pericoloso.»"
+  },
+  {
+   "title": "Non ha più molto senso parlare di panettone artigianale",
+   "img": "food",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 7,
+   "desc": "Una legge ha cambiato il significato di «artigianale»: ora riguarda l'azienda, non il dolce.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/20/panettone-artigianale-cosa-vuol-dire/",
+   "why": "Cucina, Natale e linguaggio: una parola che sembra ovvia e invece è regolata dalla legge.",
+   "paragraphs": [
+    "Ogni Natale giornali e siti pubblicano classifiche dei migliori panettoni «artigianali», e i concorsi eleggono il migliore di una città, di una regione o del paese. Nel linguaggio di tutti i giorni la parola fa pensare a un dolce fatto a mano, con cura e ingredienti di qualità, e molti clienti pagano anche 40 o 50 euro per averne uno.",
+    "Per la legge, però, «artigianale» descrive l'azienda e non il prodotto. Dalla scorsa primavera solo le imprese iscritte all'albo dell'artigianato possono usare la parola: devono avere al massimo 18 dipendenti (22 se quattro sono apprendisti) e produrre la maggior parte dei prodotti nel proprio {laboratorio|0}. La qualità non fa parte della definizione.",
+    "Molti professionisti non sono {convinti|1}. Pasticcerie conosciute restano fuori dai nuovi criteri, anche se i loro dolci sono considerati artigianali da tutti. Iginio Massari, il pasticcere più famoso d'Italia, sostiene che la qualità non si possa definire per categoria: propone invece di valutare se il dolce è fatto senza semilavorati e se rispetta i tempi naturali dell'{impasto|2}.",
+    "Il risultato è un paradosso. Le pasticcerie più grandi, che hanno i mezzi per fare tutto da zero, vengono escluse; quelle piccole, anche se usano basi già pronte, possono tenere l'etichetta. Alcune storiche pasticcerie milanesi lavorano con il {lievito|3} madre per più giorni, eppure non possono più scrivere «artigianale» sulle {confezioni|4}. Così i grandi laboratori preferiscono parole come «tradizionale» o «classico», che descrivono il metodo e non rischiano di violare la {norma|5}."
+   ],
+   "words": [
+    [
+     "il laboratorio",
+     "workshop, production kitchen",
+     "Si produce nel proprio laboratorio."
+    ],
+    [
+     "convinto",
+     "convinced",
+     "I professionisti non sono convinti."
+    ],
+    [
+     "l'impasto",
+     "dough",
+     "I tempi naturali dell'impasto."
+    ],
+    [
+     "il lievito madre",
+     "sourdough starter",
+     "Lavorano con il lievito madre."
+    ],
+    [
+     "la confezione",
+     "packaging, box",
+     "Tolgono la parola dalle confezioni."
+    ],
+    [
+     "la norma",
+     "rule, regulation",
+     "Non violano la norma."
+    ]
+   ],
+   "gloss": {
+    "classifiche": [
+     "rankings",
+     ""
+    ],
+    "concorsi": [
+     "contests",
+     ""
+    ],
+    "eleggono": [
+     "choose",
+     ""
+    ],
+    "fa pensare": [
+     "suggests",
+     ""
+    ],
+    "a mano": [
+     "by hand",
+     ""
+    ],
+    "cura": [
+     "care",
+     ""
+    ],
+    "ingredienti": [
+     "ingredients",
+     ""
+    ],
+    "clienti": [
+     "customers",
+     ""
+    ],
+    "legge": [
+     "law",
+     ""
+    ],
+    "azienda": [
+     "company",
+     ""
+    ],
+    "prodotto": [
+     "product",
+     ""
+    ],
+    "albo": [
+     "register",
+     ""
+    ],
+    "artigianato": [
+     "craft sector",
+     ""
+    ],
+    "dipendenti": [
+     "employees",
+     ""
+    ],
+    "apprendisti": [
+     "apprentices",
+     ""
+    ],
+    "definizione": [
+     "definition",
+     ""
+    ],
+    "professionisti": [
+     "professionals",
+     ""
+    ],
+    "pasticcerie": [
+     "pastry shops",
+     ""
+    ],
+    "criteri": [
+     "criteria",
+     ""
+    ],
+    "pasticcere": [
+     "pastry chef",
+     ""
+    ],
+    "sostiene": [
+     "argues",
+     ""
+    ],
+    "categoria": [
+     "category",
+     ""
+    ],
+    "semilavorati": [
+     "semi-finished ingredients",
+     ""
+    ],
+    "rispetta": [
+     "respects",
+     ""
+    ],
+    "paradosso": [
+     "paradox",
+     ""
+    ],
+    "mezzi": [
+     "resources",
+     ""
+    ],
+    "da zero": [
+     "from scratch",
+     ""
+    ],
+    "escluse": [
+     "excluded",
+     ""
+    ],
+    "etichetta": [
+     "label",
+     ""
+    ],
+    "basi": [
+     "bases",
+     ""
+    ],
+    "storiche": [
+     "historic",
+     ""
+    ],
+    "eppure": [
+     "and yet",
+     ""
+    ],
+    "tradizionale": [
+     "traditional",
+     ""
+    ],
+    "violare": [
+     "to break (a rule)",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Secondo la legge, che cosa descrive «artigianale»?",
+     [
+      "Il sapore del dolce",
+      "L'azienda che lo produce",
+      "Il prezzo del dolce"
+     ],
+     1,
+     "Il termine riguarda l'azienda (dipendenti, albo), non la qualità del prodotto."
+    ],
+    [
+     "Qual è il paradosso?",
+     [
+      "I dolci costano troppo",
+      "Le pasticcerie più grandi sono escluse e le piccole con basi pronte no",
+      "Il panettone non si vende più"
+     ],
+     1,
+     "Chi lavora tutto da zero può restare fuori; chi usa basi pronte può restare dentro."
+    ],
+    [
+     "«Anche se i dolci ___ ottimi, non possono scrivere «artigianale».» Quale forma?",
+     [
+      "sono",
+      "siano",
+      "fossero stati"
+     ],
+     0,
+     "Anche se + indicativo: sono."
+    ]
+   ],
+   "tellKevin": "«Hai mai comprato un panettone artigianale?» Poi: «Benché costi quaranta euro, il panettone di mia nonna è meglio.»"
+  },
+  {
+   "title": "In difesa dei regali incartati male",
+   "img": "art",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Secondo alcuni studi un pacchetto fatto male può piacere più di uno perfetto.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/18/regali-incartati-male/",
+   "why": "Psicologia e Natale: ti serve per i regali e per fare conversazione con chi non conosci.",
+   "paragraphs": [
+    "Se non sai fare i pacchetti, forse hai un vantaggio. L'articolo racconta che ricerche di marketing e psicologia dei consumi mostrano da tempo che chi riceve un regalo si preoccupa della carta molto meno di quanto crede chi lo regala.",
+    "In un esperimento americano del 2019, 180 studenti hanno ricevuto una tazza con il logo di una squadra di basket, incartata bene o male. Quelle incartate male hanno ricevuto voti più alti. La spiegazione è la «delusione delle aspettative»: un pacco perfetto fa sperare in qualcosa di speciale e il contenuto rischia di {deludere|0}, mentre un pacco brutto abbassa le aspettative e il regalo le supera. Con un secondo esperimento, in cui bisognava immaginare di ricevere degli auricolari, il risultato è stato lo stesso.",
+    "Un terzo esperimento, con 261 adulti, ha mostrato che conta il rapporto. Le persone hanno preferito la carta {sciatta|1} quando il regalo veniva da un caro amico e quella curata quando veniva da un semplice conoscente. Ricerche più vecchie dicono anche che un oggetto incartato vale di più, perché la carta ricorda le occasioni felici.",
+    "Attenzione però all'eccesso. Uno studio del 2024 ha trovato che chi regala vede nel pacco elaborato un segno di {premura|2}, mentre chi lo riceve lo prende spesso per una voglia di mettersi in mostra, soprattutto nelle occasioni formali o con chi conosce poco. Troppa carta inoltre {produce|3} più rifiuti. In conclusione l'incarto conta, ma l'effetto dipende dalla {circostanza|4}: tra amici un pacco {storto|5} può perfino essere simpatico."
+   ],
+   "words": [
+    [
+     "deludere",
+     "to disappoint",
+     "Il contenuto rischia di deludere."
+    ],
+    [
+     "sciatto",
+     "sloppy",
+     "Una carta sciatta."
+    ],
+    [
+     "la premura",
+     "thoughtfulness, care",
+     "Un segno di premura."
+    ],
+    [
+     "produrre",
+     "to produce, generate",
+     "Troppa carta produce rifiuti."
+    ],
+    [
+     "la circostanza",
+     "occasion, circumstance",
+     "Dipende dalla circostanza."
+    ],
+    [
+     "storto",
+     "crooked",
+     "Un pacco storto."
+    ]
+   ],
+   "gloss": {
+    "pacchetti": [
+     "wrapped gifts",
+     ""
+    ],
+    "vantaggio": [
+     "advantage",
+     ""
+    ],
+    "ricerche": [
+     "studies",
+     ""
+    ],
+    "psicologia": [
+     "psychology",
+     ""
+    ],
+    "consumi": [
+     "consumer behaviour",
+     ""
+    ],
+    "si preoccupa": [
+     "cares",
+     ""
+    ],
+    "carta": [
+     "paper",
+     ""
+    ],
+    "regala": [
+     "gives a gift",
+     ""
+    ],
+    "esperimento": [
+     "experiment",
+     ""
+    ],
+    "studenti": [
+     "students",
+     ""
+    ],
+    "tazza": [
+     "mug",
+     ""
+    ],
+    "squadra": [
+     "team",
+     ""
+    ],
+    "incartate": [
+     "wrapped",
+     ""
+    ],
+    "voti": [
+     "ratings",
+     ""
+    ],
+    "spiegazione": [
+     "explanation",
+     ""
+    ],
+    "aspettative": [
+     "expectations",
+     ""
+    ],
+    "delusione": [
+     "disappointment",
+     ""
+    ],
+    "contenuto": [
+     "content",
+     ""
+    ],
+    "supera": [
+     "exceeds",
+     ""
+    ],
+    "auricolari": [
+     "earbuds",
+     ""
+    ],
+    "rapporto": [
+     "relationship",
+     ""
+    ],
+    "conta": [
+     "matters",
+     ""
+    ],
+    "caro amico": [
+     "close friend",
+     ""
+    ],
+    "curata": [
+     "neat",
+     ""
+    ],
+    "conoscente": [
+     "acquaintance",
+     ""
+    ],
+    "ricorda": [
+     "reminds of",
+     ""
+    ],
+    "eccesso": [
+     "excess",
+     ""
+    ],
+    "elaborato": [
+     "elaborate",
+     ""
+    ],
+    "mettersi in mostra": [
+     "to show off",
+     ""
+    ],
+    "formali": [
+     "formal",
+     ""
+    ],
+    "rifiuti": [
+     "waste",
+     ""
+    ],
+    "incarto": [
+     "wrapping",
+     ""
+    ],
+    "simpatico": [
+     "nice, endearing",
+     ""
+    ],
+    "perfino": [
+     "even",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché i pacchi fatti male hanno ricevuto voti più alti?",
+     [
+      "Perché erano più economici",
+      "Perché le aspettative erano più basse",
+      "Perché erano più grandi"
+     ],
+     1,
+     "Il pacco curato alza le aspettative; quello sciatto le abbassa."
+    ],
+    [
+     "Quando si preferisce la carta curata?",
+     [
+      "Se il regalo viene da un conoscente",
+      "Se viene da un amico stretto",
+      "Mai"
+     ],
+     0,
+     "Con chi si conosce poco conta di più la forma."
+    ],
+    [
+     "«Benché il pacco ___ storto, il regalo è piaciuto.» Quale forma?",
+     [
+      "era",
+      "fosse",
+      "sarebbe"
+     ],
+     1,
+     "Dopo «benché» serve il congiuntivo; con verbo principale al passato: fosse."
+    ]
+   ],
+   "tellKevin": "«Sai fare i pacchetti?» Poi: «Pur sapendo incartare, preferisco farli male: vinco più voti.»"
+  }
+ ],
+ "grammar": {
+  "id": "conn-conc",
+  "b2": "conn-conc",
+  "title": "«Benché sia tardi, resto»: i connettivi concessivi",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Servono per dire «nonostante tutto»: lavoro tossico ma ti piace, Kevin dorme ma tu sei sveglia. Il punto delicato è scegliere il modo giusto: congiuntivo con benché e sebbene, indicativo con anche se.",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Proposizioni concessive»",
+    "https://www.treccani.it/enciclopedia/proposizioni-concessive_(La-grammatica-italiana)/"
+   ],
+   [
+    "Treccani, Vocabolario, «nonostante»",
+    "https://www.treccani.it/vocabolario/nonostante/"
+   ],
+   [
+    "Treccani, Vocabolario, «benché»",
+    "https://www.treccani.it/vocabolario/benche/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Una frase *concessiva* dice un ostacolo che non impedisce il fatto principale: «Benché fosse stanca, è andata in palestra». Secondo Treccani, con *benché*, *seppure*, *ancorché* il verbo va al *congiuntivo*; fa eccezione *anche se* (e *con tutto che*), che vuole l'*indicativo*."
+   ],
+   [
+    "Come è costruita la frase",
+    "*Benché / sebbene* + congiuntivo, poi la frase principale. Il tempo segue il verbo principale: presente o passato prossimo → *sia / abbia dormito*; passato → *fosse / avesse dormito*. *Nonostante* è una preposizione davanti a un nome (*nonostante il freddo*) e una congiunzione davanti a un verbo, di solito con *che* (che si può omettere) e congiuntivo: *nonostante (che) abbia fatto tutto il possibile*. *Anche se* + indicativo: «Anche se è tardi, resto»."
+   ],
+   [
+    "Forme implicite",
+    "Se il soggetto è lo stesso, la frase può diventare implicita. Treccani dà tre modelli: *pur* + gerundio («Pur essendo molto timido, è un ragazzo piacevole»), congiunzione + participio («Sebbene malato, è andato al lavoro») e *per* + infinito («Per essere così caro, non è un gran ristorante»)."
+   ],
+   [
+    "Quando NON si usa",
+    "Non mettere l'indicativo dopo *benché*: Treccani lo giudica antiquato, tranne in usi particolari (avversativo, assoluto). Non mettere il congiuntivo dopo *anche se*. Dopo *nonostante* davanti a un nome non serve *che*. Nota: Treccani registra anche, nel registro popolare, *nonostante* senza «ciò» (*ciò nonostante* → *nonostante*). Le sfumature di *malgrado* e *quantunque* non sono nelle pagine lette: le lasciamo a un'altra lezione."
+   ]
+  ],
+  "forms": {
+   "cap": "I connettivi concessivi e il modo del verbo",
+   "head": [
+    "Connettivo",
+    "Modo",
+    "Esempio",
+    ""
+   ],
+   "rows": [
+    [
+     "benché, sebbene",
+     "congiuntivo",
+     "Benché sia stanca, vado in palestra.",
+     ""
+    ],
+    [
+     "nonostante + nome",
+     "—",
+     "Nonostante il freddo, siamo usciti.",
+     ""
+    ],
+    [
+     "nonostante (che) + verbo",
+     "congiuntivo",
+     "Nonostante (che) fosse tardi, siamo rimasti.",
+     ""
+    ],
+    [
+     "anche se",
+     "indicativo",
+     "Anche se è tardi, resto.",
+     ""
+    ],
+    [
+     "pur + gerundio",
+     "implicito",
+     "Pur essendo stanca, resto.",
+     ""
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Benché è stanca, va in palestra.",
+    "Benché sia stanca, va in palestra.",
+    "«Benché» vuole il congiuntivo."
+   ],
+   [
+    "Anche se sia tardi, usciamo.",
+    "Anche se è tardi, usciamo.",
+    "«Anche se» vuole l'indicativo (Treccani)."
+   ],
+   [
+    "Nonostante il capo è nervoso, mi piace il lavoro.",
+    "Nonostante il capo sia nervoso, mi piace il lavoro. / Nonostante il capo nervoso, mi piace il lavoro.",
+    "Con un verbo serve il congiuntivo; con un nome niente verbo."
+   ],
+   [
+    "Sebbene di essere malato, è venuta.",
+    "Sebbene malata, è venuta. / Pur essendo malata, è venuta.",
+    "L'implicita usa participio o gerundio, non «di» + infinito."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Lavoro e capo",
+    "gloss": "benché + congiuntivo",
+    "ex": [
+     [
+      "[[Benché il capo sia nervoso, il lavoro mi piace|conn-conc]].",
+      "Although my boss is nervous, I like the job."
+     ],
+     [
+      "[[Nonostante le riunioni infinite, sono uscita alle sei|conn-conc]].",
+      "Despite the endless meetings, I left at six."
+     ]
+    ]
+   },
+   {
+    "h": "Con Kevin",
+    "gloss": "anche se + indicativo",
+    "ex": [
+     [
+      "[[Anche se Kevin dorme, io mi alzo|conn-conc]].",
+      "Even though Kevin is sleeping, I get up."
+     ],
+     [
+      "[[Pur essendo le undici, Kevin è ancora a letto|conn-conc]].",
+      "Even though it's eleven, Kevin is still in bed."
+     ]
+    ]
+   },
+   {
+    "h": "Vinted e moda",
+    "gloss": "sebbene + participio",
+    "ex": [
+     [
+      "[[Sebbene vecchio, quel cappotto è perfetto|conn-conc]].",
+      "Although old, that coat is perfect."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Benché Kevin ___ (dormire) fino a mezzogiorno, ha ancora sonno.",
+    "ans": [
+     "abbia dormito"
+    ],
+    "label": "Completa",
+    "why": "Fatto precedente al presente: congiuntivo passato."
+   },
+   {
+    "type": "coniuga",
+    "q": "Sebbene il capo ___ (essere) nervoso, la riunione è finita presto.",
+    "ans": [
+     "fosse"
+    ],
+    "label": "Completa",
+    "why": "Verbo principale al passato: congiuntivo imperfetto."
+   },
+   {
+    "type": "coniuga",
+    "q": "Anche se ___ (essere, noi) in ritardo, ci fermiamo a prendere il caffè.",
+    "ans": [
+     "siamo"
+    ],
+    "label": "Completa",
+    "why": "«Anche se» vuole l'indicativo."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con «benché»: Ho dormito otto ore, ma sono stanca.",
+    "ans": [
+     "Benché abbia dormito otto ore, sono stanca.",
+     "Sono stanca benché abbia dormito otto ore."
+    ],
+    "why": "Benché + congiuntivo passato."
+   },
+   {
+    "type": "trasforma",
+    "q": "Rendi implicita con «pur»: Anche se è molto timida, parla con tutti alle feste.",
+    "ans": [
+     "Pur essendo molto timida, parla con tutti alle feste.",
+     "Parla con tutti alle feste pur essendo molto timida."
+    ],
+    "why": "Stesso soggetto: pur + gerundio."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con «nonostante» + nome: Anche se faceva freddo, siamo usciti.",
+    "ans": [
+     "Nonostante il freddo, siamo usciti.",
+     "Siamo usciti nonostante il freddo."
+    ],
+    "why": "Nonostante davanti a un nome non vuole il verbo."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "Benché sia tardi, restiamo.",
+     "Benché è tardi, restiamo.",
+     "Anche se sia tardi, restiamo."
+    ],
+    "correct": 0,
+    "why": "Benché + congiuntivo; anche se + indicativo."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su una cosa che fai nonostante un ostacolo, una con benché + congiuntivo e una con anche se + indicativo."
+   }
+  ],
+  "week": [
+   [
+    "ipot-misto",
+    "Ieri, domenica",
+    "«Se avessi studiato, ora sarei laureata»",
+    "Trapassato + condizionale presente."
+   ],
+   [
+    "ipot-3",
+    "Sabato",
+    "«Se l'avessi saputo, sarei venuta»",
+    "Trapassato + condizionale passato."
+   ],
+   [
+    "ipot-2",
+    "Venerdì",
+    "«Se avessi più tempo, andrei in palestra»",
+    "Imperfetto + condizionale presente."
+   ]
+  ],
+  "next": [
+   "Il congiuntivo dopo i connettivi causali e consecutivi",
+   "Poiché, dato che, cosicché: quale modo?"
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cosa fai anche se non hai voglia?",
+    "why": "Dalla grammatica del giorno.",
+    "phrases": [
+     [
+      "[[Anche se sono stanca, vado in palestra|conn-conc]].",
+      "Even though I'm tired, I go to the gym."
+     ],
+     [
+      "[[Benché il lavoro sia pesante, mi piace|conn-conc]].",
+      "Although the job is heavy, I like it."
+     ],
+     [
+      "Penso che sia una questione di abitudine.",
+      "I think it's a matter of habit."
+     ]
+    ],
+    "followups": [
+     "Cosa ti motiva?",
+     "Quando salti l'allenamento?",
+     "Kevin viene con te?"
+    ]
+   },
+   {
+    "q": "Paul Atreides è un eroe o un cattivo?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "[[Benché sembri un eroe, secondo me è pericoloso|conn-conc]].",
+      "Although he seems a hero, I think he's dangerous."
+     ],
+     [
+      "Credo che Chani abbia ragione.",
+      "I think Chani is right."
+     ],
+     [
+      "[[Pur essendo il protagonista, non è simpatico|conn-conc]].",
+      "Though he's the lead, he isn't likeable."
+     ]
+    ],
+    "followups": [
+     "Hai letto il libro?",
+     "Chi ti piace di più?",
+     "Guardiamo il terzo film insieme?"
+    ]
+   },
+   {
+    "q": "Panettone o pandoro? E i regali fatti male?",
+    "why": "Dal secondo e terzo articolo.",
+    "phrases": [
+     [
+      "[[Nonostante il prezzo, il panettone artigianale è buonissimo|conn-conc]].",
+      "Despite the price, artisanal panettone is delicious."
+     ],
+     [
+      "[[Anche se incarto male, i miei regali piacciono|conn-conc]].",
+      "Even though I wrap badly, my gifts go down well."
+     ],
+     [
+      "Preferisco il pandoro, boh.",
+      "I prefer pandoro, dunno."
+     ]
+    ],
+    "followups": [
+     "Cosa regali a Kevin?",
+     "Chi incarta meglio?",
+     "Dove compri il panettone?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "[[Benché sia mezzogiorno, Kevin è ancora a letto|conn-conc]].",
+    "Although it's noon, Kevin is still in bed."
+   ],
+   [
+    "[[Anche se ha dormito dodici ore, ha sonno|conn-conc]].",
+    "Even though he slept twelve hours, he's sleepy."
+   ],
+   [
+    "[[Pur essendo adulto, Kevin incarta come un bambino|conn-conc]].",
+    "Though an adult, Kevin wraps like a kid."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Benché sia stanca, vado in palestra.",
+   "Anche se è tardi, restiamo ancora un po'.",
+   "Nonostante il freddo, siamo usciti.",
+   "Pur essendo timida, ci provo.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Cosa fai nonostante la stanchezza?",
+    "benché, nonostante"
+   ],
+   [
+    "Quale film hai rivalutato anche se all'inizio non ti piaceva?",
+    "anche se, rivalutare"
+   ],
+   [
+    "Un regalo incartato male ti disturba?",
+    "penso che, benché"
+   ],
+   [
+    "Cosa pensi dei prodotti «artigianali»?",
+    "credo che, nonostante"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "In pasticceria",
+   "Chiedi un consiglio su un panettone.",
+   [
+    "Buongiorno, quale panettone consiglia?",
+    "Anche se costa un po', lo prendo.",
+    "Grazie, buon Natale!"
+   ]
+  ],
+  [
+   "In libreria",
+   "Chiedi se hanno il primo libro di «Dune».",
+   [
+    "Scusi, avete «Dune» di Herbert?",
+    "Benché sia lungo, voglio leggerlo.",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Alla cassa di un negozio",
+   "Chiedi un pacco regalo.",
+   [
+    "Può farmi un pacchetto regalo?",
+    "Non importa se non è perfetto.",
+    "Grazie, buona giornata!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi uno sconto.",
+   [
+    "Buongiorno, il cappotto è ancora disponibile?",
+    "Nonostante il prezzo, mi piace molto: fa 35?",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Le mie colleghe sono ___ a pranzo insieme.",
+    [
+     "andate",
+     "andati",
+     "andata"
+    ],
+    0,
+    "Soggetto femminile plurale con essere: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Domani vado ___ palestra e poi ceno ___ Torino centro.",
+    [
+     "in … a",
+     "in … in",
+     "a … a"
+    ],
+    0,
+    "«In palestra» e «a» + città o zona.",
+    "a-in-luoghi"
+   ],
+   [
+    "Penso che Kevin ___ già uscito.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «penso che» serve il congiuntivo.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Benché ___ tardi, restiamo ancora un po'.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «benché» il congiuntivo; con «anche se» sarebbe l'indicativo.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se ___ più soldi, comprerei quel cappotto.",
+    [
+     "avessi",
+     "avrei",
+     "ho"
+    ],
+    0,
+    "Dopo «se» non va mai il condizionale.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Although it's late, I'm staying",
+   "Benché sia tardi, resto."
+  ],
+  [
+   "Even though I'm tired",
+   "Anche se sono stanca."
+  ],
+  [
+   "Despite the cold",
+   "Nonostante il freddo."
+  ],
+  [
+   "To drift (downward slide)",
+   "La deriva."
+  ],
+  [
+   "Sloppy wrapping",
+   "Un incarto sciatto."
+  ],
+  [
+   "It's a matter of habit",
+   "È una questione di abitudine."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: Il Post (18-20 dicembre): le pagine sono state lette come riassunti e riscritte con parole mie (non copiate), con link all'originale; solo 3 articoli oggi. Grammatica (connettivi concessivi) verificata su Treccani: La grammatica italiana «Proposizioni concessive», Vocabolario «nonostante» e «benché»; Reddit e Crusca non raggiungibili/utili. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
