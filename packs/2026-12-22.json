@@ -1,0 +1,1255 @@
+{
+ "version": 2,
+ "date": "2026-12-22",
+ "dateLabel": "Martedì 22 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi il «Dunesday» da record, un alpinista che sfida l'Everest in inverno e l'addio a Frankie Valli. In più «Siccome piove, resto»: i connettivi causali, per spiegare i motivi con il modo giusto.",
+  "notes": [
+   [
+    "Com'è andato ieri? Cosa ti aspetta oggi, martedì?",
+    "diario"
+   ],
+   [
+    "Quale motivo dai a Kevin per non alzarti?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Congiuntivo, andata/andato, «a» o «in». 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Cinema, Everest e motivi con Kevin",
+   "desc": "Prompt e prese in giro con siccome e dato che.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato ieri? Cosa ti aspetta oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Il «Dunesday» è andato benissimo",
+   "desc": "Record al cinema.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "gr",
+   "title": "«Siccome piove, resto»",
+   "desc": "I connettivi causali.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona in fila che film consiglia.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Scalare l'Everest da solo",
+   "desc": "Una sfida estrema.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "gym"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andato ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "È morto Frankie Valli",
+   "desc": "La voce dei Four Seasons.",
+   "min": 5,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "music"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Il «Dunesday» è andato benissimo",
+   "img": "cinema",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Il primo weekend di «Avengers: Doomsday» e «Dune – Parte tre» ha battuto ogni record negli Stati Uniti.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/21/dunesday-avengers-doomsday-dune-parte-tre-incassi-stati-uniti-weekend/",
+   "why": "Cinema e numeri: ottimo per parlare di film con Kevin e per usare i connettivi causali («dato che», «siccome»).",
+   "paragraphs": [
+    "Negli Stati Uniti e in Canada il weekend dal 18 al 20 dicembre è stato il migliore {incasso|0} della storia del cinema: circa 460 milioni di dollari. Il merito è dell'uscita contemporanea di *Avengers: Doomsday* e *Dune – Parte tre*, ribattezzata «Dunesday» sul modello del «Barbenheimer» del 2023.",
+    "Secondo la Disney, *Avengers: Doomsday* ha incassato 365 milioni e ha {superato|1} il record di *Spider-Man: Brand New Day*; la Warner Bros., che distribuisce *Dune*, ne ha dichiarati 78. In Italia e in Europa i due film sono usciti mercoledì 16 dicembre: nei primi cinque giorni il film Marvel ha fatto quasi 16 milioni di euro, la miglior partenza del 2026, mentre *Dune* è rimasto poco sopra i 3 milioni.",
+    "Nel mondo l'incasso totale si avvicina a 1,2 miliardi di dollari. Le {recensioni|2} però sono tiepide: il *Guardian* ha definito il film Marvel uno dei peggiori della serie, per colpi di scena un po' ridicoli, mentre *Dune* è stato accolto meglio, anche se senza entusiasmo. Nel film Robert Downey Jr. interpreta il Dottor Destino, uno scienziato che {minaccia|3} il multiverso; in *Dune* Timothée Chalamet torna a essere Paul Atreides.",
+    "L'articolo ricorda che i due film sono molto diversi, benché li si confronti spesso: sono entrambi produzioni costose e {rivolte|4} a un pubblico enorme. Marvel punta ai 2 miliardi nel mondo, un risultato quasi scontato prima del Covid; da allora l'interesse per il {marchio|5} è calato parecchio."
+   ],
+   "words": [
+    [
+     "l'incasso",
+     "box office takings",
+     "Il weekend è stato il migliore incasso."
+    ],
+    [
+     "superare",
+     "to surpass",
+     "Ha superato il record."
+    ],
+    [
+     "la recensione",
+     "review",
+     "Le recensioni sono tiepide."
+    ],
+    [
+     "minacciare",
+     "to threaten",
+     "Minaccia il multiverso."
+    ],
+    [
+     "rivolto a",
+     "aimed at",
+     "Un film rivolto a un pubblico enorme."
+    ],
+    [
+     "il marchio",
+     "brand",
+     "L'interesse per il marchio è calato."
+    ]
+   ],
+   "gloss": {
+    "incassi": [
+     "takings",
+     ""
+    ],
+    "ribattezzata": [
+     "renamed",
+     ""
+    ],
+    "sul modello": [
+     "modelled on",
+     ""
+    ],
+    "merito": [
+     "credit",
+     ""
+    ],
+    "uscita": [
+     "release",
+     ""
+    ],
+    "contemporanea": [
+     "simultaneous",
+     ""
+    ],
+    "dichiarati": [
+     "reported",
+     ""
+    ],
+    "distribuisce": [
+     "distributes",
+     ""
+    ],
+    "partenza": [
+     "opening",
+     ""
+    ],
+    "poco sopra": [
+     "just over",
+     ""
+    ],
+    "si avvicina": [
+     "is approaching",
+     ""
+    ],
+    "miliardi": [
+     "billions",
+     ""
+    ],
+    "tiepide": [
+     "lukewarm",
+     ""
+    ],
+    "peggiori": [
+     "worst",
+     ""
+    ],
+    "colpi di scena": [
+     "plot twists",
+     ""
+    ],
+    "ridicoli": [
+     "ridiculous",
+     ""
+    ],
+    "accolto": [
+     "received",
+     ""
+    ],
+    "scienziato": [
+     "scientist",
+     ""
+    ],
+    "interpreta": [
+     "plays",
+     ""
+    ],
+    "torna": [
+     "returns",
+     ""
+    ],
+    "benché": [
+     "although",
+     ""
+    ],
+    "confronti": [
+     "compare",
+     ""
+    ],
+    "costose": [
+     "expensive",
+     ""
+    ],
+    "pubblico": [
+     "audience",
+     ""
+    ],
+    "punta": [
+     "aims",
+     ""
+    ],
+    "scontato": [
+     "taken for granted",
+     ""
+    ],
+    "calato": [
+     "dropped",
+     ""
+    ],
+    "parecchio": [
+     "a lot",
+     ""
+    ],
+    "weekend": [
+     "weekend",
+     ""
+    ],
+    "record": [
+     "record",
+     ""
+    ],
+    "serie": [
+     "series",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché «Dunesday»?",
+     [
+      "Perché i due film sono usciti insieme",
+      "Perché Dune è uscito di domenica",
+      "Perché è un film Marvel"
+     ],
+     0,
+     "È un nome nato dall'uscita contemporanea, come «Barbenheimer»."
+    ],
+    [
+     "Quale film ha incassato di più nel weekend?",
+     [
+      "Dune – Parte tre",
+      "Avengers: Doomsday",
+      "Spider-Man"
+     ],
+     1,
+     "Avengers: Doomsday: 365 milioni contro 78."
+    ],
+    [
+     "«___ i due film sono molto diversi, il pubblico li confronta.» Quale connettivo spiega il fatto in modo ovvio?",
+     [
+      "Siccome",
+      "Benché",
+      "Sebbene"
+     ],
+     0,
+     "Siccome + indicativo: causa."
+    ]
+   ],
+   "tellKevin": "«Hai già visto Dune – Parte tre?» Poi: «Dato che Marvel è in calo, preferisco Dune.»"
+  },
+  {
+   "title": "Scalare l'Everest da solo, in inverno e senza ossigeno",
+   "img": "gym",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 7,
+   "desc": "Jost Kobusch tenta una scalata che nessuno ha mai completato: la cresta ovest dell'Everest d'inverno, in solitaria.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/20/everest-inverno-jost-kobusch/",
+   "why": "Sfida, limiti e coraggio: un tema perfetto per parlare di ciò che fai «nonostante» la paura.",
+   "paragraphs": [
+    "Il 22 dicembre l'alpinista tedesco Jost Kobusch, 34 anni, proverà a fare qualcosa che nessuno ha mai fatto: salire sull'Everest in inverno, dalla cresta ovest, da solo e senza ossigeno {supplementare|0}. Sarà il suo quarto tentativo, dopo quelli del 2019, del 2021 e del 2024.",
+    "Kobusch non è un principiante: nel 2016, a 23 anni, è diventato il più giovane tedesco in cima all'Annapurna senza sherpa né bombole. Sull'Everest però è sempre stato fermato. Nel 2019 si è fermato a 7.366 metri per un {legamento|1} del piede e per il vento; nel 2021 a 6.464 metri per le raffiche; nel 2024 ha stabilito il record invernale sulla cresta ovest, 7.537 metri, ma non è salito oltre perché non era abbastanza {acclimatato|2}. Poi un terremoto in Tibet ha provocato delle valanghe e lui ha rimandato di un anno.",
+    "Poco prima della partenza gli hanno trovato un'infezione respiratoria a Lukla, in Nepal. Dopo alcuni giorni di cure è tornato al campo base, che in questa stagione è quasi vuoto: in primavera ci passano quasi mille persone.",
+    "I rischi sono enormi. Sulla cresta ovest sono arrivate in cima circa trenta persone, e tre sono morte durante la discesa; in inverno ce l'hanno fatta in quindici, tutti per altre vie. In vetta possono esserci più di 35 gradi sotto zero e il vento supera i 150 chilometri orari. Reinhold Messner ha criticato queste imprese, che considera operazioni di {visibilità|3} lontane dal vero alpinismo; l'inglese Mick Fowler le trova pericolose. Altri, invece, ammirano la sua {ostinazione|4}. Si discute anche dei suoi post, spesso pieni di sponsor. Le possibilità di successo sono considerate molto basse: se il meteo lo permette, proverà prima a battere il suo record di quota, poi {deciderà|5} se tentare la vetta."
+   ],
+   "words": [
+    [
+     "supplementare",
+     "extra, supplemental",
+     "Ossigeno supplementare."
+    ],
+    [
+     "il legamento",
+     "ligament",
+     "Un legamento del piede."
+    ],
+    [
+     "acclimatato",
+     "acclimatised",
+     "Non era acclimatato."
+    ],
+    [
+     "la visibilità",
+     "publicity, visibility",
+     "Operazioni di visibilità."
+    ],
+    [
+     "l'ostinazione",
+     "stubbornness, persistence",
+     "Ammirano la sua ostinazione."
+    ],
+    [
+     "decidere",
+     "to decide",
+     "Deciderà se tentare la vetta."
+    ]
+   ],
+   "gloss": {
+    "alpinista": [
+     "mountaineer",
+     ""
+    ],
+    "tentativo": [
+     "attempt",
+     ""
+    ],
+    "principiante": [
+     "beginner",
+     ""
+    ],
+    "sherpa": [
+     "Sherpa",
+     ""
+    ],
+    "bombole": [
+     "oxygen tanks",
+     ""
+    ],
+    "fermato": [
+     "stopped",
+     ""
+    ],
+    "raffiche": [
+     "gusts",
+     ""
+    ],
+    "stabilito": [
+     "set",
+     ""
+    ],
+    "record": [
+     "record",
+     ""
+    ],
+    "terremoto": [
+     "earthquake",
+     ""
+    ],
+    "valanghe": [
+     "avalanches",
+     ""
+    ],
+    "rimandato": [
+     "postponed",
+     ""
+    ],
+    "infezione": [
+     "infection",
+     ""
+    ],
+    "respiratoria": [
+     "respiratory",
+     ""
+    ],
+    "cure": [
+     "treatment",
+     ""
+    ],
+    "campo base": [
+     "base camp",
+     ""
+    ],
+    "rischi": [
+     "risks",
+     ""
+    ],
+    "cresta": [
+     "ridge",
+     ""
+    ],
+    "discesa": [
+     "descent",
+     ""
+    ],
+    "vetta": [
+     "summit",
+     ""
+    ],
+    "vie": [
+     "routes",
+     ""
+    ],
+    "imprese": [
+     "feats",
+     ""
+    ],
+    "ammirano": [
+     "admire",
+     ""
+    ],
+    "pericolose": [
+     "dangerous",
+     ""
+    ],
+    "successo": [
+     "success",
+     ""
+    ],
+    "meteo": [
+     "weather",
+     ""
+    ],
+    "quota": [
+     "altitude",
+     ""
+    ],
+    "in solitaria": [
+     "solo",
+     ""
+    ],
+    "tedesco": [
+     "German",
+     ""
+    ],
+    "criticato": [
+     "criticised",
+     ""
+    ],
+    "sponsor": [
+     "sponsors",
+     ""
+    ],
+    "possibilità": [
+     "chances",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché nel 2024 Kobusch non è salito oltre i 7.537 metri?",
+     [
+      "Per il vento",
+      "Perché non era abbastanza acclimatato",
+      "Per un terremoto"
+     ],
+     1,
+     "Il terremoto è arrivato dopo, all'inizio del 2025."
+    ],
+    [
+     "Cosa pensa Messner di queste imprese?",
+     [
+      "Le ammira",
+      "Le considera operazioni di visibilità",
+      "Non le conosce"
+     ],
+     1,
+     "Le critica: lontane dal vero alpinismo."
+    ],
+    [
+     "«Non è salito perché non ___ acclimatato.» (imperfetto, fatto reale)",
+     [
+      "fosse",
+      "era",
+      "sarebbe"
+     ],
+     1,
+     "Perché + indicativo: la causa è un fatto."
+    ]
+   ],
+   "tellKevin": "«Saresti capace di salire sull'Everest?» Poi: «Siccome odio il freddo, io resto a letto con te.»"
+  },
+  {
+   "title": "È morto Frankie Valli, voce dei Four Seasons",
+   "img": "music",
+   "meta": "Da Il Post, 3 minuti",
+   "min": 5,
+   "desc": "Il cantante statunitense aveva 92 anni: il suo falsetto ha segnato gli anni Sessanta.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/21/frankie-valli-morto/",
+   "why": "Musica e cultura pop: la voce di «Can't Take My Eyes Off You» e di «Grease».",
+   "paragraphs": [
+    "Il cantante statunitense Frankie Valli è morto a 92 anni. Era diventato famoso negli anni Sessanta come voce principale dei Four Seasons, uno dei gruppi di maggior successo di quell'epoca, grazie a un {falsetto|0} molto acuto che rese celebri in tutto il mondo canzoni come *Sherry*, *Big Girls Don't Cry* e *Walk Like a Man*.",
+    "Dalla metà degli anni Sessanta portò avanti anche una carriera da solista. Tra i suoi brani c'è *Can't Take My Eyes Off You*, che negli anni successivi fu resa ancora più celebre da altri artisti, tra cui Gloria Gaynor, e *My Eyes Adored You*. Nel 1978 cantò *Grease*, scritta da Barry Gibb per il {film|1} omonimo.",
+    "La storia di Valli e dei Four Seasons ha ispirato il musical *Jersey Boys*, che debuttò a Broadway nel 2005 e diventò uno degli spettacoli più longevi della storia del teatro americano. Nel 2014 Clint Eastwood ne ha tratto un film. Chi ama la musica {d'epoca|2} lo ricorda soprattutto per quella voce, che molti hanno provato a imitare."
+   ],
+   "words": [
+    [
+     "il falsetto",
+     "falsetto",
+     "Un falsetto molto acuto."
+    ],
+    [
+     "omonimo",
+     "of the same name",
+     "Il film omonimo."
+    ],
+    [
+     "d'epoca",
+     "vintage, period",
+     "Musica d'epoca."
+    ]
+   ],
+   "gloss": {
+    "cantante": [
+     "singer",
+     ""
+    ],
+    "statunitense": [
+     "American",
+     ""
+    ],
+    "famoso": [
+     "famous",
+     ""
+    ],
+    "voce principale": [
+     "lead voice",
+     ""
+    ],
+    "gruppi": [
+     "groups",
+     ""
+    ],
+    "successo": [
+     "success",
+     ""
+    ],
+    "acuto": [
+     "high-pitched",
+     ""
+    ],
+    "celebri": [
+     "famous",
+     ""
+    ],
+    "metà": [
+     "middle",
+     ""
+    ],
+    "carriera": [
+     "career",
+     ""
+    ],
+    "solista": [
+     "solo artist",
+     ""
+    ],
+    "brani": [
+     "songs",
+     ""
+    ],
+    "successivi": [
+     "following",
+     ""
+    ],
+    "scritta": [
+     "written",
+     ""
+    ],
+    "ispirato": [
+     "inspired",
+     ""
+    ],
+    "debuttò": [
+     "debuted",
+     ""
+    ],
+    "spettacoli": [
+     "shows",
+     ""
+    ],
+    "longevi": [
+     "long-running",
+     ""
+    ],
+    "teatro": [
+     "theatre",
+     ""
+    ],
+    "imitare": [
+     "to imitate",
+     ""
+    ],
+    "canzoni": [
+     "songs",
+     ""
+    ],
+    "epoca": [
+     "era",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Come era famoso Valli?",
+     [
+      "Per il falsetto",
+      "Per la chitarra",
+      "Per i film"
+     ],
+     0,
+     "Un falsetto molto acuto."
+    ],
+    [
+     "Cosa ha ispirato la storia dei Four Seasons?",
+     [
+      "Un romanzo",
+      "Il musical Jersey Boys",
+      "Un documentario"
+     ],
+     1,
+     "Jersey Boys, a Broadway dal 2005."
+    ],
+    [
+     "«Poiché Valli ___ famoso, tutti lo conoscono.» Quale forma?",
+     [
+      "è",
+      "sia",
+      "fosse"
+     ],
+     0,
+     "Poiché + indicativo."
+    ]
+   ],
+   "tellKevin": "«Conosci Can't Take My Eyes Off You?» Poi: «Visto che è una canzone vecchia, la cantiamo in tram.»"
+  }
+ ],
+ "grammar": {
+  "id": "conn-caus",
+  "b2": "conn-caus",
+  "title": "«Siccome piove, resto»: i connettivi causali",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Per spiegare un motivo: perché sei in ritardo, perché Kevin non esce dal letto. Il punto delicato è la scelta del connettivo e del modo: di regola l'indicativo, il congiuntivo solo in «non perché… ma perché».",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Proposizioni causali»",
+    "https://www.treccani.it/enciclopedia/proposizioni-causali_(La-grammatica-italiana)/"
+   ],
+   [
+    "Treccani, Vocabolario, «siccome»",
+    "https://www.treccani.it/vocabolario/siccome/"
+   ],
+   [
+    "Treccani, Vocabolario, «poiché»",
+    "https://www.treccani.it/vocabolario/poiche/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Una frase *causale* dice la causa di ciò che dice la principale. Secondo Treccani i connettivi sono *perché, siccome, poiché, giacché* e le locuzioni *dato che, visto che, dal momento che, per il fatto che, in quanto*. Il modo è di solito l'*indicativo*: «Andrò al cinema da solo, dato che tu non vuoi venirci»."
+   ],
+   [
+    "Come è costruita la frase",
+    "*Siccome / poiché* + indicativo, di solito *prima* della principale: «Siccome non pensavo di incontrarti, ti ho scritto un biglietto» (Treccani). Quando la causale viene *dopo* la principale, il Vocabolario dice che si preferisce *perché*: «Ti chiamo più tardi, perché vorrei parlarti». Registro: *siccome* è più colloquiale di *poiché* e *giacché*."
+   ],
+   [
+    "Il congiuntivo (e le forme implicite)",
+    "Il congiuntivo compare in «non perché… ma perché»: «Non supera quello scoglio non perché non ne *sia* capace, ma perché non vuole» (Treccani). Si può anche rendere la causa con una forma implicita: *per* + infinito passato («per essere stato troppo buono»), gerundio («Conoscendolo, so che si comporterà bene»; «Avendo analizzato a lungo la proposta, ho deciso di non accettare») o participio («Svegliato da un suono brusco, sobbalzò»)."
+   ],
+   [
+    "Quando NON si usa",
+    "Non mettere il congiuntivo dopo *dato che / siccome / poiché*: la causa è un fatto, quindi indicativo. Non usare *poiché* dopo la principale quando vuoi un tono naturale: meglio *perché*. Per «poiché» nel senso di «dopo che» (temporale) Treccani dice che è antico e letterario: non usarlo così. Le altre sfumature (per esempio *giacché* e *in quanto*) non sono nelle pagine lette."
+   ]
+  ],
+  "forms": {
+   "cap": "I connettivi causali e il modo del verbo",
+   "head": [
+    "Connettivo",
+    "Modo",
+    "Posizione",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "siccome, poiché",
+     "indicativo",
+     "di solito prima",
+     "Siccome piove, resto a letto."
+    ],
+    [
+     "dato che, visto che",
+     "indicativo",
+     "prima o dopo",
+     "Dato che non vuoi, vado da sola."
+    ],
+    [
+     "perché",
+     "indicativo",
+     "di solito dopo",
+     "Resto a casa, perché piove."
+    ],
+    [
+     "non perché… ma perché",
+     "congiuntivo + indicativo",
+     "—",
+     "Non perché sia stanca, ma perché fa freddo."
+    ],
+    [
+     "gerundio / per + inf. passato",
+     "implicito",
+     "—",
+     "Avendo dormito poco, sono stanca."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Siccome sia tardi, vado a letto.",
+    "Siccome è tardi, vado a letto.",
+    "Siccome vuole l'indicativo: la causa è un fatto."
+   ],
+   [
+    "Resto a casa, siccome piove.",
+    "Siccome piove, resto a casa. / Resto a casa perché piove.",
+    "Siccome di solito sta prima della principale; dopo si preferisce perché."
+   ],
+   [
+    "Non resto perché è tardi, ma perché mi annoio.",
+    "Non resto perché sia tardi, ma perché mi annoio.",
+    "Nel «non perché… ma perché» la causa negata va al congiuntivo (Treccani)."
+   ],
+   [
+    "Lascio decidere a te, poiché la pensi così.",
+    "Lascio decidere a te perché la pensi così.",
+    "Dopo la principale il Vocabolario preferisce «perché»."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Lavoro",
+    "gloss": "siccome + indicativo",
+    "ex": [
+     [
+      "[[Siccome la riunione è lunga, porto uno snack|conn-caus]].",
+      "Since the meeting is long, I'm bringing a snack."
+     ],
+     [
+      "[[Dato che il capo è nervoso, parlo poco|conn-caus]].",
+      "Since the boss is nervous, I talk little."
+     ]
+    ]
+   },
+   {
+    "h": "Con Kevin",
+    "gloss": "perché dopo la principale",
+    "ex": [
+     [
+      "Non esco [[perché fa freddo|conn-caus]] e Kevin è sotto le coperte.",
+      "I'm not going out because it's cold and Kevin is under the covers."
+     ],
+     [
+      "[[Non perché sia pigro, ma perché ama il letto|conn-caus]].",
+      "Not because he's lazy, but because he loves bed."
+     ]
+    ]
+   },
+   {
+    "h": "Forme implicite",
+    "gloss": "gerundio",
+    "ex": [
+     [
+      "[[Avendo dormito poco, sono stanca|conn-caus]].",
+      "Having slept little, I'm tired."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Siccome ___ (fare) freddo, resto sotto le coperte.",
+    "ans": [
+     "fa"
+    ],
+    "label": "Completa",
+    "why": "Siccome + indicativo."
+   },
+   {
+    "type": "coniuga",
+    "q": "Dato che Kevin ___ (dormire) ancora, faccio colazione da sola.",
+    "ans": [
+     "dorme"
+    ],
+    "label": "Completa",
+    "why": "Dato che + indicativo."
+   },
+   {
+    "type": "coniuga",
+    "q": "Non esco non perché ___ (essere, io) stanca, ma perché ho un film da vedere.",
+    "ans": [
+     "sia"
+    ],
+    "label": "Completa",
+    "why": "Non perché + congiuntivo (Treccani)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con «siccome»: Piove. Resto a casa.",
+    "ans": [
+     "Siccome piove, resto a casa."
+    ],
+    "why": "Siccome + indicativo, prima della principale."
+   },
+   {
+    "type": "trasforma",
+    "q": "Metti la causa dopo la principale: Siccome è tardi, vado a dormire.",
+    "ans": [
+     "Vado a dormire perché è tardi."
+    ],
+    "why": "Dopo la principale: perché."
+   },
+   {
+    "type": "trasforma",
+    "q": "Rendi implicita con il gerundio: Poiché ho dormito poco, sono stanca.",
+    "ans": [
+     "Avendo dormito poco, sono stanca.",
+     "Sono stanca avendo dormito poco."
+    ],
+    "why": "Stesso soggetto: gerundio passato."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "Siccome sia tardi, andiamo.",
+     "Siccome è tardi, andiamo.",
+     "Siccome sarebbe tardi, andiamo."
+    ],
+    "correct": 1,
+    "why": "Siccome vuole l'indicativo."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su un motivo per cui oggi non fai qualcosa: una con siccome o dato che, una con non perché… ma perché."
+   }
+  ],
+  "week": [
+   [
+    "conn-conc",
+    "Ieri, lunedì",
+    "«Benché sia tardi, resto»",
+    "Benché + congiuntivo."
+   ],
+   [
+    "ipot-misto",
+    "Domenica",
+    "«Se avessi studiato, ora sarei laureata»",
+    "Periodo ipotetico misto."
+   ],
+   [
+    "ipot-3",
+    "Sabato",
+    "«Se l'avessi saputo, sarei venuta»",
+    "Trapassato + condizionale passato."
+   ]
+  ],
+  "next": [
+   "Le conseguenze: cosicché, tanto che",
+   "Connettivi consecutivi e modo del verbo"
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Perché non ti alzi mai prima delle undici?",
+    "why": "Dalla grammatica del giorno.",
+    "phrases": [
+     [
+      "[[Siccome fa freddo, resto a letto|conn-caus]].",
+      "Since it's cold, I stay in bed."
+     ],
+     [
+      "[[Non perché sia pigro, ma perché sto bene qui|conn-caus]].",
+      "Not because I'm lazy, but because I'm comfortable here."
+     ],
+     [
+      "Penso che sia una questione di abitudine.",
+      "I think it's a matter of habit."
+     ]
+    ],
+    "followups": [
+     "Quando ti alzi nei giorni di lavoro?",
+     "Cosa ti fa uscire dal letto?",
+     "Facciamo colazione insieme?"
+    ]
+   },
+   {
+    "q": "Vedremo Dune – Parte tre o Avengers?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "[[Dato che Avengers ha recensioni tiepide, scelgo Dune|conn-caus]].",
+      "Since Avengers has lukewarm reviews, I choose Dune."
+     ],
+     [
+      "Credo che Chalamet sia bravo.",
+      "I think Chalamet is good."
+     ],
+     [
+      "[[Avendo visto il secondo, voglio il terzo|conn-caus]].",
+      "Having seen the second, I want the third."
+     ]
+    ],
+    "followups": [
+     "Hai visto i precedenti?",
+     "Popcorn dolci o salati?",
+     "Andiamo di sera?"
+    ]
+   },
+   {
+    "q": "Salire sull'Everest d'inverno: pazzia o coraggio?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "[[Non lo farei, perché ho paura del freddo|conn-caus]].",
+      "I wouldn't do it, because I'm afraid of the cold."
+     ],
+     [
+      "Secondo me è una questione di ostinazione.",
+      "I think it's a matter of stubbornness."
+     ],
+     [
+      "[[Siccome è pericoloso, lo guardo da casa|conn-caus]].",
+      "Since it's dangerous, I watch from home."
+     ]
+    ],
+    "followups": [
+     "Quale sfida faresti tu?",
+     "Hai mai fatto trekking?",
+     "Cosa ti spaventa di più?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "[[Siccome Kevin ha freddo, non esce dalle coperte|conn-caus]].",
+    "Since Kevin is cold, he doesn't leave the covers."
+   ],
+   [
+    "[[Non perché sia stanco, ma perché ama il divano|conn-caus]].",
+    "Not because he's tired, but because he loves the sofa."
+   ],
+   [
+    "[[Avendo dormito dodici ore, Kevin chiede un riposino|conn-caus]].",
+    "Having slept twelve hours, Kevin asks for a nap."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Siccome piove, resto a casa.",
+   "Dato che è tardi, ordiniamo la pizza.",
+   "Non perché sia stanca, ma perché fa freddo.",
+   "Avendo dormito poco, prendo un caffè.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Perché ti piace il tuo lavoro, nonostante tutto?",
+    "siccome, dato che"
+   ],
+   [
+    "Che film vedresti volentieri al cinema, e perché?",
+    "dato che, perché"
+   ],
+   [
+    "Faresti una sfida estrema? Perché sì o perché no?",
+    "non perché… ma perché"
+   ],
+   [
+    "Quale canzone vecchia ti piace, e perché?",
+    "visto che, credo che"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al cinema",
+   "Chiedi due biglietti per Dune.",
+   [
+    "Buonasera, due biglietti per Dune, per favore.",
+    "Dato che è lungo, c'è l'intervallo?",
+    "Grazie, buona serata!"
+   ]
+  ],
+  [
+   "In libreria",
+   "Chiedi un libro di alpinismo.",
+   [
+    "Scusi, avete libri sull'Everest?",
+    "Siccome ho poco tempo, ne vorrei uno breve.",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "In negozio di dischi",
+   "Chiedi un disco dei Four Seasons.",
+   [
+    "Buongiorno, avete qualcosa dei Four Seasons?",
+    "Visto che non li conosco, quale consiglia?",
+    "Grazie!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi uno sconto.",
+   [
+    "Buongiorno, la giacca è ancora disponibile?",
+    "Siccome ci sono dei difetti, fa 30?",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Maria e Giulia sono ___ in palestra stamattina.",
+    [
+     "andate",
+     "andati",
+     "andata"
+    ],
+    0,
+    "Soggetto femminile plurale con essere: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Stasera cena ___ casa di Kevin e poi andiamo ___ cinema.",
+    [
+     "a … al",
+     "in … al",
+     "a … in"
+    ],
+    0,
+    "«A casa di» e «al cinema».",
+    "a-in-luoghi"
+   ],
+   [
+    "Credo che il film ___ troppo lungo.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «credo che» serve il congiuntivo.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Non resto non perché ___ stanca, ma perché ho fame.",
+    [
+     "sia",
+     "sono",
+     "sarei"
+    ],
+    0,
+    "Nel «non perché… ma perché» la causa negata va al congiuntivo.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se ___ il tempo, verrei al cinema con voi.",
+    [
+     "avessi",
+     "avrei",
+     "ho"
+    ],
+    0,
+    "Dopo «se» (ipotesi irreale) l'imperfetto congiuntivo, non il condizionale.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Since it's cold, I'm staying",
+   "Siccome fa freddo, resto."
+  ],
+  [
+   "Since you don't want to",
+   "Dato che non vuoi."
+  ],
+  [
+   "Not because I'm tired, but because…",
+   "Non perché sia stanca, ma perché…"
+  ],
+  [
+   "The box office",
+   "L'incasso."
+  ],
+  [
+   "Persistence, stubbornness",
+   "L'ostinazione."
+  ],
+  [
+   "A lukewarm review",
+   "Una recensione tiepida."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: Il Post (20-21 dicembre): le pagine sono state lette come riassunti e riscritte con parole mie (non copiate), con link all'originale; solo 3 articoli oggi. Grammatica (connettivi causali) verificata su Treccani: La grammatica italiana «Proposizioni causali», Vocabolario «siccome» e «poiché»; nessun thread Reddit o pagina Crusca letto. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
