@@ -1,0 +1,1223 @@
+{
+ "version": 2,
+ "date": "2026-12-23",
+ "dateLabel": "Mercoledì 23 dicembre",
+ "greeting": {
+  "lede": "Buongiorno! Oggi Avengers incassa tanto e piace poco, Mogol riprende i diritti su Battisti e un'indagine svela i falsi Picasso. In più i connettivi consecutivi: «così… che», «troppo… per», per dire la conseguenza.",
+  "notes": [
+   [
+    "Com'è andato ieri? Cosa ti aspetta oggi, mercoledì?",
+    "diario"
+   ],
+   [
+    "Cosa fa Kevin così tanto che non lo vedi mai?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Congiuntivo, andata/andato, «a» o «in». 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Film flop, Battisti e conseguenze con Kevin",
+   "desc": "Prompt e prese in giro con così… che.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato ieri? Cosa ti aspetta oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Avengers incassa tanto e piace poco",
+   "desc": "Un flop da un miliardo.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "gr",
+   "title": "«Era così stanca che…»",
+   "desc": "I connettivi consecutivi.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona in fila quale film ha amato di più.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Mogol e Battisti, la lite finisce",
+   "desc": "Diritti, canzoni e tribunali.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "music"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andato ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Falsi Picasso in Europa",
+   "desc": "Un'indagine tra mostre e carabinieri.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "art"
+  }
+ ],
+ "articles": [
+  {
+   "title": "«Avengers: Doomsday» incassa tanto e piace poco",
+   "img": "cinema",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Il film Marvel ha quasi raggiunto il miliardo di dollari in un weekend, ma critica e pubblico sono freddi.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/22/avengers-doomsday-incassi-stroncature/",
+   "why": "Cinema e numeri: un caso perfetto per parlare di conseguenze («così… che», «tanto che») con Kevin.",
+   "paragraphs": [
+    "Nel primo weekend in tutto il mondo *Avengers: Doomsday* ha {incassato|0} quasi un miliardo di dollari ed è già sesto tra i film di maggior successo dell'anno. Con le vacanze di Natale davanti potrebbe arrivare a due miliardi, o poco meno, ed entrare tra i cinque incassi più alti della storia del cinema.",
+    "Il gradimento, però, è così basso che il film viene paragonato ai peggiori titoli Marvel: su Rotten Tomatoes solo il 39% dei critici è positivo, su Letterboxd la media è 2,9 su 5 e il {CinemaScore|1} è B, uno dei voti più bassi mai presi da un film dello studio.",
+    "Dopo l'uscita sono emersi racconti di una produzione {caotica|2}: sceneggiatura riscritta di continuo, registi con indicazioni contrastanti, attori tenuti in attesa per settimane. Alan Cumming e Ian McKellen hanno ammesso di non aver capito la trama prima di vedere il film, e Chris Hemsworth ha detto che la sua scena più importante era stata scritta il giorno prima delle riprese.",
+    "Per la Marvel il gradimento conta moltissimo, perché i film sono pianificati fino al 2042. Ora non è chiaro che ne sarà del sequel *Secret Wars*, e il precedente di *Star Wars: L'ascesa di Skywalker*, che fece un miliardo ma fu accolto così male da fermare la saga per sei anni, preoccupa lo studio."
+   ],
+   "words": [
+    [
+     "incassare",
+     "to earn at the box office",
+     "Il film ha incassato un miliardo."
+    ],
+    [
+     "il CinemaScore",
+     "audience grade",
+     "Il CinemaScore è B."
+    ],
+    [
+     "caotico",
+     "chaotic",
+     "Una produzione caotica."
+    ]
+   ],
+   "gloss": {
+    "weekend": [
+     "weekend",
+     ""
+    ],
+    "successo": [
+     "success",
+     ""
+    ],
+    "vacanze": [
+     "holidays",
+     ""
+    ],
+    "poco meno": [
+     "a little less",
+     ""
+    ],
+    "gradimento": [
+     "approval rating",
+     ""
+    ],
+    "paragonato": [
+     "compared",
+     ""
+    ],
+    "peggiori": [
+     "worst",
+     ""
+    ],
+    "critici": [
+     "critics",
+     ""
+    ],
+    "media": [
+     "average",
+     ""
+    ],
+    "voti": [
+     "grades",
+     ""
+    ],
+    "uscita": [
+     "release",
+     ""
+    ],
+    "emersi": [
+     "emerged",
+     ""
+    ],
+    "racconti": [
+     "accounts",
+     ""
+    ],
+    "sceneggiatura": [
+     "screenplay",
+     ""
+    ],
+    "riscritta": [
+     "rewritten",
+     ""
+    ],
+    "registi": [
+     "directors",
+     ""
+    ],
+    "contrastanti": [
+     "conflicting",
+     ""
+    ],
+    "in attesa": [
+     "waiting",
+     ""
+    ],
+    "ammesso": [
+     "admitted",
+     ""
+    ],
+    "trama": [
+     "plot",
+     ""
+    ],
+    "riprese": [
+     "filming",
+     ""
+    ],
+    "pianificati": [
+     "planned",
+     ""
+    ],
+    "sequel": [
+     "sequel",
+     ""
+    ],
+    "precedente": [
+     "precedent",
+     ""
+    ],
+    "saga": [
+     "saga",
+     ""
+    ],
+    "accolto": [
+     "received",
+     ""
+    ],
+    "preoccupa": [
+     "worries",
+     ""
+    ],
+    "studio": [
+     "studio",
+     ""
+    ],
+    "stroncature": [
+     "harsh reviews",
+     ""
+    ],
+    "storia": [
+     "history",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché la Marvel è preoccupata?",
+     [
+      "Il film non piace e il sequel è a rischio",
+      "Il film ha incassato poco",
+      "Gli attori sono troppo pagati"
+     ],
+     0,
+     "Incassi alti ma gradimento basso."
+    ],
+    [
+     "Cosa ha detto Hemsworth?",
+     [
+      "Che la scena più importante è stata scritta il giorno prima",
+      "Che il film è un capolavoro",
+      "Che ha rifiutato il ruolo"
+     ],
+     0,
+     "Dal terzo paragrafo."
+    ],
+    [
+     "«Il film è così lungo ___ io mi sono addormentata.» Quale parola manca?",
+     [
+      "che",
+      "da",
+      "perché"
+     ],
+     0,
+     "Correlativo «così… che» (Treccani)."
+    ]
+   ],
+   "tellKevin": "«Il film ha incassato così tanto che la Marvel è contenta, ma piace così poco che gli attori scappano. Lo vediamo lo stesso?»"
+  },
+  {
+   "title": "Mogol ha di nuovo i diritti sulle canzoni scritte per Battisti",
+   "img": "music",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 7,
+   "desc": "La Corte d'appello di Roma dà ragione al paroliere: finisce una delle liti più lunghe della musica italiana.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/22/mogol-diritti-canzoni-battisti/",
+   "why": "Musica italiana e storia culturale: Battisti e Mogol, canzoni che conosci anche tu.",
+   "paragraphs": [
+    "La Corte d'appello di Roma ha stabilito che Mogol, nome di nascita Giulio Rapetti, può gestire da solo la sua quota dei diritti sulle canzoni scritte per Lucio Battisti. Può anche sciogliere il contratto con Acqua Azzurra, la società che amministra il {repertorio|0} del duo.",
+    "I giudici hanno confermato la sentenza del 2021: la società non aveva fatto abbastanza per far fruttare le canzoni. Hanno invece respinto la richiesta di Luca Battisti, figlio del cantante, che voleva sciogliere il contratto a sua volta. La sentenza può ancora essere contestata in Cassazione.",
+    "La collaborazione tra i due durò dal 1965 al 1980 e produsse brani come *Il tempo di morire*, *Ancora tu* ed *Emozioni*. Nel 1969 fondarono Acqua Azzurra per essere indipendenti dalla Ricordi. Dopo la morte di Battisti, nel 1998, la moglie ebbe una linea molto {restrittiva|1}: niente pubblicità, film o streaming.",
+    "Nel 2016 il tribunale di Milano riconobbe a Mogol un risarcimento di 2,8 milioni di euro. La società non riuscì a pagare e finì in {liquidazione|2}; dal 2019 i compensi dello streaming passano dalla SIAE e gli album sono arrivati sulle piattaforme digitali."
+   ],
+   "words": [
+    [
+     "il repertorio",
+     "catalogue of works",
+     "Il repertorio di 123 canzoni."
+    ],
+    [
+     "restrittivo",
+     "restrictive",
+     "Una linea restrittiva."
+    ],
+    [
+     "la liquidazione",
+     "winding-up",
+     "La società è in liquidazione."
+    ]
+   ],
+   "gloss": {
+    "corte": [
+     "court",
+     ""
+    ],
+    "appello": [
+     "appeal",
+     ""
+    ],
+    "stabilito": [
+     "ruled",
+     ""
+    ],
+    "paroliere": [
+     "lyricist",
+     ""
+    ],
+    "quota": [
+     "share",
+     ""
+    ],
+    "diritti": [
+     "rights",
+     ""
+    ],
+    "gestire": [
+     "to manage",
+     ""
+    ],
+    "sciogliere": [
+     "to terminate",
+     ""
+    ],
+    "contratto": [
+     "contract",
+     ""
+    ],
+    "società": [
+     "company",
+     ""
+    ],
+    "amministra": [
+     "manages",
+     ""
+    ],
+    "giudici": [
+     "judges",
+     ""
+    ],
+    "sentenza": [
+     "ruling",
+     ""
+    ],
+    "fruttare": [
+     "to make profitable",
+     ""
+    ],
+    "respinto": [
+     "rejected",
+     ""
+    ],
+    "richiesta": [
+     "request",
+     ""
+    ],
+    "figlio": [
+     "son",
+     ""
+    ],
+    "contestata": [
+     "challenged",
+     ""
+    ],
+    "brani": [
+     "songs",
+     ""
+    ],
+    "fondarono": [
+     "founded",
+     ""
+    ],
+    "morte": [
+     "death",
+     ""
+    ],
+    "moglie": [
+     "wife",
+     ""
+    ],
+    "pubblicità": [
+     "advertising",
+     ""
+    ],
+    "risarcimento": [
+     "compensation",
+     ""
+    ],
+    "tribunale": [
+     "court",
+     ""
+    ],
+    "compensi": [
+     "fees",
+     ""
+    ],
+    "piattaforme": [
+     "platforms",
+     ""
+    ],
+    "lite": [
+     "dispute",
+     ""
+    ],
+    "canzoni": [
+     "songs",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Cosa ha deciso la Corte d'appello?",
+     [
+      "Mogol può gestire la sua quota dei diritti",
+      "Battisti vince la causa",
+      "Acqua Azzurra riceve più soldi"
+     ],
+     0,
+     "Primo paragrafo."
+    ],
+    [
+     "Cosa non voleva la moglie di Battisti?",
+     [
+      "Pubblicità, film e streaming",
+      "Concerti",
+      "Nuovi album"
+     ],
+     0,
+     "Terzo paragrafo."
+    ],
+    [
+     "«La società era così inattiva ___ non pagò.» Cosa manca?",
+     [
+      "che",
+      "da",
+      "perché"
+     ],
+     0,
+     "«Così… che» + indicativo."
+    ]
+   ],
+   "tellKevin": "«Hanno litigato per anni, tanto che le canzoni non erano su Spotify. Quale Battisti ci piace di più?»"
+  },
+  {
+   "title": "Una grande indagine sulle opere d'arte false in Europa",
+   "img": "art",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Italia, Francia e Belgio indagano su una rete che vendeva falsi Picasso, Dalí e Miró anche in mostre vere.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/22/oper-arte-false-europa-indagine/",
+   "why": "Arte, mostre e un caso quasi da serie tv: argomenti per una chiacchierata al museo.",
+   "paragraphs": [
+    "Le autorità di Italia, Francia e Belgio indagano su una presunta rete internazionale che avrebbe prodotto e venduto opere {contraffatte|0} attribuite a Picasso, Dalí, Miró e Matisse. Alcune sono state esposte in mostre vere.",
+    "Il caso più grave riguarda la mostra «Pablo Picasso, destini incrociati», aperta a maggio nel castello di Kérouzéré, in Bretagna. A dicembre i periti hanno controllato le opere e quasi tutte sono risultate false, così la mostra è stata chiusa e gran parte del materiale è stata {sequestrata|1}.",
+    "La polizia belga ha poi perquisito case e depositi, sequestrando tra 5.500 e 6.500 opere; non si sa quante siano false. Il principale sospettato è un cittadino belga non identificato, che alcuni giornali locali indicano come il curatore della mostra, morto all'inizio di dicembre.",
+    "L'indagine è partita all'inizio del 2026 dopo le segnalazioni dell'Italia. Nell'ottobre 2025 i carabinieri avevano sequestrato a Parma 21 opere attribuite a Dalí, e nel 2024 avevano smantellato una rete di {falsari|2} attiva in tutta Europa."
+   ],
+   "words": [
+    [
+     "contraffatto",
+     "counterfeit",
+     "Opere contraffatte."
+    ],
+    [
+     "sequestrare",
+     "to seize",
+     "La polizia ha sequestrato le opere."
+    ],
+    [
+     "il falsario",
+     "forger",
+     "Una rete di falsari."
+    ]
+   ],
+   "gloss": {
+    "autorità": [
+     "authorities",
+     ""
+    ],
+    "indagano": [
+     "are investigating",
+     ""
+    ],
+    "presunta": [
+     "alleged",
+     ""
+    ],
+    "rete": [
+     "network",
+     ""
+    ],
+    "venduto": [
+     "sold",
+     ""
+    ],
+    "attribuite": [
+     "attributed to",
+     ""
+    ],
+    "esposte": [
+     "displayed",
+     ""
+    ],
+    "mostre": [
+     "exhibitions",
+     ""
+    ],
+    "castello": [
+     "castle",
+     ""
+    ],
+    "periti": [
+     "experts",
+     ""
+    ],
+    "controllato": [
+     "checked",
+     ""
+    ],
+    "falsa": [
+     "fake",
+     ""
+    ],
+    "chiusa": [
+     "closed",
+     ""
+    ],
+    "polizia": [
+     "police",
+     ""
+    ],
+    "perquisito": [
+     "searched",
+     ""
+    ],
+    "depositi": [
+     "warehouses",
+     ""
+    ],
+    "sospettato": [
+     "suspect",
+     ""
+    ],
+    "cittadino": [
+     "citizen",
+     ""
+    ],
+    "curatore": [
+     "curator",
+     ""
+    ],
+    "segnalazioni": [
+     "reports",
+     ""
+    ],
+    "carabinieri": [
+     "carabinieri",
+     ""
+    ],
+    "smantellato": [
+     "dismantled",
+     ""
+    ],
+    "attiva": [
+     "active",
+     ""
+    ],
+    "indagine": [
+     "investigation",
+     ""
+    ],
+    "opere": [
+     "works",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Dove era la mostra su Picasso?",
+     [
+      "In un castello in Bretagna",
+      "A Parma",
+      "A Liegi"
+     ],
+     0,
+     "Secondo paragrafo."
+    ],
+    [
+     "Quante opere ha sequestrato la polizia belga?",
+     [
+      "Tra 5.500 e 6.500",
+      "21",
+      "Circa 100"
+     ],
+     0,
+     "Terzo paragrafo."
+    ],
+    [
+     "«Le opere erano così simili agli originali ___ nessuno se n'è accorto.»",
+     [
+      "che",
+      "da",
+      "per"
+     ],
+     0,
+     "Così… che."
+    ]
+   ],
+   "tellKevin": "«Dato che sono falsi, la mostra è chiusa. Ma sono così belli che io li appenderei in salotto.»"
+  }
+ ],
+ "grammar": {
+  "id": "conn-cons",
+  "b2": "conn-cons",
+  "title": "«Era così stanca che si è addormentata»: i connettivi consecutivi",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Per dire la conseguenza di qualcosa: «Ho riso tanto che mi è venuto mal di pancia». Il punto da imparare è la costruzione con il correlativo (così, tanto, talmente… che) e la forma implicita con da / per.",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Proposizioni consecutive»",
+    "https://www.treccani.it/enciclopedia/proposizioni-consecutive_(La-grammatica-italiana)/"
+   ],
+   [
+    "Treccani, Vocabolario, «sicché»",
+    "https://www.treccani.it/vocabolario/sicche/"
+   ],
+   [
+    "Treccani, Vocabolario, «cosicché»",
+    "https://www.treccani.it/vocabolario/cosicche/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Una frase *consecutiva* dice la *conseguenza* di ciò che dice la principale. Secondo Treccani la consecutiva esplicita ha di regola l'*indicativo*; in casi particolari possono comparire congiuntivo o condizionale. Quella implicita ha l'*infinito*."
+   ],
+   [
+    "Come è costruita la frase",
+    "Nella principale c'è di solito un *elemento anticipatorio* (così, tanto, talmente, tale, in modo tale) e poi arriva *che*: «Ho corso *talmente tanto che* mi è venuto il fiatone». Esempio con il congiuntivo dopo una principale negativa: «Non era così lontano che non *potesse* sentire i nostri discorsi» (Treccani)."
+   ],
+   [
+    "La forma implicita",
+    "Con lo stesso soggetto si può usare *da* o *per* + infinito, o *al punto di*: «Non è tanto furbo *da* mettere nel sacco anche me», «È troppo piccolo *per* viaggiare da solo», «Sono stanco *al punto di* piangere per nulla»."
+   ],
+   [
+    "Sicché e cosicché",
+    "Il Vocabolario spiega che *sicché* ha per lo più valore conclusivo («di modo che, e perciò, e quindi»): «non ho trovato nessuno, sicché ho fatto tutto da solo»; *cosicché* significa «e perciò, in conseguenza di ciò» e introduce di regola una coordinata. Entrambi si possono usare da soli con tono interrogativo («Sicché? Verrai o non verrai?»)."
+   ]
+  ],
+  "forms": {
+   "cap": "Come dire la conseguenza",
+   "head": [
+    "Costruzione",
+    "Modo",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "così / tanto / talmente … che",
+     "indicativo",
+     "Era così stanca che si è addormentata."
+    ],
+    [
+     "tale … che",
+     "indicativo",
+     "Aveva un tale sonno che non rispondeva."
+    ],
+    [
+     "troppo / tanto … da / per + infinito",
+     "infinito (stesso soggetto)",
+     "Sono troppo stanca per uscire."
+    ],
+    [
+     "al punto di + infinito",
+     "infinito",
+     "Ride al punto di piangere."
+    ],
+    [
+     "sicché, cosicché",
+     "indicativo (valore conclusivo)",
+     "Non c'era posto, sicché siamo tornati a casa."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Ho mangiato tanto di non riuscire a muovermi.",
+    "Ho mangiato tanto che non riesco a muovermi.",
+    "Dopo «tanto» serve «che» + verbo; «da» vuole l'infinito: tanto da non riuscire a muovermi."
+   ],
+   [
+    "Sono così stanca che di uscire.",
+    "Sono troppo stanca per uscire.",
+    "Forma implicita con per / da + infinito."
+   ],
+   [
+    "Kevin dorme tanto, sicché non lo vedo mai.",
+    "Kevin dorme tanto che non lo vedo mai. / Kevin dorme, sicché non lo vedo mai.",
+    "«Sicché» non ha il correlativo «tanto»: nella principale si sceglie una cosa o l'altra."
+   ],
+   [
+    "Era troppo tardi che siamo usciti.",
+    "Era troppo tardi per uscire.",
+    "Con «troppo» si usa «per» + infinito."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "così… che",
+    "ex": [
+     [
+      "[[Kevin dorme così tanto che non lo vedo mai|conn-cons]].",
+      "Kevin sleeps so much that I never see him."
+     ],
+     [
+      "[[Siamo stati sotto le coperte talmente a lungo che si è fatta sera|conn-cons]].",
+      "We stayed under the covers so long that evening came."
+     ]
+    ]
+   },
+   {
+    "h": "Lavoro",
+    "gloss": "troppo… per",
+    "ex": [
+     [
+      "[[Ho troppe email per rispondere a tutte oggi|conn-cons]].",
+      "I have too many emails to answer them all today."
+     ],
+     [
+      "La riunione è stata così lunga che ho perso il tram.",
+      "The meeting was so long that I missed the tram."
+     ]
+    ]
+   },
+   {
+    "h": "Tempo libero",
+    "gloss": "al punto di",
+    "ex": [
+     [
+      "[[Mi piace il vintage al punto di comprare tutto su Vinted|conn-cons]].",
+      "I like vintage so much I'd buy everything on Vinted."
+     ],
+     [
+      "Non c'era posto, [[sicché abbiamo ordinato la pizza a casa|conn-cons]].",
+      "There was no room, so we ordered pizza at home."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Ho riso così tanto che mi ___ (venire) mal di pancia.",
+    "ans": [
+     "è venuto"
+    ],
+    "label": "Completa",
+    "why": "Consecutiva esplicita: indicativo."
+   },
+   {
+    "type": "coniuga",
+    "q": "Il film era talmente lungo che ___ (io, addormentarsi) a metà.",
+    "ans": [
+     "mi sono addormentata",
+     "mi sono addormentato"
+    ],
+    "label": "Completa",
+    "why": "Indicativo passato prossimo."
+   },
+   {
+    "type": "coniuga",
+    "q": "Sono troppo stanca per ___ (uscire) stasera.",
+    "ans": [
+     "uscire"
+    ],
+    "label": "Completa",
+    "why": "Forma implicita: per + infinito."
+   },
+   {
+    "type": "trasforma",
+    "q": "Collega con «così… che»: Kevin è pigro. Non esce mai dal letto.",
+    "ans": [
+     "Kevin è così pigro che non esce mai dal letto.",
+     "Kevin è così pigro che non esce mai dal letto"
+    ],
+    "why": "Così + aggettivo + che + indicativo."
+   },
+   {
+    "type": "trasforma",
+    "q": "Rendi implicita con «da»: Ha tanto talento che potrebbe fare la cantante.",
+    "ans": [
+     "Ha tanto talento da poter fare la cantante.",
+     "Ha talento tanto da poter fare la cantante."
+    ],
+    "why": "Stesso soggetto: tanto… da + infinito."
+   },
+   {
+    "type": "trasforma",
+    "q": "Collega con «sicché»: Non c'erano biglietti. Siamo tornati a casa.",
+    "ans": [
+     "Non c'erano biglietti, sicché siamo tornati a casa.",
+     "Non c'erano biglietti sicché siamo tornati a casa."
+    ],
+    "why": "Sicché = e perciò, + indicativo."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "Sono troppo stanca che esco.",
+     "Sono troppo stanca per uscire.",
+     "Sono troppo stanca da uscire che."
+    ],
+    "correct": 1,
+    "why": "Troppo… per + infinito."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su qualcosa che ti piace o ti stanca: una con «così/tanto/talmente… che», una con «troppo… per» o «tanto… da»."
+   }
+  ],
+  "week": [
+   [
+    "conn-caus",
+    "Ieri, martedì",
+    "«Siccome piove, resto»",
+    "Causali: siccome, dato che."
+   ],
+   [
+    "conn-conc",
+    "Lunedì",
+    "«Benché sia tardi, resto»",
+    "Benché + congiuntivo."
+   ],
+   [
+    "ipot-misto",
+    "Domenica",
+    "«Se avessi studiato, ora sarei laureata»",
+    "Periodo ipotetico misto."
+   ]
+  ],
+  "next": [
+   "Le finali: affinché, perché + congiuntivo",
+   "Connettivi finali"
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Perché dormi così tanto?",
+    "why": "Dalla grammatica del giorno.",
+    "phrases": [
+     [
+      "[[Dormo così tanto che non mi accorgo del tempo|conn-cons]].",
+      "I sleep so much I lose track of time."
+     ],
+     [
+      "Credo che sia una questione di abitudine.",
+      "I think it's a matter of habit."
+     ],
+     [
+      "[[Sono troppo comoda per alzarmi|conn-cons]].",
+      "I'm too comfortable to get up."
+     ]
+    ],
+    "followups": [
+     "A che ora ti svegli di solito?",
+     "Facciamo colazione a letto?",
+     "Cosa ti fa alzare?"
+    ]
+   },
+   {
+    "q": "Vediamo Avengers, anche se piace poco?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "[[Il film è così discusso che voglio vederlo|conn-cons]].",
+      "The film is so talked about that I want to see it."
+     ],
+     [
+      "Dato che costa poco, andiamo di pomeriggio.",
+      "Since it's cheap, let's go in the afternoon."
+     ],
+     [
+      "Penso che sia troppo lungo.",
+      "I think it's too long."
+     ]
+    ],
+    "followups": [
+     "Hai visto i film precedenti?",
+     "Popcorn dolci o salati?",
+     "Chi è il tuo supereroe?"
+    ]
+   },
+   {
+    "q": "Quale canzone di Battisti canti sotto la doccia?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "[[Conosco Emozioni così bene che la canto a memoria|conn-cons]].",
+      "I know Emozioni so well I sing it by heart."
+     ],
+     [
+      "Mi piace la voce, benché sia vecchia scuola.",
+      "I like the voice, though it's old school."
+     ],
+     [
+      "Non è tanto bravo da vincere X Factor.",
+      "He's not good enough to win X Factor."
+     ]
+    ],
+    "followups": [
+     "Preferisci Battisti o i cantanti di oggi?",
+     "Ci porti a un concerto?",
+     "Qual è la canzone dei nostri anni?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "[[Kevin è così pigro che saluta il divano per nome|conn-cons]].",
+    "Kevin is so lazy he greets the sofa by name."
+   ],
+   [
+    "[[È troppo comodo per alzarsi, anche con la pizza in tavola|conn-cons]].",
+    "He's too comfortable to get up, even with pizza on the table."
+   ],
+   [
+    "Ha dormito tanto che il pigiama gli sta stretto.",
+    "He slept so much his pyjamas feel tight."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Sono così stanca che dormo in tram.",
+   "Ho troppo da fare per annoiarmi.",
+   "Non c'era posto, sicché siamo tornati a casa.",
+   "Credo che sia una bella idea.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Hai mai riso così tanto da avere male alla pancia? Quando?",
+    "così… che, tanto… da"
+   ],
+   [
+    "Cosa ti piace al punto di non riuscire a smettere?",
+    "al punto di, credo che"
+   ],
+   [
+    "Cosa sei troppo stanca per fare dopo il lavoro?",
+    "troppo… per"
+   ],
+   [
+    "Quale film è così famoso che tutti lo conoscono?",
+    "così… che, penso che"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al cinema",
+   "Chiedi due biglietti per un film che piace alla gente.",
+   [
+    "Buonasera, due biglietti, per favore.",
+    "È così lungo che c'è l'intervallo?",
+    "Grazie, buona serata!"
+   ]
+  ],
+  [
+   "In libreria",
+   "Chiedi un libro su un'indagine d'arte.",
+   [
+    "Scusi, avete qualcosa sui falsi d'arte?",
+    "Siccome ho poco tempo, ne vorrei uno breve.",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "In negozio di dischi",
+   "Chiedi un disco di Battisti.",
+   [
+    "Buongiorno, avete qualcosa di Battisti?",
+    "Quale consiglia, visto che non li conosco?",
+    "Grazie!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi uno sconto.",
+   [
+    "Buongiorno, la giacca è ancora disponibile?",
+    "Ha dei difetti, sicché chiedo se fa 30.",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Le mie amiche sono ___ al cinema insieme.",
+    [
+     "andate",
+     "andati",
+     "andata"
+    ],
+    0,
+    "Soggetto femminile plurale con essere: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Sabato sera siamo stati ___ Kevin e poi siamo andati ___ palestra.",
+    [
+     "da … in",
+     "a … in",
+     "in … a"
+    ],
+    0,
+    "«Da» con le persone; «in palestra» con i luoghi.",
+    "a-in-luoghi"
+   ],
+   [
+    "Mi sembra che il film ___ troppo lungo.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «mi sembra che» serve il congiuntivo.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Non resto perché ___ tardi, ma perché sono stanca.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Nel «non perché… ma perché» la causa negata va al congiuntivo.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se ___ più soldi, comprerei tutto su Vinted.",
+    [
+     "avessi",
+     "avrei",
+     "ho"
+    ],
+    0,
+    "Dopo «se» ipotetico irreale: imperfetto congiuntivo.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "He's so lazy that he never gets up",
+   "È così pigro che non si alza mai."
+  ],
+  [
+   "Too tired to go out",
+   "Troppo stanca per uscire."
+  ],
+  [
+   "There was no room, so we left",
+   "Non c'era posto, sicché siamo andati via."
+  ],
+  [
+   "A counterfeit painting",
+   "Un quadro contraffatto."
+  ],
+  [
+   "To seize",
+   "Sequestrare."
+  ],
+  [
+   "The lyricist",
+   "Il paroliere."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: Il Post (22 dicembre): pagine lette come riassunti e riscritte con parole mie (non copiate), con link all'originale; solo 3 articoli oggi. Grammatica (connettivi consecutivi) verificata su Treccani: La grammatica italiana «Proposizioni consecutive», Vocabolario «sicché» e «cosicché»; nessun thread Reddit o pagina Crusca letto. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
