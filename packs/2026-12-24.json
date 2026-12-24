@@ -1,0 +1,1245 @@
+{
+ "version": 2,
+ "date": "2026-12-24",
+ "dateLabel": "Giovedì 24 dicembre",
+ "greeting": {
+  "lede": "Buongiorno, e buona vigilia! È morto Clint Eastwood a 96 anni, scopriamo come è diventato l'uomo senza nome, e Mediaset prova le serie verticali fatte con l'AI. Oggi grammatica: il gerundio, per dire due cose insieme: «Leggo ascoltando musica».",
+  "notes": [
+   [
+    "Com'è andato ieri? Cosa ti aspetta oggi, vigilia di Natale?",
+    "diario"
+   ],
+   [
+    "Cosa fate tu e Kevin stasera, tra cena e divano?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Congiuntivo, andata/andato, «a» o «in». 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Eastwood, serie con l'AI e gerundi con Kevin",
+   "desc": "Prompt e prese in giro con il gerundio.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato ieri? Cosa ti aspetta oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "È morto Clint Eastwood",
+   "desc": "Una carriera dagli spaghetti western agli Oscar.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "gr",
+   "title": "«Scendendo dal tram, ho perso le chiavi»",
+   "desc": "Il gerundio.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona in fila quale film ha amato di più.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "L'uomo senza nome",
+   "desc": "Come Eastwood ha accettato il ruolo della vita.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andato ieri?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Mediaset e i microdrammi",
+   "desc": "Serie verticali fatte con l'AI.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "night"
+  }
+ ],
+ "articles": [
+  {
+   "title": "È morto Clint Eastwood, aveva 96 anni",
+   "img": "cinema",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Dagli spaghetti western all'Oscar per «Gli spietati»: la vita di uno dei registi più importanti della storia del cinema.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/23/clint-eastwood-morto/",
+   "why": "Una notizia enorme per chi ama il cinema, e piena di gerundi: lavorando, dirigendo, recitando.",
+   "paragraphs": [
+    "Clint Eastwood è morto a 96 anni. Ricordato all'inizio come attore di western all'italiana e di film polizieschi, è poi diventato uno dei registi più importanti della storia del cinema e ha {vinto|0} cinque premi Oscar.",
+    "Era nato a San Francisco nel 1930, in una famiglia della classe media. Ha esordito a 24 anni in un film di fantascienza, *La vendetta del mostro*, e la popolarità è arrivata alla fine degli anni Cinquanta con la serie western *Gli uomini della prateria*. Tra il 1964 e il 1966 Sergio Leone ne ha fatto il protagonista della «trilogia del dollaro», dove interpretava l'uomo senza nome; poi, lavorando con Don Siegel, è nato l'ispettore Harry Callaghan.",
+    "Dagli anni Settanta ha cominciato a dirigere, spesso recitando nella parte del protagonista. Il successo come regista è arrivato con *Bird* (1988), sul jazzista Charlie Parker. Nel 1992 *Gli spietati* ha vinto quattro Oscar, tra cui miglior film e miglior regia; negli anni Duemila sono venuti *Mystic River* e *Million Dollar Baby*, premiati a loro volta. L'ultimo film, *Giurato numero 2*, è uscito nel 2024.",
+    "Sul piano politico ha {sostenuto|1} esponenti repubblicani come Richard Nixon e John McCain, e nel 2012 alla convention del partito ha attaccato Barack Obama parlando a una sedia vuota. A fine anni Ottanta è stato anche sindaco di Carmel-by-the-Sea, in California."
+   ],
+   "words": [
+    [
+     "vincere",
+     "to win",
+     "Ha vinto cinque Oscar."
+    ],
+    [
+     "sostenere",
+     "to support",
+     "Ha sostenuto un candidato."
+    ]
+   ],
+   "gloss": {
+    "morto": [
+     "dead",
+     ""
+    ],
+    "western all'italiana": [
+     "spaghetti western",
+     ""
+    ],
+    "polizieschi": [
+     "crime films",
+     ""
+    ],
+    "storia": [
+     "history",
+     ""
+    ],
+    "premi": [
+     "awards",
+     ""
+    ],
+    "nato": [
+     "born",
+     ""
+    ],
+    "classe media": [
+     "middle class",
+     ""
+    ],
+    "esordito": [
+     "made his debut",
+     ""
+    ],
+    "fantascienza": [
+     "science fiction",
+     ""
+    ],
+    "popolarità": [
+     "popularity",
+     ""
+    ],
+    "serie": [
+     "series",
+     ""
+    ],
+    "protagonista": [
+     "lead",
+     ""
+    ],
+    "interpretava": [
+     "played",
+     ""
+    ],
+    "ispettore": [
+     "inspector",
+     ""
+    ],
+    "dirigere": [
+     "to direct",
+     ""
+    ],
+    "recitando": [
+     "acting",
+     ""
+    ],
+    "jazzista": [
+     "jazz musician",
+     ""
+    ],
+    "miglior regia": [
+     "best director",
+     ""
+    ],
+    "premiati": [
+     "awarded",
+     ""
+    ],
+    "uscito": [
+     "released",
+     ""
+    ],
+    "piano politico": [
+     "political side",
+     ""
+    ],
+    "esponenti": [
+     "figures",
+     ""
+    ],
+    "repubblicani": [
+     "Republicans",
+     ""
+    ],
+    "attaccato": [
+     "attacked",
+     ""
+    ],
+    "sedia": [
+     "chair",
+     ""
+    ],
+    "sindaco": [
+     "mayor",
+     ""
+    ],
+    "vuota": [
+     "empty",
+     ""
+    ],
+    "anni Settanta": [
+     "the seventies",
+     ""
+    ],
+    "successo": [
+     "success",
+     ""
+    ],
+    "regista": [
+     "director",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "A che età ha esordito come attore?",
+     [
+      "24 anni",
+      "40 anni",
+      "16 anni"
+     ],
+     0,
+     "Secondo paragrafo."
+    ],
+    [
+     "Quale film del 1992 ha vinto quattro Oscar?",
+     [
+      "Gli spietati",
+      "Bird",
+      "Mystic River"
+     ],
+     0,
+     "Terzo paragrafo."
+    ],
+    [
+     "«Lavorando con Don Siegel, è nato Harry Callaghan.» Chi lavorava con Siegel?",
+     [
+      "Eastwood",
+      "Leone",
+      "Parker"
+     ],
+     0,
+     "Il gerundio ha lo stesso soggetto della principale: chi lavora è Eastwood."
+    ]
+   ],
+   "tellKevin": "«È morto Clint Eastwood! Stasera guardiamo *Gli spietati* stando sul divano, magari mangiando la pizza?»"
+  },
+  {
+   "title": "Il ruolo più importante della carriera di Clint Eastwood",
+   "img": "cinema",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 7,
+   "desc": "Come Eastwood è diventato l'uomo senza nome: un ruolo accettato quasi per caso, senza troppa convinzione.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/23/eastwood-uomo-senza-nome/",
+   "why": "Cinema, Leone e Morricone: storia vera di come nasce un mito.",
+   "paragraphs": [
+    "Eastwood ha ottenuto il ruolo più importante della sua carriera quasi per caso. Per il cacciatore di taglie senza nome di *Per un pugno di dollari* Sergio Leone aveva pensato prima a Rory Calhoun, Charles Bronson e James Coburn; quest'ultimo ha rifiutato giudicando la sceneggiatura pessima. Anche Richard Harrison ha detto no e ha {suggerito|0} Eastwood, noto per la serie *Gli uomini della prateria*.",
+    "Nel 1964 l'attore ha accettato, ma con il timore di restare legato per sempre al personaggio televisivo. Il film era un rifacimento non dichiarato di *La sfida del samurai* di Kurosawa. Eastwood ha curato di persona l'aspetto del protagonista: cappello, camicie, gilet di montone e jeans neri di due taglie più grandi, mentre Leone gli ha regalato il celebre {poncho|1}.",
+    "Le riprese sono durate otto settimane, tra Cinecittà e la Spagna. Le condizioni erano spartane e la comunicazione difficile, tanto che lo stuntman Benito Stefanelli faceva da interprete. Eastwood, convinto che la sceneggiatura fosse troppo prolissa, è riuscito a far ridurre i dialoghi al minimo.",
+    "Il film ha incassato molto e ha avuto buone recensioni, anche grazie alle musiche di Ennio Morricone. È diventato un cult e ha dato inizio al filone dello spaghetti western; sono seguiti *Per qualche dollaro in più* (1965) e *Il buono, il brutto, il cattivo* (1966). Leone si divertiva a prendere in giro Eastwood, e nel 1967 l'attore ha fondato la {Malpaso|2}, la società che ha prodotto quasi tutti i suoi film."
+   ],
+   "words": [
+    [
+     "suggerire",
+     "to suggest",
+     "Ha suggerito il suo nome."
+    ],
+    [
+     "il poncho",
+     "poncho",
+     "Un poncho color sabbia."
+    ],
+    [
+     "la Malpaso",
+     "Eastwood's production company",
+     "Ha fondato la Malpaso."
+    ]
+   ],
+   "gloss": {
+    "ruolo": [
+     "role",
+     ""
+    ],
+    "carriera": [
+     "career",
+     ""
+    ],
+    "per caso": [
+     "by chance",
+     ""
+    ],
+    "cacciatore di taglie": [
+     "bounty hunter",
+     ""
+    ],
+    "sceneggiatura": [
+     "screenplay",
+     ""
+    ],
+    "pessima": [
+     "terrible",
+     ""
+    ],
+    "rifiutato": [
+     "refused",
+     ""
+    ],
+    "noto": [
+     "known",
+     ""
+    ],
+    "timore": [
+     "fear",
+     ""
+    ],
+    "legato": [
+     "tied",
+     ""
+    ],
+    "rifacimento": [
+     "remake",
+     ""
+    ],
+    "dichiarato": [
+     "declared",
+     ""
+    ],
+    "curato": [
+     "taken care of",
+     ""
+    ],
+    "aspetto": [
+     "look",
+     ""
+    ],
+    "gilet di montone": [
+     "sheepskin vest",
+     ""
+    ],
+    "taglie": [
+     "sizes",
+     ""
+    ],
+    "celebre": [
+     "famous",
+     ""
+    ],
+    "riprese": [
+     "filming",
+     ""
+    ],
+    "settimane": [
+     "weeks",
+     ""
+    ],
+    "spartane": [
+     "spartan",
+     ""
+    ],
+    "stuntman": [
+     "stuntman",
+     ""
+    ],
+    "interprete": [
+     "interpreter",
+     ""
+    ],
+    "prolissa": [
+     "wordy",
+     ""
+    ],
+    "ridurre": [
+     "to reduce",
+     ""
+    ],
+    "dialoghi": [
+     "dialogues",
+     ""
+    ],
+    "incassato": [
+     "earned",
+     ""
+    ],
+    "recensioni": [
+     "reviews",
+     ""
+    ],
+    "musiche": [
+     "music",
+     ""
+    ],
+    "cult": [
+     "cult film",
+     ""
+    ],
+    "filone": [
+     "trend",
+     ""
+    ],
+    "seguiti": [
+     "followed",
+     ""
+    ],
+    "prendere in giro": [
+     "to tease",
+     ""
+    ],
+    "società": [
+     "company",
+     ""
+    ],
+    "prodotto": [
+     "produced",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché Coburn ha rifiutato il ruolo?",
+     [
+      "Pensava che la sceneggiatura fosse pessima",
+      "Voleva più soldi",
+      "Era troppo impegnato"
+     ],
+     0,
+     "Primo paragrafo."
+    ],
+    [
+     "Dove sono state girate le riprese?",
+     [
+      "Tra Cinecittà e la Spagna",
+      "Solo a Hollywood",
+      "In Giappone"
+     ],
+     0,
+     "Terzo paragrafo."
+    ],
+    [
+     "«Stando in Spagna, Eastwood ha girato il film.» Cosa esprime «stando»?",
+     [
+      "Il modo/tempo in cui avviene l'azione",
+      "Una promessa",
+      "Un ordine"
+     ],
+     0,
+     "Gerundio presente: contemporaneità."
+    ]
+   ],
+   "tellKevin": "«Eastwood ha accettato il ruolo quasi per caso, dicendo di sì senza troppa convinzione. Un po' come me quando dico sì a un'uscita!»"
+  },
+  {
+   "title": "Mediaset ci sta provando con i «microdrammi»",
+   "img": "night",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Serie verticali da guardare sullo smartphone: Mediaset ne ha pubblicata una fatta tutta con l'intelligenza artificiale.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/23/mediaset-microdrama/",
+   "why": "Internet culture e serie TV: un formato nuovo che divide, perfetto per parlare con Kevin.",
+   "paragraphs": [
+    "Mediaset sta promuovendo sui social *Questo Natale non mentirmi*, un {microdramma|0} pensato per essere guardato in verticale sullo smartphone. È realizzato interamente con l'intelligenza artificiale, una novità per l'azienda.",
+    "A settembre Mediaset aveva aperto sulla piattaforma Infinity una sezione dedicata a questo formato, diventando la prima società italiana a puntarci. I primi titoli erano adattamenti di serie già esistenti o produzioni originali con attori veri; la serie di Natale, invece, è un tentativo di ridurre al minimo costi e qualità.",
+    "Il mercato cresce in fretta, trainato dalla Cina e seguito da Stati Uniti, Giappone, Corea del Sud e India, e attira investimenti di Amazon e Google. L'offerta Mediaset conta 16 serie, con episodi di circa un minuto e trame prevedibili. La nuova serie racconta un triangolo amoroso in un casale di montagna, ma scrittura, voci e immagini sono dell'AI: i movimenti sono {innaturali|1} e i dialoghi rigidi.",
+    "Secondo la società di ricerca Omdia, alla fine del 2025 gli utenti americani di ReelShort passavano sulla piattaforma più di 35 minuti al giorno, contro i 25 di Netflix e i 23 di Disney+. Mediaset ha inoltre {riadattato|2} vecchie serie come *Il peccato e la vergogna* e *Rosy Abate* in clip da un minuto."
+   ],
+   "words": [
+    [
+     "il microdramma",
+     "micro-drama (vertical short series)",
+     "Un microdramma da un minuto."
+    ],
+    [
+     "innaturale",
+     "unnatural",
+     "Movimenti innaturali."
+    ],
+    [
+     "riadattare",
+     "to adapt again",
+     "Hanno riadattato le serie."
+    ]
+   ],
+   "gloss": {
+    "promuovendo": [
+     "promoting",
+     ""
+    ],
+    "social": [
+     "social media",
+     ""
+    ],
+    "verticale": [
+     "vertical",
+     ""
+    ],
+    "smartphone": [
+     "smartphone",
+     ""
+    ],
+    "realizzato": [
+     "made",
+     ""
+    ],
+    "interamente": [
+     "entirely",
+     ""
+    ],
+    "intelligenza artificiale": [
+     "artificial intelligence",
+     ""
+    ],
+    "novità": [
+     "novelty",
+     ""
+    ],
+    "azienda": [
+     "company",
+     ""
+    ],
+    "piattaforma": [
+     "platform",
+     ""
+    ],
+    "sezione": [
+     "section",
+     ""
+    ],
+    "formato": [
+     "format",
+     ""
+    ],
+    "puntarci": [
+     "to bet on it",
+     ""
+    ],
+    "adattamenti": [
+     "adaptations",
+     ""
+    ],
+    "esistenti": [
+     "existing",
+     ""
+    ],
+    "tentativo": [
+     "attempt",
+     ""
+    ],
+    "costi": [
+     "costs",
+     ""
+    ],
+    "mercato": [
+     "market",
+     ""
+    ],
+    "trainato": [
+     "driven",
+     ""
+    ],
+    "investimenti": [
+     "investments",
+     ""
+    ],
+    "offerta": [
+     "offering",
+     ""
+    ],
+    "episodi": [
+     "episodes",
+     ""
+    ],
+    "trame": [
+     "plots",
+     ""
+    ],
+    "prevedibili": [
+     "predictable",
+     ""
+    ],
+    "triangolo amoroso": [
+     "love triangle",
+     ""
+    ],
+    "casale": [
+     "farmhouse",
+     ""
+    ],
+    "scrittura": [
+     "writing",
+     ""
+    ],
+    "rigidi": [
+     "stiff",
+     ""
+    ],
+    "utenti": [
+     "users",
+     ""
+    ],
+    "contro": [
+     "compared with",
+     ""
+    ],
+    "vecchie": [
+     "old",
+     ""
+    ],
+    "clip": [
+     "clips",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quanto dura circa un episodio?",
+     [
+      "Un minuto",
+      "Un'ora",
+      "Dieci minuti"
+     ],
+     0,
+     "Terzo paragrafo."
+    ],
+    [
+     "Che cosa è fatto con l'AI nella serie di Natale?",
+     [
+      "Scrittura, voci e immagini",
+      "Solo la musica",
+      "Solo i sottotitoli"
+     ],
+     0,
+     "Terzo paragrafo."
+    ],
+    [
+     "«Guardando il telefono, ho perso la fermata.» Chi guarda il telefono?",
+     [
+      "Io",
+      "La fermata",
+      "Il tram"
+     ],
+     0,
+     "Stesso soggetto della principale."
+    ]
+   ],
+   "tellKevin": "«Hanno fatto una serie con l'AI: movimenti strani, dialoghi rigidi. Guardiamola ridendo a letto?»"
+  }
+ ],
+ "grammar": {
+  "id": "gerundio",
+  "b2": "gerundio",
+  "title": "«Scendendo dal tram, ho perso le chiavi»: il gerundio",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Il gerundio permette di dire due azioni in una sola frase senza «mentre», «quando» o «perché»: «Leggo ascoltando musica». Il punto chiave è il soggetto: di norma è lo stesso della frase principale.",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Gerundio»",
+    "https://www.treccani.it/enciclopedia/gerundio_(La-grammatica-italiana)/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Il gerundio è un modo *verbale implicito*. Ha due tempi: il *presente* (andando, scrivendo, dormendo) e il *passato* (essendo andato, avendo scritto), formato con il gerundio dell'ausiliare + il participio passato."
+   ],
+   [
+    "Il soggetto",
+    "Secondo Treccani, *di norma* il gerundio ha lo *stesso soggetto* del verbo della frase a cui si collega: «Scendendo dal treno, ho perso le chiavi di casa» (sono io a scendere e a perdere le chiavi). Perciò «Uscendo dal lavoro, il tram è passato» suona male: chi esce non è il tram."
+   ],
+   [
+    "Tre usi",
+    "Il gerundio *coordinato* dice un'azione che avviene durante o dopo quella principale: «Luigi passeggiava curiosando tra le vetrine dei negozi». Quello *appositivo* sostituisce un participio presente con funzione di apposizione: «Il pilota, stringendo il volante tra le mani, sterzò con tutta la sua forza». Quello *subordinato* corrisponde a varie frasi implicite (tempo, causa, modo)."
+   ],
+   [
+    "Stare + gerundio, e cosa evitare",
+    "Con *stare* + gerundio si descrive un'azione in corso (sto scrivendo). Il gerundio *passato* (avendo finito) nell'uso comune è raro e quasi solo scritto: parlando si preferisce una frase esplicita («dopo che ho finito…», «anche se…»)."
+   ]
+  ],
+  "forms": {
+   "cap": "Le forme del gerundio",
+   "head": [
+    "Verbo",
+    "Presente",
+    "Passato"
+   ],
+   "rows": [
+    [
+     "andare",
+     "andando",
+     "essendo andato/a"
+    ],
+    [
+     "scrivere",
+     "scrivendo",
+     "avendo scritto"
+    ],
+    [
+     "dormire",
+     "dormendo",
+     "avendo dormito"
+    ],
+    [
+     "fare",
+     "facendo",
+     "avendo fatto"
+    ],
+    [
+     "stare",
+     "stando",
+     "essendo stato/a"
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Uscendo dal lavoro, il tram è passato.",
+    "Mentre uscivo dal lavoro, il tram è passato.",
+    "Soggetti diversi (io / il tram): meglio una frase esplicita con «mentre»."
+   ],
+   [
+    "Essendo andato in palestra, sono stanca.",
+    "Essendo andata in palestra, sono stanca. (o: Sono stata in palestra, quindi sono stanca.)",
+    "Il participio dopo «essere» concorda con il soggetto: tu sei donna, quindi andata."
+   ],
+   [
+    "Sto a mangiare la pizza.",
+    "Sto mangiando la pizza.",
+    "In italiano standard l'azione in corso si dice con stare + gerundio."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "gerundio coordinato",
+    "ex": [
+     [
+      "Kevin passa i weekend [[dormendo fino alle undici|gerundio]].",
+      "Kevin spends the weekends sleeping until eleven."
+     ],
+     [
+      "[[Stando sotto le coperte|gerundio]], non ci siamo accorti che pioveva.",
+      "Staying under the covers, we didn't notice it was raining."
+     ]
+    ]
+   },
+   {
+    "h": "Lavoro",
+    "gloss": "stare + gerundio",
+    "ex": [
+     [
+      "Sto [[scrivendo|gerundio]] il report e non ho tempo.",
+      "I'm writing the report and have no time."
+     ],
+     [
+      "[[Uscendo dalla riunione|gerundio]], ho respirato a fondo.",
+      "Leaving the meeting, I took a deep breath."
+     ]
+    ]
+   },
+   {
+    "h": "Tempo libero",
+    "gloss": "gerundio passato",
+    "ex": [
+     [
+      "[[Avendo finito|gerundio]] il turno, sono andata in palestra.",
+      "Having finished my shift, I went to the gym."
+     ],
+     [
+      "Cammino per Torino [[ascoltando musica|gerundio]].",
+      "I walk around Turin listening to music."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "___ (scendere, io) dal tram, ho incontrato Kevin.",
+    "ans": [
+     "scendendo",
+     "Scendendo"
+    ],
+    "label": "Completa",
+    "why": "Gerundio presente: stesso soggetto della principale."
+   },
+   {
+    "type": "coniuga",
+    "q": "Kevin è rimasto a letto ___ (guardare) serie tutto il giorno.",
+    "ans": [
+     "guardando"
+    ],
+    "label": "Completa",
+    "why": "Gerundio coordinato: azione che avviene durante quella principale."
+   },
+   {
+    "type": "coniuga",
+    "q": "___ (finire, io) il lavoro, sono andata in palestra.",
+    "ans": [
+     "avendo finito",
+     "Avendo finito"
+    ],
+    "label": "Completa",
+    "why": "Gerundio passato: avendo + participio. Scritto o formale."
+   },
+   {
+    "type": "trasforma",
+    "q": "Usa il gerundio: Mentre preparo la cena, ascolto musica.",
+    "ans": [
+     "Preparando la cena, ascolto musica.",
+     "Ascolto musica preparando la cena.",
+     "Preparando la cena ascolto musica."
+    ],
+    "why": "Stesso soggetto (io): mentre + verbo → gerundio."
+   },
+   {
+    "type": "trasforma",
+    "q": "Collega con un gerundio coordinato: Kevin passeggiava. Intanto curiosava tra i negozi.",
+    "ans": [
+     "Kevin passeggiava curiosando tra i negozi.",
+     "Kevin passeggiava curiosando nei negozi."
+    ],
+    "why": "Come «Luigi passeggiava curiosando» (Treccani)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Dillo con stare: Scrivo il diario in questo momento.",
+    "ans": [
+     "Sto scrivendo il diario.",
+     "Sto scrivendo il diario in questo momento.",
+     "In questo momento sto scrivendo il diario."
+    ],
+    "why": "Stare + gerundio = azione in corso."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase rispetta la regola del soggetto?",
+    "opts": [
+     "Uscendo dal lavoro, ho preso il tram.",
+     "Uscendo dal lavoro, il tram è partito.",
+     "Uscendo dal lavoro, pioveva."
+    ],
+    "correct": 0,
+    "why": "Chi esce e chi prende il tram è la stessa persona."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi sulla tua giornata: una con un gerundio (es. «tornando a casa…») e una con «stare + gerundio»."
+   }
+  ],
+  "week": [
+   [
+    "conn-cons",
+    "Ieri, mercoledì",
+    "«Era così stanca che…»",
+    "Consecutive: così… che, troppo… per."
+   ],
+   [
+    "conn-caus",
+    "Martedì",
+    "«Siccome piove, resto»",
+    "Causali: siccome, dato che."
+   ],
+   [
+    "conn-conc",
+    "Lunedì",
+    "«Benché sia tardi, resto»",
+    "Benché + congiuntivo."
+   ]
+  ],
+  "next": [
+   "Il participio passato assoluto",
+   "Part. assoluto: «Finito il lavoro, sono uscita»"
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cosa facciamo stasera, vigilia di Natale?",
+    "why": "Dalla grammatica del giorno.",
+    "phrases": [
+     [
+      "[[Passo la serata cucinando e ascoltando musica|gerundio]].",
+      "I spend the evening cooking and listening to music."
+     ],
+     [
+      "Penso che sia meglio restare a casa.",
+      "I think it's better to stay home."
+     ],
+     [
+      "[[Sto preparando il dolce, aiutami|gerundio]].",
+      "I'm making the dessert, help me."
+     ]
+    ],
+    "followups": [
+     "Chi apre i regali per primo?",
+     "Mangiamo sul divano?",
+     "Chi lava i piatti?"
+    ]
+   },
+   {
+    "q": "Guardiamo un film di Eastwood?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "[[Guardando Gli spietati, ho capito perché è un classico|gerundio]].",
+      "Watching Unforgiven, I understood why it's a classic."
+     ],
+     [
+      "Credo che Million Dollar Baby sia triste.",
+      "I think Million Dollar Baby is sad."
+     ],
+     [
+      "Non ho mai visto la trilogia del dollaro.",
+      "I've never seen the Dollar trilogy."
+     ]
+    ],
+    "followups": [
+     "Western o poliziesco?",
+     "Popcorn o pizza?",
+     "Quale ruolo ti piace di più?"
+    ]
+   },
+   {
+    "q": "Ti piacerebbero le serie verticali da un minuto?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "[[Scorro il telefono guardando clip da un minuto|gerundio]].",
+      "I scroll my phone watching one-minute clips."
+     ],
+     [
+      "Mi sembra che siano troppo prevedibili.",
+      "They seem too predictable to me."
+     ],
+     [
+      "Se fossero fatte meglio, le guarderei.",
+      "If they were better made, I'd watch them."
+     ]
+    ],
+    "followups": [
+     "Le guardi di nascosto?",
+     "Meglio l'AI o attori veri?",
+     "Quante ne hai viste?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "[[Kevin passa le domeniche dormendo e chiamandolo «riposo»|gerundio]].",
+    "Kevin spends Sundays sleeping and calling it «rest»."
+   ],
+   [
+    "Sta sempre [[guardando il soffitto|gerundio]] e dice che pensa.",
+    "He's always staring at the ceiling and says he's thinking."
+   ],
+   [
+    "[[Uscendo dal letto, ha salutato il divano|gerundio]].",
+    "Getting out of bed, he greeted the sofa."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Sto scrivendo, ti chiamo dopo.",
+   "Cammino ascoltando musica.",
+   "Uscendo dal lavoro, ho preso il tram.",
+   "Credo che sia una bella idea.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Cosa fai di solito camminando per Torino?",
+    "gerundio, penso che"
+   ],
+   [
+    "Cosa stai facendo in questo momento?",
+    "stare + gerundio"
+   ],
+   [
+    "Qual è il tuo film preferito di un regista che è morto?",
+    "credo che, gerundio"
+   ],
+   [
+    "Come passi la vigilia di Natale?",
+    "gerundio, di solito"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Ordina un caffè e fai gli auguri.",
+   [
+    "Buongiorno, un caffè, per favore.",
+    "Buona vigilia e buon Natale!",
+    "Sto aspettando un'amica, mi siedo qui."
+   ]
+  ],
+  [
+   "In pasticceria",
+   "Chiedi un panettone piccolo.",
+   [
+    "Scusi, avete un panettone da due persone?",
+    "Ce n'è uno senza canditi?",
+    "Grazie, buone feste!"
+   ]
+  ],
+  [
+   "In videoteca o libreria",
+   "Chiedi un film di Eastwood.",
+   [
+    "Avete qualcosa di Clint Eastwood?",
+    "Cerco *Gli spietati*, che dicono sia un capolavoro.",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi se la giacca è ancora disponibile.",
+   [
+    "Buongiorno, la giacca è ancora disponibile?",
+    "Ha difetti? Sto cercando qualcosa di vintage.",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Le mie sorelle sono ___ a fare la spesa stamattina.",
+    [
+     "andate",
+     "andati",
+     "andata"
+    ],
+    0,
+    "Soggetto femminile plurale con essere: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Stasera andiamo ___ cinema e poi mangiamo ___ Kevin.",
+    [
+     "al … da",
+     "in … a",
+     "a … in"
+    ],
+    0,
+    "«Al cinema» (luogo con articolo); «da» con le persone.",
+    "a-in-luoghi"
+   ],
+   [
+    "Penso che Eastwood ___ un grande regista.",
+    [
+     "sia stato",
+     "è stato",
+     "sarebbe stato"
+    ],
+    0,
+    "Dopo «penso che» serve il congiuntivo.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se Kevin ___ meno tempo a letto, verrebbe in palestra.",
+    [
+     "passasse",
+     "passerebbe",
+     "passa"
+    ],
+    0,
+    "Dopo «se» ipotetico irreale: imperfetto congiuntivo.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "While walking, I listen to music",
+   "Camminando, ascolto musica."
+  ],
+  [
+   "I'm writing right now",
+   "Sto scrivendo adesso."
+  ],
+  [
+   "A bounty hunter",
+   "Un cacciatore di taglie."
+  ],
+  [
+   "The screenplay",
+   "La sceneggiatura."
+  ],
+  [
+   "To direct (a film)",
+   "Dirigere, girare un film."
+  ],
+  [
+   "A remake",
+   "Un rifacimento."
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: Il Post (23 dicembre): tre notizie lette come riassunti e riscritte con parole mie (non copiate), con link all'originale; solo 3 articoli oggi. Grammatica (gerundio) verificata su Treccani, La grammatica italiana «Gerundio»; nessun thread Reddit o pagina Crusca letto, quindi il gerundio assoluto non è trattato. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
