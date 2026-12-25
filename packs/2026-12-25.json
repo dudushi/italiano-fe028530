@@ -1,0 +1,1243 @@
+{
+ "version": 2,
+ "date": "2026-12-25",
+ "dateLabel": "Venerdì 25 dicembre",
+ "greeting": {
+  "lede": "Buon Natale! Oggi i video del camino acceso su Netflix, la chiusura di Anna's Archive e la grazia a 50 Cent. In grammatica: il participio assoluto, per dire «dopo che…» in tre parole: «Finita la cena, siamo crollati».",
+  "notes": [
+   [
+    "Com'è andato ieri sera, la vigilia? Cosa ti aspetta oggi, a Natale?",
+    "diario"
+   ],
+   [
+    "Come passate il giorno di Natale tu e Kevin: pranzo, divano o tutte e due?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Congiuntivo, andata/andato, «a» o «in». 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Natale, camini e participi con Kevin",
+   "desc": "Prompt e prese in giro con il participio assoluto.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andata la vigilia? Cosa ti aspetta oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Il camino di Natale su Netflix",
+   "desc": "Dalla tv di New York del 1966 ai video in streaming.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "night"
+  },
+  {
+   "id": "gr",
+   "title": "«Finito il lavoro, sono uscita»",
+   "desc": "Il participio assoluto.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Fai gli auguri a una persona che incontri e chiedi che programmi ha per oggi.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Biblioteche pirata e AI",
+   "desc": "Perché ha chiuso Anna's Archive.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "art"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andata la vigilia?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "50 Cent graziato",
+   "desc": "Una notizia dagli Stati Uniti.",
+   "min": 5,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "music"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Il ritorno di fiamma dei video dei ceppi di Natale",
+   "img": "night",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Dalla tv di New York nel 1966 a Netflix e YouTube: la storia del camino acceso che nessuno spegne.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/24/video-ceppi-di-natale/",
+   "why": "Internet culture e storia della tv, con un bel participio assoluto dentro: «Acceso il ceppo…».",
+   "paragraphs": [
+    "Su Netflix, Disney+ e YouTube ci sono ormai decine di video in cui si vede soltanto un camino acceso, per ore. L'idea è vecchia: nel 1966 la rete newyorkese WPIX ha trasmesso la vigilia di Natale tre ore di {ceppo|0} che bruciava, con musica natalizia e senza pubblicità.",
+    "La prima versione era una clip di 17 secondi, girata in {pellicola|1} da 16 millimetri e ripetuta in loop per tre ore. Nel 1970 ne è arrivata una versione migliore. Il programma è stato cancellato nel 1989, anche perché le altre reti lo avevano copiato e la pubblicità contava di più; dopo una petizione online, però, nel 2001 è tornato.",
+    "Il nome «Yule Log» ricorda un'antica usanza europea: [[acceso il grande ceppo|part-ass]], si pensava che portasse fortuna e che la cenere tenesse lontane le streghe. Quando è nato YouTube, gli americani hanno cominciato a caricare i loro video di camini; oggi ce ne sono circa cinquanta professionali sulle grandi piattaforme, e il più visto su YouTube ha 169 milioni di {visualizzazioni|2}.",
+    "I video nuovi curano soprattutto il suono: si sente lo {scoppiettio|3} della legna. Costano poco, quindi le piattaforme li personalizzano: Netflix ha edizioni di *The Witcher* e *Bridgerton*, Disney+ due di *Frozen*, HBO Max una di *Harry Potter*. Anche i marchi ci provano: il whisky Lagavulin ha pubblicato uno {spot|4} di 45 minuti con l'attore Nick Offerman che beve davanti al fuoco."
+   ],
+   "words": [
+    [
+     "il ceppo",
+     "yule log",
+     "Il ceppo brucia per ore."
+    ],
+    [
+     "la pellicola",
+     "film stock",
+     "Girato in pellicola."
+    ],
+    [
+     "le visualizzazioni",
+     "views",
+     "Mille visualizzazioni."
+    ],
+    [
+     "lo scoppiettio",
+     "crackling",
+     "Lo scoppiettio del fuoco."
+    ],
+    [
+     "lo spot",
+     "advert",
+     "Uno spot lungo."
+    ]
+   ],
+   "gloss": {
+    "camino": [
+     "fireplace",
+     ""
+    ],
+    "acceso": [
+     "lit",
+     ""
+    ],
+    "ore": [
+     "hours",
+     ""
+    ],
+    "vecchia": [
+     "old",
+     ""
+    ],
+    "rete": [
+     "network (TV)",
+     ""
+    ],
+    "vigilia": [
+     "eve",
+     ""
+    ],
+    "bruciava": [
+     "was burning",
+     ""
+    ],
+    "natalizia": [
+     "Christmas (adj)",
+     ""
+    ],
+    "pubblicità": [
+     "advertising",
+     ""
+    ],
+    "girata": [
+     "filmed",
+     ""
+    ],
+    "ripetuta": [
+     "repeated",
+     ""
+    ],
+    "cancellato": [
+     "cancelled",
+     ""
+    ],
+    "copiato": [
+     "copied",
+     ""
+    ],
+    "contava": [
+     "mattered",
+     ""
+    ],
+    "petizione": [
+     "petition",
+     ""
+    ],
+    "tornato": [
+     "came back",
+     ""
+    ],
+    "usanza": [
+     "custom",
+     ""
+    ],
+    "portasse": [
+     "would bring (subj.)",
+     ""
+    ],
+    "fortuna": [
+     "luck",
+     ""
+    ],
+    "cenere": [
+     "ash",
+     ""
+    ],
+    "streghe": [
+     "witches",
+     ""
+    ],
+    "caricare": [
+     "to upload",
+     ""
+    ],
+    "professionali": [
+     "professional",
+     ""
+    ],
+    "curano": [
+     "take care of",
+     ""
+    ],
+    "legna": [
+     "firewood",
+     ""
+    ],
+    "costano poco": [
+     "are cheap",
+     ""
+    ],
+    "edizioni": [
+     "editions",
+     ""
+    ],
+    "marchi": [
+     "brands",
+     ""
+    ],
+    "whisky": [
+     "whisky",
+     ""
+    ],
+    "attore": [
+     "actor",
+     ""
+    ],
+    "fuoco": [
+     "fire",
+     ""
+    ],
+    "piattaforme": [
+     "platforms",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Quanto durava la clip originale del 1966?",
+     [
+      "17 secondi",
+      "3 ore",
+      "45 minuti"
+     ],
+     0,
+     "Primo e secondo paragrafo: 17 secondi, ripetuti in loop per tre ore."
+    ],
+    [
+     "Perché WPIX ha smesso nel 1989?",
+     [
+      "Le altre reti l'avevano copiato e la pubblicità contava di più",
+      "Nessuno lo guardava più",
+      "Il camino si era rotto"
+     ],
+     0,
+     "Secondo paragrafo."
+    ],
+    [
+     "«Acceso il grande ceppo, si pensava che portasse fortuna». Cosa significa «acceso»?",
+     [
+      "Dopo che il ceppo era stato acceso",
+      "Mentre il ceppo spegneva il fuoco",
+      "Perché il ceppo era spento"
+     ],
+     0,
+     "Participio assoluto: il ceppo è il soggetto del participio, valore temporale."
+    ]
+   ],
+   "tellKevin": "«Stasera mettiamo il video del camino su Netflix? Così [[acceso il televisore|part-ass]], facciamo finta di avere un caminetto vero e stiamo sotto le coperte.»"
+  },
+  {
+   "title": "Come se la passano le biblioteche pirata",
+   "img": "art",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 7,
+   "desc": "Anna's Archive ha chiuso. Cosa sono le «biblioteche ombra», perché fanno discutere e che cosa rischia chi scarica libri.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/24/stato-biblioteche-pirata/",
+   "why": "Internet, libri e intelligenza artificiale: un tema di cui si discute molto.",
+   "paragraphs": [
+    "La settimana scorsa ha smesso di funzionare Anna's Archive, uno dei siti più usati per scaricare libri senza pagare. In Italia l'Agcom lo aveva già {bloccato|0} tre anni fa. Chi lo gestiva ha lasciato un messaggio di addio: non riusciva più ad accedere ai propri server.",
+    "Le «biblioteche ombra» ospitano libri e articoli scientifici scaricabili gratis, di solito senza il permesso di chi ne detiene i {diritti|1}. Per anni sono sembrate un problema marginale, usato da studenti e ricercatori; ora fanno più rumore perché le aziende di intelligenza artificiale hanno bisogno di enormi quantità di testi di qualità per {addestrare|2} i loro modelli, e pagare le licenze costa molto. Meta e Anthropic non hanno negato di aver scaricato libri da questi siti, nelle cause intentate da autori americani; Anthropic ha chiuso la questione pagando 1,5 miliardi di dollari.",
+    "Questa volta la chiusura sembra diversa. Di solito i siti {riapparivano|3} con un nuovo indirizzo; qui gli operatori hanno perso i server e nessun indirizzo è comparso. Gran parte dei contenuti, però, era già stata copiata da volontari e da alcune aziende, quindi non è tutto perduto. Intanto circolano siti falsi che si spacciano per Anna's Archive per rubare soldi e password.",
+    "Le altre biblioteche resistono: Library Genesis sopravvive grazie ai siti «specchio», Z-Library dichiara oltre 13 milioni di libri, Sci-Hub ha almeno 90 milioni di articoli ma da anni quasi non cresce. In Italia scaricare un libro protetto senza permesso comporta una multa di 154 euro per uso personale, e fino a 5.000 euro nei casi gravi o ripetuti. Chi condivide i file con altri, come succede spesso con i {torrent|4}, rischia anche conseguenze penali."
+   ],
+   "words": [
+    [
+     "bloccare",
+     "to block",
+     "L'Agcom ha bloccato il sito."
+    ],
+    [
+     "i diritti",
+     "rights",
+     "I diritti d'autore."
+    ],
+    [
+     "addestrare",
+     "to train",
+     "Addestrare un modello."
+    ],
+    [
+     "riapparire",
+     "to reappear",
+     "Il sito è riapparso."
+    ],
+    [
+     "il torrent",
+     "torrent",
+     "Un file condiviso con un torrent."
+    ]
+   ],
+   "gloss": {
+    "scaricare": [
+     "to download",
+     ""
+    ],
+    "senza pagare": [
+     "for free",
+     ""
+    ],
+    "gestiva": [
+     "ran, managed",
+     ""
+    ],
+    "addio": [
+     "farewell",
+     ""
+    ],
+    "accedere": [
+     "to access",
+     ""
+    ],
+    "ospitano": [
+     "host",
+     ""
+    ],
+    "articoli scientifici": [
+     "scientific papers",
+     ""
+    ],
+    "permesso": [
+     "permission",
+     ""
+    ],
+    "marginale": [
+     "marginal",
+     ""
+    ],
+    "ricercatori": [
+     "researchers",
+     ""
+    ],
+    "rumore": [
+     "noise",
+     ""
+    ],
+    "intelligenza artificiale": [
+     "artificial intelligence",
+     ""
+    ],
+    "quantità": [
+     "quantity",
+     ""
+    ],
+    "licenze": [
+     "licences",
+     ""
+    ],
+    "cause": [
+     "lawsuits",
+     ""
+    ],
+    "intentate": [
+     "brought (a lawsuit)",
+     ""
+    ],
+    "autori": [
+     "authors",
+     ""
+    ],
+    "miliardi": [
+     "billions",
+     ""
+    ],
+    "chiusura": [
+     "closure",
+     ""
+    ],
+    "indirizzo": [
+     "address",
+     ""
+    ],
+    "operatori": [
+     "operators",
+     ""
+    ],
+    "volontari": [
+     "volunteers",
+     ""
+    ],
+    "perduto": [
+     "lost",
+     ""
+    ],
+    "circolano": [
+     "circulate",
+     ""
+    ],
+    "falsi": [
+     "fake",
+     ""
+    ],
+    "si spacciano per": [
+     "pose as",
+     ""
+    ],
+    "rubare": [
+     "to steal",
+     ""
+    ],
+    "resistono": [
+     "hold out",
+     ""
+    ],
+    "specchio": [
+     "mirror",
+     ""
+    ],
+    "dichiara": [
+     "claims",
+     ""
+    ],
+    "protetto": [
+     "protected",
+     ""
+    ],
+    "multa": [
+     "fine",
+     ""
+    ],
+    "uso personale": [
+     "personal use",
+     ""
+    ],
+    "nei casi gravi": [
+     "in serious cases",
+     ""
+    ],
+    "condivide": [
+     "shares",
+     ""
+    ],
+    "penali": [
+     "criminal",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché la chiusura di Anna's Archive è diversa dalle precedenti?",
+     [
+      "Gli operatori hanno perso i server e non è comparso un nuovo indirizzo",
+      "Il sito è passato a pagamento",
+      "L'Agcom lo ha riaperto"
+     ],
+     0,
+     "Terzo paragrafo."
+    ],
+    [
+     "Perché le aziende di AI sono interessate a questi testi?",
+     [
+      "Servono molti testi di qualità per addestrare i modelli",
+      "Vogliono leggere i libri",
+      "Vogliono chiudere i siti"
+     ],
+     0,
+     "Secondo paragrafo."
+    ],
+    [
+     "Quanto si rischia scaricando un libro per uso personale in Italia?",
+     [
+      "Una multa di 154 euro",
+      "Il carcere",
+      "Niente"
+     ],
+     0,
+     "Ultimo paragrafo."
+    ]
+   ],
+   "tellKevin": "«Hai sentito che Anna's Archive ha chiuso? [[Finiti i libri gratis|part-ass]], dovrai comprare i tuoi manuali di cucina come tutti!»"
+  },
+  {
+   "title": "50 Cent ha ricevuto la grazia per due condanne di 32 anni fa",
+   "img": "music",
+   "meta": "Da Il Post, 2 minuti",
+   "min": 5,
+   "desc": "Il rapper è stato graziato dalla governatrice di New York per due reati commessi a 19 anni.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/23/rapper-50-cent-grazia-reati/",
+   "why": "Musica e notizie dagli Stati Uniti; parole utili: grazia, condanna, scontare.",
+   "paragraphs": [
+    "Martedì il rapper 50 Cent, il cui vero nome è Curtis Jackson e che ha 51 anni, ha ricevuto la {grazia|0} dalla governatrice dello Stato di New York, Kathy Hochul. Il provvedimento riguarda due condanne del 1994, quando aveva 19 anni, per possesso e tentato spaccio di droga.",
+    "Allora era stato condannato a una pena da tre a nove anni, ma in carcere è rimasto meno di un anno. Il rapper sostiene che quei precedenti gli hanno creato problemi pratici per viaggiare all'estero e per gli affari. La grazia cancella le conseguenze legali di una {condanna|1}; negli Stati Uniti i governatori possono concederla solo per i reati statali, non per quelli federali.",
+    "[[Concessa la grazia|part-ass]], il rapper ha ringraziato la governatrice e ha detto che gli errori del passato non rappresentano chi è oggi. Hochul ha graziato altre 11 persone e ha ridotto la pena a tre, spiegando che tutte hanno {riconosciuto|2} le proprie responsabilità, hanno mostrato pentimento e hanno dato un contributo importante alla loro comunità."
+   ],
+   "words": [
+    [
+     "la grazia",
+     "pardon",
+     "Il governatore concede la grazia."
+    ],
+    [
+     "la condanna",
+     "conviction, sentence",
+     "Una condanna per furto."
+    ],
+    [
+     "riconoscere",
+     "to acknowledge",
+     "Riconosce i suoi errori."
+    ]
+   ],
+   "gloss": {
+    "rapper": [
+     "rapper",
+     ""
+    ],
+    "vero nome": [
+     "real name",
+     ""
+    ],
+    "governatrice": [
+     "governor (f.)",
+     ""
+    ],
+    "provvedimento": [
+     "measure, decree",
+     ""
+    ],
+    "riguarda": [
+     "concerns",
+     ""
+    ],
+    "possesso": [
+     "possession",
+     ""
+    ],
+    "tentato spaccio": [
+     "attempted dealing",
+     ""
+    ],
+    "droga": [
+     "drugs",
+     ""
+    ],
+    "pena": [
+     "sentence",
+     ""
+    ],
+    "carcere": [
+     "prison",
+     ""
+    ],
+    "precedenti": [
+     "criminal record",
+     ""
+    ],
+    "problemi pratici": [
+     "practical problems",
+     ""
+    ],
+    "viaggiare": [
+     "to travel",
+     ""
+    ],
+    "affari": [
+     "business",
+     ""
+    ],
+    "cancella": [
+     "erases",
+     ""
+    ],
+    "conseguenze": [
+     "consequences",
+     ""
+    ],
+    "legali": [
+     "legal",
+     ""
+    ],
+    "concederla": [
+     "to grant it",
+     ""
+    ],
+    "reati": [
+     "crimes",
+     ""
+    ],
+    "statali": [
+     "state (adj)",
+     ""
+    ],
+    "federali": [
+     "federal",
+     ""
+    ],
+    "ringraziato": [
+     "thanked",
+     ""
+    ],
+    "errori": [
+     "mistakes",
+     ""
+    ],
+    "passato": [
+     "past",
+     ""
+    ],
+    "ridotto": [
+     "reduced",
+     ""
+    ],
+    "responsabilità": [
+     "responsibility",
+     ""
+    ],
+    "pentimento": [
+     "remorse",
+     ""
+    ],
+    "contributo": [
+     "contribution",
+     ""
+    ],
+    "comunità": [
+     "community",
+     ""
+    ]
+   }
+  }
+ ],
+ "grammar": {
+  "id": "part-ass",
+  "b2": "part-ass",
+  "title": "«Finito il lavoro, sono uscita»: il participio assoluto",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Il participio passato permette di dire «dopo che…», «poiché…» in poche parole: «Finita la riunione, sono scappata». Il segreto: il participio ha un soggetto suo e ci si accorda come un aggettivo.",
+  "sources": [
+   [
+    "Treccani, Enciclopedia dell'italiano, «Participio»",
+    "https://www.treccani.it/enciclopedia/participio_(Enciclopedia-dell'Italiano)/"
+   ],
+   [
+    "Treccani, La grammatica italiana, «Participio»",
+    "https://www.treccani.it/enciclopedia/participio_(La-grammatica-italiana)/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Il participio passato può reggere una frase subordinata *implicita*, senza congiunzione: ha valore *temporale*, *causale* o *relativo* (Treccani, La grammatica italiana). Nel participio *assoluto* in senso tradizionale il participio ha un *proprio soggetto*, diverso da quello della principale (Enciclopedia dell'italiano). «Raggiunta la cima del monte, finalmente potremo riposarci» = *dopo che avremo raggiunto* la cima."
+   ],
+   [
+    "Come si costruisce",
+    "*Participio + soggetto*, poi la frase principale. Il participio si *accorda* con il suo soggetto: «Finito il lavoro», «Finita la riunione», «Finiti i compiti», «Finite le ferie». Nell'italiano moderno il soggetto di norma *segue* il participio: «Venuto l'inverno, scese grande neve»; l'ordine «preso un liuto» con il complemento davanti è tipico della lingua antica e letteraria."
+   ],
+   [
+    "Che valore ha",
+    "Spesso è *temporale* e può essere introdotto da *una volta*, *dopo*, *appena*: «appena arrivato», «subito dopo mangiato» (non da altri avverbi di tempo, come «mentre»). Con valore *causale* o *condizionale* la congiunzione è facoltativa: «perché sprovvisti del permesso», «se guidato da Longhi». Per il valore *concessivo* e *comparativo* servono *pure* e *come*."
+   ],
+   [
+    "Quando fare attenzione",
+    "La classificazione dipende dalla diatesi: se il participio è *passivo* («finita la riunione» = la riunione è stata finita), la riunione è il suo soggetto e la costruzione è assoluta; se il participio è attivo, il nome è un oggetto diretto e il soggetto è implicito. Gli esempi nelle fonti vengono quasi tutti dalla prosa letteraria, quindi nel parlare quotidiano spesso si preferisce «dopo che…» o «una volta finito…». Differenza con il gerundio di ieri: il gerundio dice un'azione in corso, il participio un'azione *già conclusa*."
+   ]
+  ],
+  "forms": {
+   "cap": "Participio passato che concorda con il soggetto",
+   "head": [
+    "Soggetto",
+    "Participio",
+    "Frase"
+   ],
+   "rows": [
+    [
+     "il lavoro (m. sing.)",
+     "finito",
+     "Finito il lavoro, sono uscita."
+    ],
+    [
+     "la cena (f. sing.)",
+     "finita",
+     "Finita la cena, siamo crollati sul divano."
+    ],
+    [
+     "i compiti (m. pl.)",
+     "finiti",
+     "Finiti i compiti, ho scritto a Kevin."
+    ],
+    [
+     "le ferie (f. pl.)",
+     "finite",
+     "Finite le ferie, si torna a lavoro."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Finita il lavoro, sono uscita.",
+    "Finito il lavoro, sono uscita.",
+    "Il participio si accorda con il suo soggetto («il lavoro», maschile singolare), non con «io»."
+   ],
+   [
+    "Mentre finito il lavoro, sono uscita.",
+    "Una volta finito il lavoro, sono uscita. / Finito il lavoro, sono uscita.",
+    "Il participio non si introduce con «mentre»: ammette «una volta», «dopo», «appena»."
+   ],
+   [
+    "Il lavoro finito, sono uscita.",
+    "Finito il lavoro, sono uscita.",
+    "Nell'italiano moderno il soggetto di norma segue il participio; l'ordine inverso è antico o letterario."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "valore temporale",
+    "ex": [
+     [
+      "[[Finita la serie|part-ass]], Kevin ha chiesto: «e adesso?».",
+      "The series finished, Kevin asked: 'and now?'"
+     ],
+     [
+      "[[Appena arrivata a casa|part-ass]], mi sono infilata il pigiama.",
+      "As soon as I got home, I put on my pyjamas."
+     ]
+    ]
+   },
+   {
+    "h": "Lavoro",
+    "gloss": "valore causale",
+    "ex": [
+     [
+      "[[Scaduta la consegna|part-ass]], il capo era già nervoso.",
+      "The deadline having passed, the boss was already tense."
+     ],
+     [
+      "[[Finita la riunione|part-ass]], ho respirato a fondo.",
+      "The meeting over, I took a deep breath."
+     ]
+    ]
+   },
+   {
+    "h": "Tempo libero",
+    "gloss": "una volta / dopo",
+    "ex": [
+     [
+      "[[Una volta finito l'allenamento|part-ass]], preparo la cena.",
+      "Once the workout is done, I make dinner."
+     ],
+     [
+      "[[Comprato il cappotto su Vinted|part-ass]], ho aspettato il pacco per giorni.",
+      "Once the coat was bought on Vinted, I waited days for the parcel."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "___ (finire) il turno, sono andata in palestra.",
+    "ans": [
+     "finito",
+     "Finito"
+    ],
+    "label": "Completa",
+    "why": "Soggetto «il turno»: maschile singolare, quindi «finito»."
+   },
+   {
+    "type": "coniuga",
+    "q": "___ (preparare) la cena, Kevin e io ci siamo seduti sul divano.",
+    "ans": [
+     "preparata",
+     "Preparata"
+    ],
+    "label": "Completa",
+    "why": "Il participio si accorda con «la cena»: preparata."
+   },
+   {
+    "type": "coniuga",
+    "q": "___ (arrivare) le amiche, la festa è cominciata davvero.",
+    "ans": [
+     "arrivate",
+     "Arrivate"
+    ],
+    "label": "Completa",
+    "why": "Soggetto «le amiche»: femminile plurale, quindi «arrivate»."
+   },
+   {
+    "type": "trasforma",
+    "q": "Usa il participio assoluto: Dopo che abbiamo mangiato la pizza, abbiamo guardato un film.",
+    "ans": [
+     "Mangiata la pizza, abbiamo guardato un film.",
+     "Mangiata la pizza abbiamo guardato un film.",
+     "Una volta mangiata la pizza, abbiamo guardato un film.",
+     "Una volta mangiata la pizza abbiamo guardato un film.",
+     "Dopo mangiata la pizza, abbiamo guardato un film."
+    ],
+    "why": "Participio al femminile come «la pizza»; «una volta» e «dopo» sono ammessi."
+   },
+   {
+    "type": "trasforma",
+    "q": "Usa il participio assoluto: Quando è arrivato l'inverno, Torino si è riempita di nebbia.",
+    "ans": [
+     "Arrivato l'inverno, Torino si è riempita di nebbia.",
+     "Arrivato l'inverno Torino si è riempita di nebbia.",
+     "Venuto l'inverno, Torino si è riempita di nebbia.",
+     "Venuto l'inverno Torino si è riempita di nebbia."
+    ],
+    "why": "Come «Venuto l'inverno, scese grande neve» (Enciclopedia dell'italiano)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Dillo con «appena»: Subito dopo che ho letto il messaggio, ho risposto.",
+    "ans": [
+     "Appena letto il messaggio, ho risposto.",
+     "Appena letto il messaggio ho risposto."
+    ],
+    "why": "«Appena» + participio: immediatezza; il messaggio è il soggetto, quindi «letto»."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "Finito la riunione, sono scappata.",
+     "Finita la riunione, sono scappata.",
+     "Finita il riunione, sono scappata."
+    ],
+    "correct": 1,
+    "why": "«La riunione» è femminile singolare: finita."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi con un participio assoluto sulla tua giornata (es. «Finita la riunione, …»): una con «appena» o «una volta»."
+   }
+  ],
+  "week": [
+   [
+    "gerundio",
+    "Ieri, giovedì",
+    "«Scendendo dal tram, ho perso le chiavi»",
+    "Il gerundio presente e passato, stare + gerundio."
+   ],
+   [
+    "conn-cons",
+    "Mercoledì",
+    "«Era così stanca che…»",
+    "Consecutive: così… che, troppo… per."
+   ],
+   [
+    "conn-caus",
+    "Martedì",
+    "«Siccome piove, resto»",
+    "Causali: siccome, dato che."
+   ]
+  ],
+  "next": [
+   "L'infinito passato",
+   "Inf. passato: «Dopo aver finito il lavoro, sono uscita»"
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cosa facciamo oggi, giorno di Natale?",
+    "why": "Dalla grammatica del giorno.",
+    "phrases": [
+     [
+      "[[Finito il pranzo|part-ass]], ci buttiamo sul divano.",
+      "Once lunch is over, we collapse on the sofa."
+     ],
+     [
+      "Penso che sia meglio restare a casa.",
+      "I think it's better to stay home."
+     ],
+     [
+      "[[Aperti i regali|part-ass]], guardiamo un film?",
+      "Presents opened, shall we watch a film?"
+     ]
+    ],
+    "followups": [
+     "Chi cucina oggi?",
+     "Quanto panettone mangiamo?",
+     "Chiamiamo tua mamma?"
+    ]
+   },
+   {
+    "q": "Mettiamo il video del camino su Netflix?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "[[Acceso il televisore|part-ass]], sembra di avere un camino vero.",
+      "With the TV on, it feels like having a real fireplace."
+     ],
+     [
+      "Credo che sia l'idea più pigra del mondo.",
+      "I think it's the laziest idea in the world."
+     ],
+     [
+      "Se avessimo un camino, lo useremmo davvero?",
+      "If we had a fireplace, would we really use it?"
+     ]
+    ],
+    "followups": [
+     "Preferisci il fuoco o il rumore della pioggia?",
+     "Con musica o senza?",
+     "Quanto lo guardiamo?"
+    ]
+   },
+   {
+    "q": "Ti piacciono le biblioteche, anche quelle pirata?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "[[Chiuso il sito|part-ass]], dove scarichi i libri adesso?",
+      "With the site closed, where do you download books now?"
+     ],
+     [
+      "Mi sembra che costino troppo, i libri universitari.",
+      "University books seem too expensive to me."
+     ],
+     [
+      "Preferisco comprare un libro, così l'autore guadagna.",
+      "I'd rather buy a book, so the author earns."
+     ]
+    ],
+    "followups": [
+     "Carta o e-book?",
+     "Quanti libri hai in casa?",
+     "Chi legge di più, tu o io?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "[[Finito il pranzo|part-ass]], Kevin è tornato a letto «a riposare gli occhi».",
+    "Lunch over, Kevin went back to bed 'to rest his eyes'."
+   ],
+   [
+    "[[Aperto il regalo|part-ass]], ha detto «grazie» senza togliersi il pigiama.",
+    "Present opened, he said 'thanks' without taking off his pyjamas."
+   ],
+   [
+    "[[Arrivata l'ora di lavare i piatti|part-ass]], Kevin si è addormentato all'improvviso.",
+    "When it was time to wash up, Kevin suddenly fell asleep."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Finita la cena, siamo crollati sul divano.",
+   "Appena arrivata a casa, mi sono tolta le scarpe.",
+   "Una volta finito il lavoro, vado in palestra.",
+   "Credo che sia una bella idea.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Cosa fai appena arrivi a casa la sera?",
+    "participio assoluto: appena + participio"
+   ],
+   [
+    "Come passi di solito il giorno di Natale?",
+    "participio assoluto, penso che"
+   ],
+   [
+    "Cosa fai una volta finito il lavoro?",
+    "una volta + participio"
+   ],
+   [
+    "Cosa pensi dei video del camino su Netflix?",
+    "credo che, participio assoluto"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Ordina un caffè e fai gli auguri di Natale.",
+   [
+    "Buongiorno, un caffè, per favore.",
+    "Buon Natale! Anche a lei.",
+    "Sto aspettando un'amica, mi siedo qui."
+   ]
+  ],
+  [
+   "Per strada",
+   "Chiedi a uno sconosciuto che programmi ha per Natale.",
+   [
+    "Scusi, come passa il Natale, di solito?",
+    "Che bello! Buone feste!",
+    "Grazie mille, auguri anche a lei."
+   ]
+  ],
+  [
+   "Da un negozio aperto",
+   "Chiedi se hanno ancora panettone o dolci.",
+   [
+    "Scusi, avete ancora un panettone piccolo?",
+    "Ce n'è uno senza canditi?",
+    "Grazie, buone feste!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi se la giacca è ancora disponibile.",
+   [
+    "Buongiorno, la giacca è ancora disponibile?",
+    "Ha difetti? Sto cercando qualcosa di vintage.",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Le mie amiche sono ___ al mercatino di Natale ieri sera.",
+    [
+     "andate",
+     "andati",
+     "andata"
+    ],
+    0,
+    "Soggetto femminile plurale con essere: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Domani vado ___ palestra e poi pranzo ___ mia madre.",
+    [
+     "in … da",
+     "a … in",
+     "al … a"
+    ],
+    0,
+    "«In palestra» (luogo abituale); «da» con le persone.",
+    "a-in-luoghi"
+   ],
+   [
+    "Credo che il camino su Netflix ___ una bella idea.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «credo che» serve il congiuntivo presente.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se avessimo un camino, ___ la sera accanto al fuoco.",
+    [
+     "staremmo",
+     "staremo",
+     "stavamo"
+    ],
+    0,
+    "Periodo ipotetico dell'irrealtà: congiuntivo imperfetto + condizionale.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "As soon as I got home",
+   "Appena arrivata a casa"
+  ],
+  [
+   "Once the work is finished",
+   "Una volta finito il lavoro"
+  ],
+  [
+   "A pardon",
+   "Una grazia"
+  ],
+  [
+   "A fireplace",
+   "Un camino"
+  ],
+  [
+   "To download",
+   "Scaricare"
+  ],
+  [
+   "A lawsuit",
+   "Una causa"
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: Il Post (23-24 dicembre): tre articoli letti come riassunti e riscritti con parole mie (non copiati), con link all'originale; il feed RSS dava 403 su /feed/ ma /cultura/feed/ ha funzionato. Grammatica (participio assoluto) verificata su Treccani, Enciclopedia dell'italiano «Participio» e La grammatica italiana «Participio»; nessuna consulenza Crusca né thread Reddit trovati/apribili sul tema (old.reddit.com bloccato), quindi nessuna affermazione sull'uso parlato oltre quanto dicono le fonti. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
