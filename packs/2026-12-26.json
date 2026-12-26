@@ -1,0 +1,1269 @@
+{
+ "version": 2,
+ "date": "2026-12-26",
+ "dateLabel": "Sabato 26 dicembre",
+ "greeting": {
+  "lede": "Buon Santo Stefano! Oggi perché Natale è il 25 dicembre, il finale di «Una poltrona per due» e i bambini del nuovo Harry Potter. In grammatica: l'infinito passato, per dire «dopo aver…» senza ripetere il soggetto: «Dopo aver mangiato, mi sono sdraiata».",
+  "notes": [
+   [
+    "Com'è andato il pranzo di Natale? Cosa fai oggi, a Santo Stefano?",
+    "diario"
+   ],
+   [
+    "Avete guardato «Una poltrona per due» tu e Kevin, o avete resistito?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», congiuntivo. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Santo Stefano e film di Natale con Kevin",
+   "desc": "Prompt e prese in giro con l'infinito passato.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato il Natale? Cosa fai oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Perché Natale è il 25 dicembre",
+   "desc": "Saturnalia, Sol Invictus e solstizio.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "night"
+  },
+  {
+   "id": "gr",
+   "title": "«Dopo aver finito, sono uscita»",
+   "desc": "L'infinito passato.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a una persona che film guarda a Natale.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "La truffa delle arance",
+   "desc": "Il finale di «Una poltrona per due».",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andato il tuo Natale?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Bambini attori e fama",
+   "desc": "Il nuovo Harry Potter e la protezione dei minori.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Perché Natale è proprio il 25 dicembre",
+   "img": "night",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "Nessuna fonte dice che Gesù sia nato il 25 dicembre: allora perché proprio oggi?",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/25/natale-25-dicembre-perche-storia/",
+   "why": "Storia e curiosità da dire a cena: e c'è un infinito passato nascosto nel testo.",
+   "paragraphs": [
+    "Nessun documento storico dice che Gesù sia nato il 25 dicembre. La data è {simbolica|0}: la prima traccia scritta del Natale è il Cronografo del 354, che ci dice che nel 336 la festa si celebrava già a Roma.",
+    "Secondo molti studiosi, la Chiesa ha scelto questo giorno per dare un significato cristiano a due feste romane. La prima erano i {Saturnalia|1}, a metà dicembre: si ribaltavano i ruoli sociali e ci si scambiavano piccoli regali. La seconda era la festa del Sol Invictus, il «sole mai sconfitto».",
+    "Contava anche il {solstizio|2} d'inverno. Alla fine del III secolo il calendario romano lo fissava proprio al 25 dicembre, e in molte culture del Nord era il momento dopo il quale le giornate ricominciavano a {allungarsi|3}.",
+    "I primi cristiani avevano proposto anche altre date, come il 18 novembre, il 28 marzo o il 20 maggio. Dopo [[aver scelto|inf-pass]] il 25 dicembre, la Chiesa ha lasciato che le usanze pagane si mescolassero alle sue: l'albero, per esempio, viene dai riti germanici del solstizio.",
+    "Anche Babbo Natale ha una storia lunga. Parte da san Nicola di Myra, passa per il Sinterklaas olandese e arriva all'America. In Italia è diventato popolare dopo la guerra e, nella maggior parte delle regioni, ha preso il posto di Gesù Bambino, di Santa Lucia o di san Nicola come {portatore|4} di regali."
+   ],
+   "words": [
+    [
+     "simbolico",
+     "symbolic",
+     "Una data simbolica."
+    ],
+    [
+     "i Saturnalia",
+     "Saturnalia (Roman winter festival)",
+     "I Saturnalia erano una festa."
+    ],
+    [
+     "il solstizio",
+     "solstice",
+     "Il solstizio d'inverno è il 21 dicembre."
+    ],
+    [
+     "allungarsi",
+     "to get longer",
+     "Le giornate iniziano ad allungarsi."
+    ],
+    [
+     "il portatore",
+     "bearer",
+     "Il portatore di regali."
+    ]
+   ],
+   "gloss": {
+    "documento": [
+     "document",
+     ""
+    ],
+    "storico": [
+     "historical",
+     ""
+    ],
+    "simbolica": [
+     "symbolic",
+     ""
+    ],
+    "traccia": [
+     "trace",
+     ""
+    ],
+    "scritta": [
+     "written",
+     ""
+    ],
+    "cronografo": [
+     "chronograph (a Roman almanac)",
+     "Il Cronografo del 354 è un calendario illustrato."
+    ],
+    "celebrava": [
+     "was celebrated",
+     ""
+    ],
+    "studiosi": [
+     "scholars",
+     ""
+    ],
+    "chiesa": [
+     "church",
+     ""
+    ],
+    "significato": [
+     "meaning",
+     ""
+    ],
+    "cristiano": [
+     "Christian",
+     ""
+    ],
+    "saturnalia": [
+     "Saturnalia",
+     ""
+    ],
+    "ribaltavano": [
+     "turned upside down",
+     ""
+    ],
+    "ruoli": [
+     "roles",
+     ""
+    ],
+    "scambiavano": [
+     "exchanged",
+     ""
+    ],
+    "sconfitto": [
+     "defeated",
+     ""
+    ],
+    "solstizio": [
+     "solstice",
+     ""
+    ],
+    "fissava": [
+     "set, fixed",
+     ""
+    ],
+    "culture": [
+     "cultures",
+     ""
+    ],
+    "giornate": [
+     "days (as in daylight)",
+     ""
+    ],
+    "allungarsi": [
+     "to get longer",
+     ""
+    ],
+    "proposto": [
+     "proposed",
+     ""
+    ],
+    "usanze": [
+     "customs",
+     ""
+    ],
+    "pagane": [
+     "pagan",
+     ""
+    ],
+    "mescolassero": [
+     "mix (subj. imperf.)",
+     "«lasciare che» + congiuntivo."
+    ],
+    "riti": [
+     "rites",
+     ""
+    ],
+    "germanici": [
+     "Germanic",
+     ""
+    ],
+    "olandese": [
+     "Dutch",
+     ""
+    ],
+    "popolare": [
+     "popular",
+     ""
+    ],
+    "guerra": [
+     "war",
+     ""
+    ],
+    "regioni": [
+     "regions",
+     ""
+    ],
+    "portatore": [
+     "bearer",
+     ""
+    ],
+    "regali": [
+     "gifts",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Secondo l'articolo, perché si festeggia il 25 dicembre?",
+     [
+      "Perché la Chiesa ha dato un senso cristiano a feste romane già esistenti",
+      "Perché Gesù è nato certamente quel giorno",
+      "Perché Babbo Natale arriva in quella data"
+     ],
+     0,
+     "Secondo e terzo paragrafo: Saturnalia, Sol Invictus e solstizio."
+    ],
+    [
+     "Che cos'erano i Saturnalia?",
+     [
+      "Una festa di metà dicembre con ruoli ribaltati e piccoli regali",
+      "Un tipo di calendario",
+      "Il nome romano dell'albero di Natale"
+     ],
+     0,
+     "Secondo paragrafo."
+    ],
+    [
+     "«Dopo aver scelto il 25 dicembre, la Chiesa ha lasciato…»: chi ha scelto la data?",
+     [
+      "La Chiesa, come soggetto della frase principale",
+      "I primi cristiani",
+      "Gli studiosi"
+     ],
+     0,
+     "Infinito passato: il soggetto è lo stesso della principale."
+    ]
+   ],
+   "tellKevin": "«Lo sapevi che il Natale è il 25 dicembre perché i Romani festeggiavano già il sole? [[Dopo aver scoperto|inf-pass]] questa cosa, ho guardato l'albero in modo diverso.»"
+  },
+  {
+   "title": "Il finale di «Una poltrona per due», spiegato",
+   "img": "cinema",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "Il film che gli italiani guardano ogni vigilia dal 1997: ma come funziona la truffa delle arance?",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/24/spiegazione-finale-una-poltrona-per-due/",
+   "why": "Cinema + un po' di economia: finalmente capisci cosa succede alla fine.",
+   "paragraphs": [
+    "«Una poltrona per due» è uscito nel 1983, lo ha diretto John Landis e i protagonisti sono Eddie Murphy e Dan Aykroyd. In Italia la tv lo trasmette la sera della vigilia dal 1997, anche se in realtà non è un film di Natale.",
+    "Tutto parte da una {scommessa|0}. I fratelli Duke, che dirigono una società di intermediazione finanziaria, vogliono capire se il crimine dipende dall'ambiente sociale o dalla genetica. Per scoprirlo, scambiano la vita di Louis Winthorpe, un broker di successo, con quella di Billy Valentine, un senzatetto.",
+    "Il risultato sorprende tutti: Valentine impara in fretta la finanza, mentre Winthorpe va in pezzi. Quando Valentine scopre che i Duke si scambiano un dollaro come premio della scommessa, si allea con Winthorpe per vendicarsi.",
+    "Il piano riguarda i {futures|1}, cioè contratti che fissano oggi il prezzo di una vendita futura. I due si procurano in anticipo un rapporto sul raccolto di arance e ne consegnano ai Duke una versione falsa, dove il raccolto è pessimo. I Duke comprano molti contratti sul succo d'arancia e il prezzo sale.",
+    "Poi arriva il rapporto vero: il raccolto è ottimo e il prezzo {crolla|2}. I protagonisti, che avevano venduto quando era alto e ricomprato quando era basso, si arricchiscono, e i Duke restano senza niente.",
+    "L'articolo ricorda anche che quel tipo di {informazioni riservate|3} allora non era illegale negli Stati Uniti: lo è diventato nel 2010, con una norma soprannominata «Eddie Murphy Rule». Oggi, aggiunge, i mercati sono digitali, e le urla e i foglietti della Borsa del film non esistono più."
+   ],
+   "words": [
+    [
+     "la scommessa",
+     "bet",
+     "Hanno fatto una scommessa."
+    ],
+    [
+     "i futures",
+     "futures contracts",
+     "Comprare dei futures."
+    ],
+    [
+     "crollare",
+     "to collapse",
+     "Il prezzo crolla."
+    ],
+    [
+     "le informazioni riservate",
+     "inside information",
+     "Usare informazioni riservate."
+    ]
+   ],
+   "gloss": {
+    "uscito": [
+     "released",
+     ""
+    ],
+    "diretto": [
+     "directed",
+     ""
+    ],
+    "protagonisti": [
+     "leads",
+     ""
+    ],
+    "trasmette": [
+     "broadcasts",
+     ""
+    ],
+    "vigilia": [
+     "Christmas Eve",
+     ""
+    ],
+    "scommessa": [
+     "bet",
+     ""
+    ],
+    "fratelli": [
+     "brothers",
+     ""
+    ],
+    "dirigono": [
+     "run, manage",
+     ""
+    ],
+    "società": [
+     "company",
+     ""
+    ],
+    "intermediazione": [
+     "brokerage",
+     ""
+    ],
+    "finanziaria": [
+     "financial",
+     ""
+    ],
+    "crimine": [
+     "crime",
+     ""
+    ],
+    "ambiente": [
+     "environment",
+     ""
+    ],
+    "genetica": [
+     "genetics",
+     ""
+    ],
+    "scambiano": [
+     "swap",
+     ""
+    ],
+    "senzatetto": [
+     "homeless person",
+     ""
+    ],
+    "sorprende": [
+     "surprises",
+     ""
+    ],
+    "finanza": [
+     "finance",
+     ""
+    ],
+    "va in pezzi": [
+     "falls apart",
+     ""
+    ],
+    "premio": [
+     "prize",
+     ""
+    ],
+    "si allea": [
+     "teams up",
+     ""
+    ],
+    "vendicarsi": [
+     "to take revenge",
+     ""
+    ],
+    "contratti": [
+     "contracts",
+     ""
+    ],
+    "fissano": [
+     "set",
+     ""
+    ],
+    "prezzo": [
+     "price",
+     ""
+    ],
+    "vendita": [
+     "sale",
+     ""
+    ],
+    "procurano": [
+     "obtain",
+     ""
+    ],
+    "raccolto": [
+     "harvest",
+     ""
+    ],
+    "consegnano": [
+     "hand over",
+     ""
+    ],
+    "falsa": [
+     "fake",
+     ""
+    ],
+    "pessimo": [
+     "terrible",
+     ""
+    ],
+    "succo": [
+     "juice",
+     ""
+    ],
+    "crolla": [
+     "collapses",
+     ""
+    ],
+    "alto": [
+     "high",
+     ""
+    ],
+    "basso": [
+     "low",
+     ""
+    ],
+    "si arricchiscono": [
+     "get rich",
+     ""
+    ],
+    "illegale": [
+     "illegal",
+     ""
+    ],
+    "norma": [
+     "rule",
+     ""
+    ],
+    "soprannominata": [
+     "nicknamed",
+     ""
+    ],
+    "borsa": [
+     "stock exchange",
+     ""
+    ],
+    "urla": [
+     "shouting",
+     ""
+    ],
+    "foglietti": [
+     "slips of paper",
+     ""
+    ]
+   }
+  },
+  {
+   "title": "I bambini del nuovo Harry Potter saranno più protetti?",
+   "img": "cinema",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Tre dodicenni reciteranno per dieci anni nella serie HBO: cosa è cambiato dai tempi di Radcliffe e Watson?",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/25/attori-bambini-harry-potter/",
+   "why": "Fama, social e lavoro minorile: un tema da raccontare con opinioni tue.",
+   "paragraphs": [
+    "Dominic McLaughlin, Alastair Stout e Arabella Stanton hanno dodici anni e hanno firmato un contratto che li terrà impegnati per circa un decennio nella nuova serie HBO su Harry Potter. L'articolo si chiede se saranno {tutelati|0} meglio degli attori dei film originali.",
+    "Daniel Radcliffe, Rupert Grint ed Emma Watson hanno raccontato più volte quanto sia stata dura la fama da bambini. Radcliffe ha collegato la sua dipendenza dall'alcol alla sensazione di essere sempre osservato; Grint ha detto che soldi e notorietà arrivati all'improvviso lo hanno travolto. Watson ricorda giornalisti che {distorcevano|1} le sue parole, fotografi che la inseguivano e un sito di fan con il conto alla rovescia per il suo diciottesimo compleanno.",
+    "Le regole cambiano da paese a paese. In California il 15% di quanto guadagna un minorenne finisce su un conto che si può toccare solo a diciotto anni; nel Regno Unito una norma simile non esiste, anche se una campagna chiede di introdurla. La legge britannica regola orari e scuola dei bambini attori, ma non dice nulla sulla protezione online, dove ci sono solo linee guida non vincolanti.",
+    "Katie Leung, che nei film era Cho Chang, ha ricevuto commenti razzisti sui social e le avevano consigliato di {smentire|2} le voci e basta. Radcliffe ha chiesto assistenza psicologica per i giovani attori e ha invitato i giornalisti a smettere di fare domande sul vecchio cast, per lasciare lavorare in pace i nuovi. Non è chiaro, conclude l'articolo, se la produzione offra un supporto psicologico."
+   ],
+   "words": [
+    [
+     "tutelare",
+     "to protect",
+     "Bisogna tutelare i minori."
+    ],
+    [
+     "distorcere",
+     "to distort",
+     "Distorcono le parole."
+    ],
+    [
+     "smentire",
+     "to deny",
+     "Smentire una voce."
+    ]
+   ],
+   "gloss": {
+    "firmato": [
+     "signed",
+     ""
+    ],
+    "contratto": [
+     "contract",
+     ""
+    ],
+    "impegnati": [
+     "busy, committed",
+     ""
+    ],
+    "decennio": [
+     "decade",
+     ""
+    ],
+    "tutelati": [
+     "protected",
+     ""
+    ],
+    "originali": [
+     "original",
+     ""
+    ],
+    "raccontato": [
+     "told",
+     ""
+    ],
+    "dura": [
+     "hard",
+     ""
+    ],
+    "fama": [
+     "fame",
+     ""
+    ],
+    "collegato": [
+     "linked",
+     ""
+    ],
+    "dipendenza": [
+     "addiction",
+     ""
+    ],
+    "alcol": [
+     "alcohol",
+     ""
+    ],
+    "sensazione": [
+     "feeling",
+     ""
+    ],
+    "osservato": [
+     "watched",
+     ""
+    ],
+    "notorietà": [
+     "fame",
+     ""
+    ],
+    "travolto": [
+     "overwhelmed",
+     ""
+    ],
+    "giornalisti": [
+     "journalists",
+     ""
+    ],
+    "distorcevano": [
+     "twisted",
+     ""
+    ],
+    "inseguivano": [
+     "chased",
+     ""
+    ],
+    "conto alla rovescia": [
+     "countdown",
+     ""
+    ],
+    "regole": [
+     "rules",
+     ""
+    ],
+    "guadagna": [
+     "earns",
+     ""
+    ],
+    "minorenne": [
+     "minor",
+     ""
+    ],
+    "simile": [
+     "similar",
+     ""
+    ],
+    "campagna": [
+     "campaign",
+     ""
+    ],
+    "regola": [
+     "regulates",
+     ""
+    ],
+    "orari": [
+     "hours",
+     ""
+    ],
+    "vincolanti": [
+     "binding",
+     ""
+    ],
+    "razzisti": [
+     "racist",
+     ""
+    ],
+    "smentire": [
+     "to deny",
+     ""
+    ],
+    "voci": [
+     "rumours",
+     ""
+    ],
+    "assistenza": [
+     "support",
+     ""
+    ],
+    "psicologica": [
+     "psychological",
+     ""
+    ],
+    "cast": [
+     "cast",
+     ""
+    ],
+    "produzione": [
+     "production",
+     ""
+    ]
+   }
+  }
+ ],
+ "grammar": {
+  "id": "inf-pass",
+  "b2": "inf-pass",
+  "title": "«Dopo aver finito il lavoro, sono uscita»: l'infinito passato",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Ieri il participio assoluto, oggi il suo cugino più usato: l'infinito passato dice «dopo che ho fatto…» senza congiunzione e senza ripetere il soggetto. «Dopo aver mangiato, mi sono sdraiata.»",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Temporali, proposizioni»",
+    "https://www.treccani.it/enciclopedia/proposizioni-temporali_(La-grammatica-italiana)/"
+   ],
+   [
+    "Treccani, La grammatica italiana, «Infinito»",
+    "https://www.treccani.it/enciclopedia/infinito_(La-grammatica-italiana)/"
+   ],
+   [
+    "Treccani, Enciclopedia dell'italiano, «Infinito»",
+    "https://www.treccani.it/enciclopedia/infinito_(Enciclopedia-dell'Italiano)/"
+   ],
+   [
+    "Zanichelli Aula di Lingue, «Le forme implicite: l'infinito semplice e composto»",
+    "https://aulalingue.scuola.zanichelli.it/benvenuti/2013/03/07/le-forme-implicite-linfinito-semplice-e-composto/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "L'infinito passato (o composto) si forma con *l'infinito dell'ausiliare + il participio passato*: «avere cantato», «essere partito» (Zanichelli; Treccani: «avere amato», «avere dormito»). Per la posteriorità implicita la Grammatica Treccani indica la costruzione con *dopo + infinito passato*: «I primi giorni *dopo aver smesso* di fumare sono i più difficili»."
+   ],
+   [
+    "Come si costruisce",
+    "*dopo* + *aver / essere* + participio, poi la principale: «Dopo aver finito i compiti, vengo da te» (Zanichelli). Si usa l'ausiliare che useresti nel passato prossimo: *avere* con «mangiare», *essere* con «andare», «arrivare», «svegliarsi». Con *essere* il participio si accorda con il soggetto (anche nei riflessivi: «essersi fatta aspettare», esempio nell'Enciclopedia dell'italiano). Davanti a *aver* e *esser* la *-e* finale può cadere: «aver vinto», «esser venuto»."
+   ],
+   [
+    "Quando usarlo (e quando no)",
+    "Le subordinate implicite hanno *normalmente lo stesso soggetto* della principale (Zanichelli): «*Dopo aver mangiato* [io], *sono uscita* [io]». Se vuoi dire che qualcun altro ha fatto l'azione, la Grammatica Treccani offre la forma esplicita: *dopo che* + indicativo («Potrai alzarti da tavola solo dopo che avrai finito di mangiare»). Per l'infinito passato dopo altre preposizioni: *per* dà la causa («per essersi comportato male»), *di* dopo un aggettivo («non contento di averla richiusa»)."
+   ],
+   [
+    "Alternative",
+    "Per la posteriorità c'è anche il *participio passato*, spesso con *una volta*: «Una volta arrivati sul luogo, capiremo meglio» (Treccani). Ieri hai visto il participio assoluto: l'infinito passato mantiene il soggetto della frase principale, mentre il participio assoluto ha il suo. Un uso particolare dell'infinito passato è il desiderio rimpianto: «Averlo saputo prima!» (Treccani)."
+   ]
+  ],
+  "forms": {
+   "cap": "Infinito passato = aver(e) / esser(e) + participio",
+   "head": [
+    "Verbo",
+    "Infinito passato",
+    "Frase"
+   ],
+   "rows": [
+    [
+     "mangiare",
+     "aver(e) mangiato",
+     "Dopo aver mangiato, mi sono sdraiata."
+    ],
+    [
+     "andare",
+     "essere andato/a/i/e",
+     "Dopo essere andata in palestra, ho fatto la doccia."
+    ],
+    [
+     "svegliarsi",
+     "essersi svegliato/a",
+     "Dopo essersi svegliato, Kevin è tornato a letto."
+    ],
+    [
+     "non dormire",
+     "per non aver dormito",
+     "Sono stanca per non aver dormito."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Dopo avere andata a casa, mi sono messa il pigiama.",
+    "Dopo essere andata a casa, mi sono messa il pigiama.",
+    "«Andare» vuole *essere*, e il participio si accorda con il soggetto (andata)."
+   ],
+   [
+    "Dopo che aver finito il turno, sono uscita.",
+    "Dopo aver finito il turno, sono uscita. / Dopo che ho finito il turno, sono uscita.",
+    "Con *dopo che* serve un verbo di modo finito (indicativo); con l'infinito si dice *dopo aver*."
+   ],
+   [
+    "Dopo mangiare, mi sono sdraiata.",
+    "Dopo aver mangiato, mi sono sdraiata.",
+    "Per dire «dopo» con l'infinito si usa il passato: l'azione è già conclusa."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "dopo + aver/essere + participio",
+    "ex": [
+     [
+      "[[Dopo aver guardato|inf-pass]] tre puntate, Kevin ha detto «ancora una».",
+      "After watching three episodes, Kevin said 'one more'."
+     ],
+     [
+      "[[Dopo essersi alzato|inf-pass]] alle undici, è tornato a letto.",
+      "After getting up at eleven, he went back to bed."
+     ]
+    ]
+   },
+   {
+    "h": "Lavoro",
+    "gloss": "stesso soggetto: io",
+    "ex": [
+     [
+      "[[Dopo aver consegnato|inf-pass]] il report, ho respirato.",
+      "After handing in the report, I breathed."
+     ],
+     [
+      "Ero nervosa [[per non aver dormito|inf-pass]] abbastanza.",
+      "I was tense for not having slept enough."
+     ]
+    ]
+   },
+   {
+    "h": "Tempo libero",
+    "gloss": "alternativa: una volta + participio",
+    "ex": [
+     [
+      "[[Dopo aver comprato|inf-pass]] il cappotto su Vinted, ho aspettato il pacco.",
+      "After buying the coat on Vinted, I waited for the parcel."
+     ],
+     [
+      "[[Una volta arrivata|inf-pass]] in palestra, mi sono sentita meglio.",
+      "Once I got to the gym, I felt better."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Dopo ___ (finire) il turno, sono andata in palestra.",
+    "ans": [
+     "aver finito",
+     "avere finito"
+    ],
+    "label": "Completa",
+    "why": "Finire si coniuga con avere: aver(e) finito."
+   },
+   {
+    "type": "coniuga",
+    "q": "Dopo ___ (arrivare) a casa, mi sono messa il pigiama.",
+    "ans": [
+     "essere arrivata",
+     "esser arrivata"
+    ],
+    "label": "Completa",
+    "why": "Arrivare vuole essere, e il participio si accorda con «io» (femminile): arrivata."
+   },
+   {
+    "type": "coniuga",
+    "q": "Kevin si è scusato per ___ (dormire) fino alle undici.",
+    "ans": [
+     "aver dormito",
+     "avere dormito"
+    ],
+    "label": "Completa",
+    "why": "Per + infinito passato dà la causa (Zanichelli: «per essersi comportato male»)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Usa l'infinito passato: Dopo che ho mangiato il panettone, ho avuto mal di pancia.",
+    "ans": [
+     "Dopo aver mangiato il panettone, ho avuto mal di pancia.",
+     "Dopo aver mangiato il panettone ho avuto mal di pancia.",
+     "Dopo avere mangiato il panettone, ho avuto mal di pancia.",
+     "Dopo avere mangiato il panettone ho avuto mal di pancia."
+    ],
+    "why": "Stesso soggetto (io): dopo + aver(e) + mangiato."
+   },
+   {
+    "type": "trasforma",
+    "q": "Usa l'infinito passato: Dopo che Kevin si è svegliato, è tornato a letto.",
+    "ans": [
+     "Dopo essersi svegliato, Kevin è tornato a letto.",
+     "Dopo essersi svegliato Kevin è tornato a letto.",
+     "Kevin, dopo essersi svegliato, è tornato a letto.",
+     "Dopo essersi svegliato, è tornato a letto.",
+     "Dopo esser svegliato, Kevin è tornato a letto."
+    ],
+    "why": "Verbo riflessivo: essersi svegliato, accordato con Kevin (maschile)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Dillo con «una volta» + participio: Dopo aver letto il messaggio, ho risposto.",
+    "ans": [
+     "Una volta letto il messaggio, ho risposto.",
+     "Una volta letto il messaggio ho risposto."
+    ],
+    "why": "Alternativa indicata da Treccani: una volta + participio passato."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "Dopo avere andata al cinema, siamo andate a cena.",
+     "Dopo essere andate al cinema, siamo andate a cena.",
+     "Dopo essere andato al cinema, siamo andate a cena."
+    ],
+    "correct": 1,
+    "why": "Andare vuole essere; il soggetto è «noi» femminile plurale: andate."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi sulla tua giornata con «dopo aver / dopo essere» + participio: una con un verbo con essere (andare, arrivare, uscire)."
+   }
+  ],
+  "week": [
+   [
+    "part-ass",
+    "Ieri, venerdì",
+    "«Finita la cena, siamo crollati»",
+    "Il participio assoluto."
+   ],
+   [
+    "gerundio",
+    "Giovedì",
+    "«Scendendo dal tram, ho perso le chiavi»",
+    "Il gerundio presente e passato."
+   ],
+   [
+    "conn-cons",
+    "Mercoledì",
+    "«Era così stanca che…»",
+    "Consecutive: così… che, troppo… per."
+   ]
+  ],
+  "next": [
+   "Il passivo",
+   "Essere / venire + participio: «La data è stata scelta dalla Chiesa»"
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cosa facciamo oggi, a Santo Stefano?",
+    "why": "Dalla grammatica del giorno.",
+    "phrases": [
+     [
+      "[[Dopo aver mangiato|inf-pass]] tutto il panettone, restiamo a casa?",
+      "After eating all the panettone, do we stay home?"
+     ],
+     [
+      "Penso che sia meglio non uscire.",
+      "I think it's better not to go out."
+     ],
+     [
+      "[[Una volta svegli|inf-pass]], decidiamo.",
+      "Once we're awake, we decide."
+     ]
+    ],
+    "followups": [
+     "Chi prepara il caffè?",
+     "Guardiamo un film o una serie?",
+     "Chiamiamo qualcuno?"
+    ]
+   },
+   {
+    "q": "Hai mai visto «Una poltrona per due» fino alla fine?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "[[Dopo aver visto|inf-pass]] il film, ho capito la truffa delle arance.",
+      "After watching the film, I understood the orange scam."
+     ],
+     [
+      "Credo che sia il film di Natale più amato in Italia.",
+      "I think it's the most loved Christmas film in Italy."
+     ],
+     [
+      "Se avessi un milione, comprerei dei futures sulle arance.",
+      "If I had a million, I'd buy orange futures."
+     ]
+    ],
+    "followups": [
+     "Chi preferisci, Murphy o Aykroyd?",
+     "Lo guardiamo ogni anno?",
+     "Quante volte l'hai già visto?"
+    ]
+   },
+   {
+    "q": "Quando eri piccola volevi fare l'attrice?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "Mi pare che la fama da bambini sia pesante.",
+      "Fame as a child seems heavy to me."
+     ],
+     [
+      "[[Dopo essere diventato famoso|inf-pass]], Radcliffe ha parlato dei suoi problemi.",
+      "After becoming famous, Radcliffe talked about his problems."
+     ],
+     [
+      "Preferisco restare nell'ombra.",
+      "I'd rather stay in the shadows."
+     ]
+    ],
+    "followups": [
+     "Faresti una serie per dieci anni?",
+     "Cosa ti spaventa della fama?",
+     "Chi sarebbe il tuo attore preferito per un film su di noi?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "[[Dopo aver promesso|inf-pass]] di alzarsi presto, Kevin ha spento tre sveglie.",
+    "After promising to get up early, Kevin turned off three alarms."
+   ],
+   [
+    "[[Dopo essersi alzato|inf-pass]] per il caffè, è tornato a letto con la tazza.",
+    "After getting up for coffee, he went back to bed with the cup."
+   ],
+   [
+    "[[Dopo aver vinto|inf-pass]] la discussione sul divano, ha chiesto il telecomando.",
+    "After winning the argument about the sofa, he asked for the remote."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Dopo aver mangiato, mi sono sdraiata sul divano.",
+   "Dopo essere arrivata a casa, mi sono tolta le scarpe.",
+   "Una volta finito il lavoro, vado in palestra.",
+   "Penso che sia una bella idea.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Cosa fai dopo aver finito di lavorare?",
+    "dopo aver + participio"
+   ],
+   [
+    "Cosa hai fatto dopo essere tornata a casa ieri?",
+    "dopo essere + participio (accordato)"
+   ],
+   [
+    "Cosa pensi dei bambini che fanno gli attori?",
+    "penso che, credo che"
+   ],
+   [
+    "Che film guardi a Natale, e perché?",
+    "dopo aver visto, una volta finito"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Ordina un caffè e chiedi cosa fanno di solito a Santo Stefano.",
+   [
+    "Buongiorno, un caffè, per favore.",
+    "Cosa fa di bello oggi, dopo aver chiuso?",
+    "Buone feste!"
+   ]
+  ],
+  [
+   "Per strada",
+   "Chiedi a una persona che film guarda a Natale.",
+   [
+    "Scusi, guarda anche lei «Una poltrona per due»?",
+    "Dopo averlo visto tante volte, ancora vi diverte?",
+    "Grazie, buone feste!"
+   ]
+  ],
+  [
+   "In un negozio",
+   "Chiedi se i saldi sono già cominciati.",
+   [
+    "Scusi, sono già iniziati i saldi?",
+    "Dopo aver provato la giacca, posso decidere domani?",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi a un venditore se può spedire entro due giorni.",
+   [
+    "Buongiorno, può spedire entro due giorni?",
+    "Dopo aver pagato, quando arriva il pacco?",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Con Giulia sono ___ al mercatino di San Lorenzo sabato mattina.",
+    [
+     "andata",
+     "andato",
+     "andate"
+    ],
+    0,
+    "Soggetto «io» femminile con essere: sono andata.",
+    "andato-andata"
+   ],
+   [
+    "Sabato sera andiamo ___ cinema e poi mangiamo ___ pizzeria in centro.",
+    [
+     "al … in",
+     "in … a",
+     "a … al"
+    ],
+    0,
+    "«Al cinema» (con articolo) e «in pizzeria».",
+    "a-in-luoghi"
+   ],
+   [
+    "Spero che il pacco di Vinted ___ domani mattina.",
+    [
+     "arrivi",
+     "arriva",
+     "arriverebbe"
+    ],
+    0,
+    "Dopo «spero che» in questo uso serve il congiuntivo presente.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se avessi più tempo libero, ___ ogni giorno in palestra.",
+    [
+     "andrei",
+     "andrò",
+     "andavo"
+    ],
+    0,
+    "Se + congiuntivo imperfetto, poi condizionale presente.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "After finishing work",
+   "Dopo aver finito il lavoro"
+  ],
+  [
+   "Once I got there",
+   "Una volta arrivata"
+  ],
+  [
+   "A bet",
+   "Una scommessa"
+  ],
+  [
+   "The harvest",
+   "Il raccolto"
+  ],
+  [
+   "Insider information",
+   "Informazioni riservate"
+  ],
+  [
+   "Binding",
+   "Vincolante"
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: tre articoli di Il Post (24-25 dicembre) letti e riscritti con parole mie (non copiati), con link all'originale; il feed /cultura/feed/ ha funzionato. Grammatica (infinito passato) verificata su Treccani, La grammatica italiana («Temporali, proposizioni» e «Infinito»), Treccani Enciclopedia dell'italiano («Infinito») e Zanichelli Aula di Lingue; nessuna consulenza Crusca né thread Reddit trovati/apribili sul tema (old.reddit.com bloccato). Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
