@@ -1,0 +1,1323 @@
+{
+ "version": 2,
+ "date": "2026-12-27",
+ "dateLabel": "Domenica 27 dicembre",
+ "greeting": {
+  "lede": "Buona domenica! Oggi Santo Stefano (il giorno dopo, in realtà), le prime recensioni di Harry Potter e l'eroe «etico» di Clint Eastwood. In grammatica: il passivo, «La data è stata scelta» o «viene scelta».",
+  "notes": [
+   [
+    "Com'è andato Santo Stefano? Cosa fai oggi?",
+    "diario"
+   ],
+   [
+    "Guardate la nuova serie di Harry Potter, tu e Kevin?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», congiuntivo. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Serie, eroi e avanzi con Kevin",
+   "desc": "Prompt e prese in giro con il passivo.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Com'è andato Santo Stefano? Cosa fai oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Chi era Santo Stefano",
+   "desc": "Il primo martire e la festa del 26.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "night"
+  },
+  {
+   "id": "gr",
+   "title": "«La data è stata scelta dalla Chiesa»",
+   "desc": "Il passivo con essere e venire.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a qualcuno se segue la serie di Harry Potter.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Harry Potter: le prime recensioni",
+   "desc": "Bella ma poco coraggiosa?",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è andato il tuo Santo Stefano?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Clint Eastwood e l'eroe etico",
+   "desc": "Dal pistolero a «Gran Torino».",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Chi era Santo Stefano, il santo del 26 dicembre",
+   "img": "night",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Perché il giorno dopo Natale è festa? Il primo martire cristiano e una data scelta quasi per caso.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/26/santo-stefano-26-dicembre-chi-era/",
+   "why": "Oggi è festa e magari qualcuno ti chiederà perché: ora lo sai. Nel testo c'è anche un passivo con «venire».",
+   "paragraphs": [
+    "Il 26 dicembre la tradizione cristiana ricorda Santo Stefano, considerato il {primo martire|0} della storia della Chiesa. A differenza del 25 dicembre, questa data non ricorda un evento preciso: [[è stata scelta|passivo]] in modo simbolico, subito dopo la festa della nascita di Gesù.",
+    "Le informazioni su Stefano arrivano soprattutto dagli Atti degli Apostoli. Era un {diacono|1} di Gerusalemme, nel primo secolo, e faceva parte dei sette uomini scelti dagli apostoli per aiutare i poveri e gli orfani.",
+    "Diventato predicatore, Stefano si fece molti nemici tra i farisei. Fu portato davanti al sinedrio, rifiutò di ritrattare e [[venne condannato|passivo]] con l'accusa di {blasfemia|2}: la punizione fu la lapidazione. Gli storici discutono ancora sui dettagli, anche perché sotto i Romani i condannati di solito venivano crocifissi, non lapidati.",
+    "Il culto si diffuse dal quinto secolo, quando le sue presunte {reliquie|3} furono distribuite in diverse chiese, da Roma al Sud Italia. Secondo Jacopo da Varazze, un autore medievale, la festa si celebrava all'inizio il 3 agosto e solo dopo fu spostata a fine dicembre, vicino ad altri santi legati a Gesù: il giorno dopo, il 27, si ricorda infatti Giovanni evangelista.",
+    "Per molti italiani oggi Santo Stefano è soprattutto un giorno di pranzi lunghi, avanzi del giorno prima e partite a carte: una {festività|4} in più, in cui nessuno ricorda più davvero chi fosse il santo."
+   ],
+   "words": [
+    [
+     "il martire",
+     "martyr",
+     "Il primo martire cristiano."
+    ],
+    [
+     "il diacono",
+     "deacon",
+     "Era un diacono di Gerusalemme."
+    ],
+    [
+     "la blasfemia",
+     "blasphemy",
+     "Fu accusato di blasfemia."
+    ],
+    [
+     "le reliquie",
+     "relics",
+     "Le reliquie furono distribuite."
+    ],
+    [
+     "la festività",
+     "public holiday",
+     "Una festività in più."
+    ]
+   ],
+   "gloss": {
+    "tradizione": [
+     "tradition",
+     ""
+    ],
+    "cristiana": [
+     "Christian",
+     ""
+    ],
+    "considerato": [
+     "considered",
+     ""
+    ],
+    "simbolico": [
+     "symbolic",
+     ""
+    ],
+    "informazioni": [
+     "information",
+     ""
+    ],
+    "atti": [
+     "acts",
+     ""
+    ],
+    "apostoli": [
+     "apostles",
+     ""
+    ],
+    "primo secolo": [
+     "first century",
+     ""
+    ],
+    "poveri": [
+     "the poor",
+     ""
+    ],
+    "orfani": [
+     "orphans",
+     ""
+    ],
+    "predicatore": [
+     "preacher",
+     ""
+    ],
+    "nemici": [
+     "enemies",
+     ""
+    ],
+    "farisei": [
+     "Pharisees",
+     ""
+    ],
+    "sinedrio": [
+     "Sanhedrin",
+     ""
+    ],
+    "ritrattare": [
+     "to retract",
+     ""
+    ],
+    "condannato": [
+     "convicted",
+     ""
+    ],
+    "accusa": [
+     "charge",
+     ""
+    ],
+    "punizione": [
+     "punishment",
+     ""
+    ],
+    "lapidazione": [
+     "stoning",
+     ""
+    ],
+    "storici": [
+     "historians",
+     ""
+    ],
+    "romani": [
+     "Romans",
+     ""
+    ],
+    "crocifissi": [
+     "crucified",
+     ""
+    ],
+    "culto": [
+     "cult, veneration",
+     ""
+    ],
+    "presunte": [
+     "alleged",
+     ""
+    ],
+    "distribuite": [
+     "distributed",
+     ""
+    ],
+    "chiese": [
+     "churches",
+     ""
+    ],
+    "medievale": [
+     "medieval",
+     ""
+    ],
+    "spostata": [
+     "moved",
+     ""
+    ],
+    "evangelista": [
+     "evangelist",
+     ""
+    ],
+    "pranzi": [
+     "lunches",
+     ""
+    ],
+    "avanzi": [
+     "leftovers",
+     ""
+    ],
+    "carte": [
+     "cards",
+     ""
+    ],
+    "martire": [
+     "martyr",
+     ""
+    ],
+    "diacono": [
+     "deacon",
+     ""
+    ],
+    "blasfemia": [
+     "blasphemy",
+     ""
+    ],
+    "reliquie": [
+     "relics",
+     ""
+    ],
+    "festività": [
+     "public holiday",
+     ""
+    ],
+    "lapidati": [
+     "stoned",
+     ""
+    ],
+    "celebrava": [
+     "was celebrated",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché il 26 dicembre è dedicato a Santo Stefano?",
+     [
+      "La data è stata scelta in modo simbolico, dopo il Natale",
+      "Stefano è nato proprio il 26 dicembre",
+      "Perché la festa ricorda la fine dell'Avvento"
+     ],
+     0,
+     "Primo paragrafo: la data è simbolica."
+    ],
+    [
+     "Com'è morto Stefano, secondo la tradizione?",
+     [
+      "Lapidato",
+      "Crocifisso",
+      "In battaglia"
+     ],
+     0,
+     "Terzo paragrafo: la punizione fu la lapidazione."
+    ],
+    [
+     "«Venne condannato» equivale a…",
+     [
+      "fu condannato",
+      "condannava",
+      "ha condannato"
+     ],
+     0,
+     "Venire + participio = passivo nei tempi semplici, anche al passato remoto."
+    ]
+   ],
+   "tellKevin": "«Sai chi era Santo Stefano? Il primo martire cristiano: [[è stato condannato|passivo]] e lapidato. Quindi oggi mangiamo gli avanzi in suo onore.»"
+  },
+  {
+   "title": "Le prime recensioni della serie di Harry Potter: cosa dice la critica",
+   "img": "cinema",
+   "meta": "Da Il Post, 5 minuti",
+   "min": 6,
+   "desc": "Due episodi su HBO Max e giudizi molto divisi: bella ma poco coraggiosa?",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/26/harry-potter-serie-tv-hbo-recensioni/",
+   "why": "Serie tv, critica e il confronto con i film che tutti conosciamo: perfetto per un'opinione tua con «penso che».",
+   "paragraphs": [
+    "Il giorno di Natale sono usciti su HBO Max i primi due episodi di «Harry Potter e la pietra filosofale», la prima stagione della nuova serie tratta dai romanzi. La stagione ha otto episodi: il terzo arriva il 4 gennaio, poi ne esce uno ogni lunedì. Nel cast ci sono tre giovani attori poco noti, Dominic McLaughlin, Arabella Stanton e Alastair Stout.",
+    "Le prime recensioni parlano soprattutto del confronto con i film, che hanno creato l'{immaginario|0} visivo della saga, più che dei libri. Con otto ore a disposizione, la serie può permettersi più dettagli: la prima puntata passa molto tempo dagli zii Dursley, e Ron e Hermione hanno spazio già dall'inizio.",
+    "I pareri sono divisi. The Hollywood Reporter critica la grandiosità e la voglia di spiegare tutto subito, tanto da parlare di «americanata». Variety, invece, scrive che la vera magia comincia con il secondo episodio. Per il New York Times il castello di Hogwarts fa più effetto grazie agli effetti speciali di oggi.",
+    "Altri sono più freddi: il Telegraph dà tre stelle su cinque e dice che la magia dei film non c'è; The Independent, con due stelle, parla di una fan fiction {dilatata|1}. SlashFilm riconosce che è fatta bene, ma trova poche idee creative.",
+    "La critica più ripetuta è che la serie sia {fedele|2} fino a risultare poco innovativa, perché in certi punti [[riprende|passivo]] quasi alla lettera pezzi dei libri. Rowling ha scritto su X che sapeva di aver fatto la cosa giusta ancora prima di premere play: una frase letta da molti come una {frecciata|3} ai film."
+   ],
+   "words": [
+    [
+     "l'immaginario",
+     "imagery, collective imagination",
+     "L'immaginario della saga."
+    ],
+    [
+     "dilatato",
+     "stretched out",
+     "Una storia dilatata."
+    ],
+    [
+     "fedele",
+     "faithful",
+     "Una serie fedele ai libri."
+    ],
+    [
+     "la frecciata",
+     "dig, jab",
+     "Una frecciata ai film."
+    ]
+   ],
+   "gloss": {
+    "recensioni": [
+     "reviews",
+     ""
+    ],
+    "critica": [
+     "critics",
+     ""
+    ],
+    "stagione": [
+     "season",
+     ""
+    ],
+    "romanzi": [
+     "novels",
+     ""
+    ],
+    "puntata": [
+     "episode",
+     ""
+    ],
+    "zii": [
+     "aunt and uncle",
+     ""
+    ],
+    "pareri": [
+     "opinions",
+     ""
+    ],
+    "divisi": [
+     "divided",
+     ""
+    ],
+    "grandiosità": [
+     "grandeur",
+     ""
+    ],
+    "americanata": [
+     "over-the-top American thing",
+     ""
+    ],
+    "stelle": [
+     "stars",
+     ""
+    ],
+    "freddi": [
+     "cold, unenthusiastic",
+     ""
+    ],
+    "riconosce": [
+     "admits",
+     ""
+    ],
+    "creative": [
+     "creative",
+     ""
+    ],
+    "innovativa": [
+     "innovative",
+     ""
+    ],
+    "alla lettera": [
+     "word for word",
+     ""
+    ],
+    "pezzi": [
+     "pieces",
+     ""
+    ],
+    "premere": [
+     "to press",
+     ""
+    ],
+    "immaginario": [
+     "imagery",
+     ""
+    ],
+    "saga": [
+     "saga",
+     ""
+    ],
+    "dettagli": [
+     "details",
+     ""
+    ],
+    "castello": [
+     "castle",
+     ""
+    ],
+    "effetti speciali": [
+     "special effects",
+     ""
+    ],
+    "confronto": [
+     "comparison",
+     ""
+    ],
+    "poco noti": [
+     "little known",
+     ""
+    ],
+    "dilatata": [
+     "stretched out",
+     ""
+    ],
+    "fedele": [
+     "faithful",
+     ""
+    ],
+    "frecciata": [
+     "dig",
+     ""
+    ],
+    "vera magia": [
+     "real magic",
+     ""
+    ],
+    "fan fiction": [
+     "fan fiction",
+     ""
+    ],
+    "ripetuta": [
+     "repeated",
+     ""
+    ],
+    "risultare": [
+     "to turn out",
+     ""
+    ]
+   },
+   "tellKevin": "«Hai letto le recensioni? La serie [[è stata accolta|passivo]] male da alcuni critici, ma io voglio vedere il secondo episodio.»",
+   "quiz": [
+    [
+     "Quanti episodi ha la prima stagione?",
+     [
+      "Otto",
+      "Due",
+      "Dieci"
+     ],
+     0,
+     "Primo paragrafo."
+    ],
+    [
+     "Qual è la critica più ripetuta?",
+     [
+      "È fedele ai libri ma poco innovativa",
+      "Gli attori sono troppo famosi",
+      "Gli effetti speciali sono scadenti"
+     ],
+     0,
+     "Ultimo paragrafo."
+    ],
+    [
+     "«Vengono letti in modi diversi» è…",
+     [
+      "un passivo con venire",
+      "un passato prossimo attivo",
+      "un gerundio"
+     ],
+     0,
+     "Venire + participio nei tempi semplici."
+    ]
+   ]
+  },
+  {
+   "title": "Clint Eastwood e l'eroismo etico delle persone comuni",
+   "img": "cinema",
+   "meta": "Da Il Post, 6 minuti",
+   "min": 6,
+   "desc": "Dal pistolero silenzioso a «Gran Torino»: come Eastwood ha cambiato l'idea di eroe americano.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/24/etica-cinema-clint-eastwood/",
+   "why": "Cinema e idee: una lettura più matura di un regista che conosci, buona per discutere con Kevin.",
+   "paragraphs": [
+    "Per buona parte della carriera, Clint Eastwood interpreta un uomo armato, di poche parole e pochi dubbi, dalla parte giusta anche quando agisce fuori dalla legge. Questi film hanno contribuito a creare il modello dell'eroe maschile americano: chi riporta l'ordine con la forza.",
+    "Poi, accanto alla recitazione, arrivano la regia e la produzione, e le storie diventano più {problematiche|0}, spesso con finali aperti. Il suo cinema è asciutto, fatto di silenzi e di gesti più che di grandi discorsi. L'eroe resta solitario e taciturno, ma di solito non ha più la pistola: «Gran Torino» finisce con una sparatoria in cui spara una sola parte.",
+    "Dagli «Spietati» in poi, i suoi personaggi si preoccupano delle conseguenze della violenza, per chi la usa e per chi la subisce. Molte storie [[sono tratte|passivo]] da fatti di cronaca e mettono in scena un conflitto tra scelte etiche personali e leggi, dello Stato o di Dio, come in «Million Dollar Baby».",
+    "Il filosofo Simone Regazzoni parla di «eroismo etico»: questi eroi non seguono una morale superiore né ideali patriottici e rifiutano la {retorica|1} dell'eroe. In «Flags of Our Fathers» un personaggio dice che non sopporta di essere chiamato eroe, perché ha solo cercato di non farsi sparare. Cercano di fare la cosa giusta, a prescindere da cosa pensino gli altri e da quali regole infrangano.",
+    "Lo si vede in «Sully», con il pilota che viola i protocolli, in «Richard Jewell» e in «Ore 15:17 – Attacco al treno», dove i protagonisti sono gli stessi uomini che {sventarono|2} l'attentato. Quanto alla politica, Eastwood è stato a lungo considerato conservatore, ma lui si definì «libertario»: e i suoi film, ancora oggi, [[vengono letti|passivo]] in modi diversi, a volte opposti."
+   ],
+   "words": [
+    [
+     "problematico",
+     "troubling, complex",
+     "Storie problematiche."
+    ],
+    [
+     "la retorica",
+     "rhetoric",
+     "Rifiuta la retorica."
+    ],
+    [
+     "sventare",
+     "to foil",
+     "Sventare un attentato."
+    ]
+   ],
+   "gloss": {
+    "carriera": [
+     "career",
+     ""
+    ],
+    "armato": [
+     "armed",
+     ""
+    ],
+    "dubbi": [
+     "doubts",
+     ""
+    ],
+    "legge": [
+     "law",
+     ""
+    ],
+    "modello": [
+     "model",
+     ""
+    ],
+    "ordine": [
+     "order",
+     ""
+    ],
+    "forza": [
+     "force",
+     ""
+    ],
+    "recitazione": [
+     "acting",
+     ""
+    ],
+    "regia": [
+     "directing",
+     ""
+    ],
+    "finali": [
+     "endings",
+     ""
+    ],
+    "asciutto": [
+     "lean, stripped-down",
+     ""
+    ],
+    "silenzi": [
+     "silences",
+     ""
+    ],
+    "gesti": [
+     "gestures",
+     ""
+    ],
+    "taciturno": [
+     "taciturn",
+     ""
+    ],
+    "pistola": [
+     "gun",
+     ""
+    ],
+    "sparatoria": [
+     "shootout",
+     ""
+    ],
+    "conseguenze": [
+     "consequences",
+     ""
+    ],
+    "violenza": [
+     "violence",
+     ""
+    ],
+    "cronaca": [
+     "news reporting",
+     ""
+    ],
+    "scelte": [
+     "choices",
+     ""
+    ],
+    "filosofo": [
+     "philosopher",
+     ""
+    ],
+    "morale": [
+     "morality",
+     ""
+    ],
+    "ideali": [
+     "ideals",
+     ""
+    ],
+    "patriottici": [
+     "patriotic",
+     ""
+    ],
+    "sopporta": [
+     "can stand",
+     ""
+    ],
+    "infrangano": [
+     "they break (subj.)",
+     ""
+    ],
+    "protocolli": [
+     "protocols",
+     ""
+    ],
+    "attentato": [
+     "attack",
+     ""
+    ],
+    "conservatore": [
+     "conservative",
+     ""
+    ],
+    "libertario": [
+     "libertarian",
+     ""
+    ],
+    "opposti": [
+     "opposite",
+     ""
+    ],
+    "pilota": [
+     "pilot",
+     ""
+    ],
+    "eroismo": [
+     "heroism",
+     ""
+    ],
+    "a prescindere da": [
+     "regardless of",
+     ""
+    ],
+    "solitario": [
+     "solitary",
+     ""
+    ],
+    "viola": [
+     "violates",
+     ""
+    ],
+    "sparare": [
+     "to shoot",
+     ""
+    ]
+   },
+   "tellKevin": "«Secondo Regazzoni gli eroi di Eastwood sono persone comuni: tu, per esempio, quando [[vieni svegliato|passivo]] alle otto, sei un eroe.»",
+   "quiz": [
+    [
+     "Com'è cambiato l'eroe di Eastwood?",
+     [
+      "Resta solitario ma di solito non è più armato",
+      "Diventa un supereroe",
+      "Diventa un politico"
+     ],
+     0,
+     "Secondo paragrafo."
+    ],
+    [
+     "Cos'è l'«eroismo etico» per Regazzoni?",
+     [
+      "Fare la cosa giusta a prescindere dal giudizio altrui",
+      "Obbedire a una morale superiore",
+      "Servire la patria"
+     ],
+     0,
+     "Quarto paragrafo."
+    ],
+    [
+     "Come si definì Eastwood?",
+     [
+      "Libertario",
+      "Repubblicano",
+      "Progressista"
+     ],
+     0,
+     "Ultimo paragrafo."
+    ]
+   ]
+  }
+ ],
+ "grammar": {
+  "id": "passivo",
+  "b2": "passivo",
+  "title": "«La data è stata scelta dalla Chiesa»: il passivo con essere e venire",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Ieri l'infinito passato; oggi il passivo, che trovi in ogni articolo di giornale. «Il castello viene mostrato come in rovina.» Domani vedrai «andare» (obbligo).",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Forma attiva, passiva e riflessiva»",
+    "https://www.treccani.it/enciclopedia/forma-attiva-passiva-e-riflessiva_(La-grammatica-italiana)/"
+   ],
+   [
+    "Treccani, Lingua italiana, Andrea Sansò, «Perché il passivo in italiano ha tre ausiliari (essere, venire, andare)?»",
+    "https://www.treccani.it/magazine/lingua_italiana/speciali/i-perche-dell-italiano/09_sanso.html"
+   ],
+   [
+    "Accademia della Crusca (risposta riportata da Linkiesta), «Si può bocciare o soltanto essere bocciati?»",
+    "https://www.linkiesta.it/2019/09/bocciare-accademia-della-crusca/"
+   ],
+   [
+    "SpeakTwice Italian (Stefano Lodola), «Passive voice with venire»",
+    "https://speaktwice.app/grammar/passive-voice-venire-italian"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Il passivo c'è quando il soggetto *subisce* l'azione, e si può avere *solo con verbi transitivi* (Treccani, La grammatica italiana): «La squadra è stata sconfitta», «Le chiavi furono ritrovate dal portiere». Si forma con *essere + participio passato*; il participio si accorda con il soggetto."
+   ],
+   [
+    "Essere o venire?",
+    "Secondo Sansò (Treccani), *essere* è l'ausiliare più flessibile e funziona in tutti i tempi. *Venire* è più «dinamico» e si usa *solo nei tempi semplici* (presente, imperfetto, futuro, passato remoto…): «In quel momento il portone veniva chiuso». Nei tempi composti non si può dire «è venuto chiuso»: si usa essere («è stato chiuso»). La Crusca conferma che *venire* è accettato accanto a *essere*: «Alle elementari Giorgio venne bocciato due volte»."
+   ],
+   [
+    "Quando usare venire",
+    "Secondo il tutor Stefano Lodola, *venire* è un po' più formale e va bene per regole, procedure e decisioni: «Il progetto verrà finanziato dall'Unione europea». Aiuta anche a evitare ambiguità: «il vetro è pulito» è uno stato, «il vetro viene pulito» è un'azione."
+   ],
+   [
+    "Chi fa l'azione",
+    "L'agente si introduce con *da*: «Le chiavi furono ritrovate *dal portiere*». Spesso non serve dirlo: «Sono state fatte tre chiamate». Attenzione: *rimanere* non è un ausiliare del passivo; la Crusca non lo raccomanda in uso formale («rimanere bocciato» è regionale, meglio «essere bocciato»)."
+   ]
+  ],
+  "forms": {
+   "cap": "Passivo = essere (o venire) + participio passato",
+   "head": [
+    "Tempo",
+    "Con essere",
+    "Con venire"
+   ],
+   "rows": [
+    [
+     "Presente",
+     "La data è scelta",
+     "La data viene scelta"
+    ],
+    [
+     "Imperfetto",
+     "La data era scelta",
+     "La data veniva scelta"
+    ],
+    [
+     "Futuro",
+     "La data sarà scelta",
+     "La data verrà scelta"
+    ],
+    [
+     "Passato prossimo",
+     "La data è stata scelta",
+     "— (non si usa)"
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "La serie è venuta annunciata a luglio.",
+    "La serie è stata annunciata a luglio.",
+    "*Venire* non si usa nei tempi composti: serve essere."
+   ],
+   [
+    "I film sono visti da milioni di persone ogni anno (= azione ripetuta)",
+    "I film vengono visti da milioni di persone ogni anno.",
+    "Con *venire* l'azione è più evidente; con *essere* il lettore potrebbe leggere uno stato."
+   ],
+   [
+    "Giorgio è rimasto bocciato due volte.",
+    "Giorgio è stato bocciato due volte.",
+    "*Rimanere* non è un ausiliare del passivo (Crusca): meglio essere."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "azione ripetuta → venire",
+    "ex": [
+     [
+      "Il caffè [[viene preparato|passivo]] sempre da me, mai da Kevin.",
+      "The coffee is always made by me, never by Kevin."
+     ],
+     [
+      "Il divano [[è stato occupato|passivo]] da Kevin per tutto Santo Stefano.",
+      "The sofa was occupied by Kevin all Boxing Day."
+     ]
+    ]
+   },
+   {
+    "h": "Lavoro",
+    "gloss": "decisioni e procedure",
+    "ex": [
+     [
+      "Il report [[verrà consegnato|passivo]] lunedì.",
+      "The report will be handed in on Monday."
+     ],
+     [
+      "La riunione [[era stata spostata|passivo]] senza avvisare nessuno.",
+      "The meeting had been moved without telling anyone."
+     ]
+    ]
+   },
+   {
+    "h": "Tempo libero",
+    "gloss": "giornali, serie, moda",
+    "ex": [
+     [
+      "La serie [[è stata recensita|passivo]] da tutti i giornali.",
+      "The series was reviewed by all the papers."
+     ],
+     [
+      "Quel cappotto vintage [[viene venduto|passivo]] a 40 euro su Vinted.",
+      "That vintage coat is sold for 40 euros on Vinted."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "trasforma",
+    "q": "Passa al passivo con «essere»: La Chiesa ha scelto il 26 dicembre.",
+    "ans": [
+     "Il 26 dicembre è stato scelto dalla Chiesa.",
+     "Il 26 dicembre è stato scelto dalla Chiesa"
+    ],
+    "why": "Oggetto → soggetto; agente con «da»; ausiliare al passato prossimo: è stato scelto (maschile singolare)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Passa al passivo con «venire»: Kevin prepara il caffè ogni mattina.",
+    "ans": [
+     "Il caffè viene preparato da Kevin ogni mattina.",
+     "Ogni mattina il caffè viene preparato da Kevin."
+    ],
+    "why": "Presente semplice: viene + preparato."
+   },
+   {
+    "type": "trasforma",
+    "q": "Passa al passivo: Domani il capo annuncerà i nuovi turni.",
+    "ans": [
+     "Domani i nuovi turni saranno annunciati dal capo.",
+     "Domani i nuovi turni verranno annunciati dal capo.",
+     "I nuovi turni saranno annunciati dal capo domani.",
+     "I nuovi turni verranno annunciati dal capo domani."
+    ],
+    "why": "Futuro semplice: sarà/verrà + participio accordato (plurale)."
+   },
+   {
+    "type": "coniuga",
+    "q": "Il pacco di Vinted ___ (spedire) ieri. (passato prossimo passivo)",
+    "ans": [
+     "è stato spedito"
+    ],
+    "label": "Completa",
+    "why": "Tempo composto: solo essere: è stato spedito."
+   },
+   {
+    "type": "coniuga",
+    "q": "Le foto della festa ___ (pubblicare) da Giulia l'anno scorso. (passato prossimo passivo)",
+    "ans": [
+     "sono state pubblicate"
+    ],
+    "label": "Completa",
+    "why": "Soggetto femminile plurale: sono state pubblicate."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "La data è venuta scelta dalla Chiesa.",
+     "La data è stata scelta dalla Chiesa.",
+     "La data è rimasta scelta dalla Chiesa."
+    ],
+    "correct": 1,
+    "why": "Nei tempi composti si usa essere; rimanere non è ausiliare del passivo."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase evita meglio l'ambiguità (azione, non stato)?",
+    "opts": [
+     "Il vetro è pulito ogni giorno.",
+     "Il vetro viene pulito ogni giorno.",
+     "Il vetro è pulito."
+    ],
+    "correct": 1,
+    "why": "«Viene pulito» dice chiaramente che c'è un'azione ripetuta."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi sulla tua giornata con il passivo: una con «essere» al passato prossimo, una con «venire» al presente."
+   }
+  ],
+  "week": [
+   [
+    "inf-pass",
+    "Ieri, sabato",
+    "«Dopo aver finito, sono uscita»",
+    "L'infinito passato."
+   ],
+   [
+    "part-ass",
+    "Venerdì",
+    "«Finita la cena, siamo crollati»",
+    "Il participio assoluto."
+   ],
+   [
+    "gerundio",
+    "Giovedì",
+    "«Scendendo dal tram, ho perso le chiavi»",
+    "Il gerundio."
+   ]
+  ],
+  "next": [
+   "Il passivo con «andare»",
+   "«Il lavoro va fatto»: obbligo (e «andò distrutto»)."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cosa guardiamo stasera: la nuova serie di Harry Potter?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "Pare che la serie [[sia stata accolta|passivo]] in modo molto diviso.",
+      "The series seems to have been received in a very divided way."
+     ],
+     [
+      "Penso che i film siano meglio, ma voglio vedere il secondo episodio.",
+      "I think the films are better, but I want to see the second episode."
+     ],
+     [
+      "Se avessi tempo, vedrei tutti gli episodi in un weekend.",
+      "If I had time, I'd watch every episode in a weekend."
+     ]
+    ],
+    "followups": [
+     "Ron o Hermione, chi preferisci?",
+     "Ti piacciono le serie che seguono i libri alla lettera?",
+     "Guardiamo un episodio a settimana?"
+    ]
+   },
+   {
+    "q": "Hai mai pensato di essere un eroe, almeno in casa?",
+    "why": "Dal terzo articolo (Eastwood).",
+    "phrases": [
+     [
+      "Il caffè [[viene preparato|passivo]] sempre da me: sono io l'eroina.",
+      "The coffee is always made by me: I'm the heroine."
+     ],
+     [
+      "Secondo me gli eroi migliori sono quelli che non lo vogliono essere.",
+      "I think the best heroes are the ones who don't want to be."
+     ],
+     [
+      "Il telecomando [[è stato nascosto|passivo]] da Kevin, ne sono sicura.",
+      "The remote was hidden by Kevin, I'm sure."
+     ]
+    ],
+    "followups": [
+     "Chi ha vinto l'ultima discussione?",
+     "Quale film di Eastwood ci vediamo?",
+     "Chi è l'eroe tra noi due?"
+    ]
+   },
+   {
+    "q": "Cosa facciamo per il resto delle feste?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "Gli avanzi [[vengono mangiati|passivo]] solo da te!",
+      "The leftovers are only eaten by you!"
+     ],
+     [
+      "Spero che domani il tempo sia migliore.",
+      "I hope the weather's better tomorrow."
+     ],
+     [
+      "Dopo aver mangiato così tanto, resto sul divano.",
+      "After eating so much, I'm staying on the sofa."
+     ]
+    ],
+    "followups": [
+     "Usciamo a camminare?",
+     "Chi cucina domani?",
+     "Invitiamo qualcuno?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Il telecomando [[è stato conquistato|passivo]] da Kevin alle nove di mattina.",
+    "The remote was conquered by Kevin at nine in the morning."
+   ],
+   [
+    "Il letto [[viene occupato|passivo]] ogni mattina da Kevin fino a mezzogiorno.",
+    "The bed is occupied by Kevin every morning until noon."
+   ],
+   [
+    "I piatti [[verranno lavati|passivo]] domani, ha promesso Kevin: come ieri.",
+    "The dishes will be washed tomorrow, Kevin promised: like yesterday."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Il caffè viene preparato ogni mattina da Kevin.",
+   "La data è stata scelta in modo simbolico.",
+   "Il report verrà consegnato lunedì.",
+   "Penso che sia una bella serie.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Cosa viene fatto di solito a Santo Stefano a casa tua?",
+    "passivo con venire"
+   ],
+   [
+    "Quale film è stato visto più volte in famiglia?",
+    "passivo al passato prossimo"
+   ],
+   [
+    "Cosa pensi delle serie tratte dai libri?",
+    "penso che, credo che"
+   ],
+   [
+    "Chi è un eroe per te, nella vita quotidiana?",
+    "secondo me, a prescindere da"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Ordina un caffè e chiedi com'è andato il Natale.",
+   [
+    "Buongiorno, un caffè, per favore.",
+    "Com'è andato il Natale? Qui è stato aperto anche oggi?",
+    "Buone feste!"
+   ]
+  ],
+  [
+   "Per strada",
+   "Chiedi a una persona se segue la nuova serie di Harry Potter.",
+   [
+    "Scusi, ha visto la nuova serie di Harry Potter?",
+    "Dicono che sia stata accolta in modo molto diviso.",
+    "Grazie, buone feste!"
+   ]
+  ],
+  [
+   "In un negozio",
+   "Chiedi quando iniziano i saldi.",
+   [
+    "Scusi, da quando vengono applicati i saldi?",
+    "Il prezzo viene ridotto anche su questo cappotto?",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi a un venditore quando verrà spedito il pacco.",
+   [
+    "Buongiorno, quando verrà spedito il pacco?",
+    "Il pacco è stato imballato bene?",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Ieri sera io e Giulia siamo ___ a cena da Kevin.",
+    [
+     "andate",
+     "andati",
+     "andata"
+    ],
+    0,
+    "Soggetto «io e Giulia» = due donne: siamo andate.",
+    "andato-andata"
+   ],
+   [
+    "Domenica pomeriggio vado ___ palestra e poi passo ___ supermercato.",
+    [
+     "in … al",
+     "alla … in",
+     "al … a"
+    ],
+    0,
+    "«In palestra» (luogo abituale senza articolo) e «al supermercato».",
+    "a-in-luoghi"
+   ],
+   [
+    "Credo che Kevin ___ ancora a letto.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «credo che» serve il congiuntivo presente: sia.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se potessi, ___ una settimana a Torino senza lavorare.",
+    [
+     "resterei",
+     "resterò",
+     "restavo"
+    ],
+    0,
+    "Se + congiuntivo imperfetto, poi condizionale presente.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "The first martyr",
+   "Il primo martire"
+  ],
+  [
+   "Sentenced to death",
+   "Condannato a morte"
+  ],
+  [
+   "Word for word",
+   "Alla lettera"
+  ],
+  [
+   "A dig at someone",
+   "Una frecciata"
+  ],
+  [
+   "Regardless of what others think",
+   "A prescindere da cosa pensino gli altri"
+  ],
+  [
+   "To foil an attack",
+   "Sventare un attentato"
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: tre articoli di Il Post (24 e 26 dicembre) letti e riscritti con parole mie (non copiati), con link all'originale; il feed /cultura/feed/ ha funzionato. Grammatica (passivo con essere e venire) verificata su Treccani (La grammatica italiana, «Forma attiva, passiva e riflessiva»; Andrea Sansò in Lingua italiana), una risposta della Crusca riportata da Linkiesta e la lezione di Stefano Lodola (SpeakTwice); nessun thread Reddit apribile (old.reddit.com bloccato). Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
