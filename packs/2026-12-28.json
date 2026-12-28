@@ -1,0 +1,1583 @@
+{
+ "version": 2,
+ "date": "2026-12-28",
+ "dateLabel": "Lunedì 28 dicembre",
+ "greeting": {
+  "lede": "Buon lunedì! Oggi il BHV di Parigi chiude dopo 170 anni, il cibo coreano che va forte ovunque tranne che in Corea e il ritorno (poco fortunato) di «Ok, il prezzo è giusto!». In grammatica: il passivo con andare, «Il lavoro va fatto».",
+  "notes": [
+   [
+    "Come stai oggi? Cosa va fatto prima di capodanno?",
+    "diario"
+   ],
+   [
+    "Proviamo un ristorante coreano, tu e Kevin?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «in» o «a», congiuntivo. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Cosa «va fatto» in casa, secondo Kevin",
+   "desc": "Prompt e prese in giro con il passivo con andare.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Come stai oggi? Cosa va fatto prima di capodanno?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "L'ultimo giorno del BHV",
+   "desc": "Parigi, Shein e 170 anni di storia.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "rack"
+  },
+  {
+   "id": "gr",
+   "title": "«Il lavoro va fatto»",
+   "desc": "Il passivo con andare: obbligo e perdita.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a qualcuno se ha mai provato il cibo coreano.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Il cibo coreano va forte, ma non in Corea",
+   "desc": "Il paradosso dei ristoranti tradizionali.",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "food"
+  },
+  {
+   "id": "jr",
+   "title": "Cosa va fatto questa settimana?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "«Ok, il prezzo è giusto!» è tornato",
+   "desc": "Nostalgia in tv: ha funzionato?",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "L'ultimo giorno del BHV, il grande magazzino di Parigi",
+   "img": "rack",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "170 anni di storia finiscono tra debiti, Shein e offerte respinte.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/27/bhv-chiusura-parigi/",
+   "why": "Moda, Parigi e un caso di cronaca di cui si parla ovunque. Nel testo trovi tre passivi con «essere».",
+   "paragraphs": [
+    "Domenica 27 dicembre il BHV, uno dei {grandi magazzini|0} più noti di Parigi, nel quartiere del Marais, ha chiuso dopo 170 anni di storia. Da tempo il negozio era in gravi difficoltà economiche e faticava perfino a pagare i {fornitori|1}.",
+    "La sua reputazione era peggiorata quando, nel novembre 2025, aveva ospitato il primo negozio fisico di Shein, l'azienda cinese di moda a basso costo, criticata per le condizioni di lavoro e per l'impatto ambientale. Per protesta, diversi marchi del lusso, tra cui Dior e Chanel, hanno chiuso i propri spazi nell'edificio.",
+    "A novembre la società che gestiva il BHV ha chiesto una procedura di {salvataggio|2} sotto il controllo del tribunale, per trovare un compratore. Ma il tribunale del commercio di Parigi non ha accettato nessuna proposta: tutte le offerte [[sono state respinte|passivo]].",
+    "Il BHV era nato nel 1856 come negozio di ferramenta. In seguito è appartenuto alle Galeries Lafayette e poi ad altri gruppi. Nel giugno 2026 [[è stato venduto|passivo]] a un gruppo di dirigenti guidato da Karl-Stéphane Cottendin, che ha puntato sui mobili e ha chiuso la collaborazione con Shein, definita «un grave errore strategico».",
+    "Brookfield, il fondo canadese proprietario dell'edificio, dice di aspettare ancora 26 milioni di euro di {affitti arretrati|3}. Inoltre ventinove aziende di moda hanno presentato denuncia per fatture non pagate per 2,9 milioni. Non si sa che cosa farà Brookfield dell'edificio, che si trova vicino al municipio; il {fallimento|4} dovrebbe essere dichiarato ufficialmente l'11 gennaio 2027."
+   ],
+   "words": [
+    [
+     "il grande magazzino",
+     "department store",
+     "Il BHV è un grande magazzino di Parigi."
+    ],
+    [
+     "il fornitore",
+     "supplier",
+     "Non riusciva a pagare i fornitori."
+    ],
+    [
+     "il salvataggio",
+     "rescue, bailout",
+     "Una procedura di salvataggio per trovare un compratore."
+    ],
+    [
+     "l'affitto arretrato",
+     "back rent",
+     "Brookfield aspetta 26 milioni di affitti arretrati."
+    ],
+    [
+     "il fallimento",
+     "bankruptcy",
+     "Il fallimento sarà dichiarato a gennaio."
+    ]
+   ],
+   "gloss": {
+    "domenica": [
+     "Sunday",
+     ""
+    ],
+    "dicembre": [
+     "December",
+     ""
+    ],
+    "noti": [
+     "well-known",
+     ""
+    ],
+    "quartiere": [
+     "neighbourhood",
+     ""
+    ],
+    "anni": [
+     "years",
+     ""
+    ],
+    "storia": [
+     "history",
+     ""
+    ],
+    "da tempo": [
+     "for a while",
+     ""
+    ],
+    "gravi": [
+     "serious",
+     ""
+    ],
+    "difficoltà": [
+     "difficulties",
+     ""
+    ],
+    "economiche": [
+     "economic",
+     ""
+    ],
+    "faticava": [
+     "struggled",
+     ""
+    ],
+    "perfino": [
+     "even",
+     ""
+    ],
+    "pagare": [
+     "to pay",
+     ""
+    ],
+    "reputazione": [
+     "reputation",
+     ""
+    ],
+    "peggiorata": [
+     "worsened",
+     ""
+    ],
+    "aveva ospitato": [
+     "had hosted",
+     ""
+    ],
+    "negozio": [
+     "shop",
+     ""
+    ],
+    "fisico": [
+     "physical",
+     ""
+    ],
+    "azienda": [
+     "company",
+     ""
+    ],
+    "cinese": [
+     "Chinese",
+     ""
+    ],
+    "moda": [
+     "fashion",
+     ""
+    ],
+    "basso costo": [
+     "low-cost",
+     ""
+    ],
+    "criticata": [
+     "criticised",
+     ""
+    ],
+    "condizioni": [
+     "conditions",
+     ""
+    ],
+    "lavoro": [
+     "work",
+     ""
+    ],
+    "impatto": [
+     "impact",
+     ""
+    ],
+    "ambientale": [
+     "environmental",
+     ""
+    ],
+    "protesta": [
+     "protest",
+     ""
+    ],
+    "marchi": [
+     "brands",
+     ""
+    ],
+    "lusso": [
+     "luxury",
+     ""
+    ],
+    "spazi": [
+     "spaces",
+     ""
+    ],
+    "edificio": [
+     "building",
+     ""
+    ],
+    "società": [
+     "company",
+     ""
+    ],
+    "gestiva": [
+     "ran, managed",
+     ""
+    ],
+    "procedura": [
+     "procedure",
+     ""
+    ],
+    "controllo": [
+     "supervision",
+     ""
+    ],
+    "tribunale": [
+     "court",
+     ""
+    ],
+    "compratore": [
+     "buyer",
+     ""
+    ],
+    "commercio": [
+     "commerce",
+     ""
+    ],
+    "accettato": [
+     "accepted",
+     ""
+    ],
+    "proposta": [
+     "proposal",
+     ""
+    ],
+    "offerte": [
+     "offers",
+     ""
+    ],
+    "respinte": [
+     "rejected",
+     ""
+    ],
+    "nato": [
+     "born",
+     ""
+    ],
+    "ferramenta": [
+     "hardware (shop)",
+     ""
+    ],
+    "appartenuto": [
+     "belonged",
+     ""
+    ],
+    "gruppi": [
+     "groups",
+     ""
+    ],
+    "venduto": [
+     "sold",
+     ""
+    ],
+    "dirigenti": [
+     "managers",
+     ""
+    ],
+    "guidato": [
+     "led",
+     ""
+    ],
+    "puntato": [
+     "bet on, focused on",
+     ""
+    ],
+    "mobili": [
+     "furniture",
+     ""
+    ],
+    "collaborazione": [
+     "partnership",
+     ""
+    ],
+    "definita": [
+     "described as",
+     ""
+    ],
+    "errore": [
+     "mistake",
+     ""
+    ],
+    "strategico": [
+     "strategic",
+     ""
+    ],
+    "fondo": [
+     "fund",
+     ""
+    ],
+    "canadese": [
+     "Canadian",
+     ""
+    ],
+    "proprietario": [
+     "owner",
+     ""
+    ],
+    "aspettare": [
+     "to wait for, to be owed",
+     ""
+    ],
+    "milioni": [
+     "millions",
+     ""
+    ],
+    "inoltre": [
+     "moreover",
+     ""
+    ],
+    "presentato": [
+     "filed",
+     ""
+    ],
+    "denuncia": [
+     "complaint (legal)",
+     ""
+    ],
+    "fatture": [
+     "invoices",
+     ""
+    ],
+    "municipio": [
+     "town hall",
+     ""
+    ],
+    "dovrebbe": [
+     "should",
+     ""
+    ],
+    "dichiarato": [
+     "declared",
+     ""
+    ],
+    "ufficialmente": [
+     "officially",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Perché la reputazione del BHV è peggiorata?",
+     [
+      "Perché ha ospitato il primo negozio fisico di Shein",
+      "Perché ha venduto solo mobili",
+      "Perché Dior e Chanel hanno comprato l'edificio"
+     ],
+     0,
+     "Secondo paragrafo: l'arrivo di Shein, criticata per lavoro e ambiente, ha danneggiato l'immagine."
+    ],
+    [
+     "Che cosa è successo alle offerte per comprare il BHV?",
+     [
+      "Sono state tutte respinte dal tribunale",
+      "Ne è stata accettata una a novembre",
+      "Non ne è arrivata nessuna"
+     ],
+     0,
+     "Terzo paragrafo: il tribunale di Parigi non ha accettato nessuna proposta."
+    ],
+    [
+     "«Nel giugno 2026 è stato venduto a un gruppo di dirigenti» significa che…",
+     [
+      "i dirigenti hanno comprato il BHV",
+      "il BHV ha venduto i dirigenti",
+      "il BHV vendeva ogni giorno"
+     ],
+     0,
+     "Passivo: il soggetto (il BHV) subisce l'azione; chi compra è il gruppo di dirigenti."
+    ]
+   ],
+   "tellKevin": "«Sai che il BHV di Parigi ha chiuso dopo 170 anni? Tutte le offerte [[sono state respinte|passivo]] e la colpa, dicono, è anche di Shein. Io intanto cerco ancora il cappotto vintage su Vinted.»"
+  },
+  {
+   "title": "Il cibo coreano va forte ovunque, ma non in Corea",
+   "img": "food",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Nel mondo tutti vogliono il cibo coreano, a Seul i ristoranti tradizionali chiudono.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/27/corea-crisi-ristoranti/",
+   "why": "Cucina e cultura pop: il paradosso di un cibo di moda all'estero e in crisi a casa sua. Qui il passivo c'è con «essere».",
+   "paragraphs": [
+    "Il cibo coreano {va forte|0} in tutto il mondo, ma in Corea del Sud i ristoranti tradizionali stanno chiudendo: nell'ultimo anno ne [[sono stati chiusi|passivo]] circa 7.000.",
+    "Il motivo principale sono i costi. In quattro anni il prezzo del riso è salito di oltre il 20 per cento e quello dell'alga del 40. Oggi gli {ingredienti|1} possono pesare fino alla metà del prezzo di un piatto, mentre prima erano circa il 30 per cento.",
+    "I titolari non riescono ad alzare i prezzi, perché per molti coreani il cibo tradizionale deve costare poco. Fanno anche fatica ad {assumere|2} personale: in cucina si fanno turni lunghi per stipendi modesti. Alcuni hanno tolto i {contorni|3} che richiedono più lavoro, altri comprano ingredienti già pronti, come il brodo confezionato.",
+    "Intanto i giovani preferiscono sempre di più hamburgerie, ristoranti giapponesi e locali di stile occidentale. I turisti, invece, spendono volentieri: secondo un sondaggio del governo, i tour gastronomici sono stati l'attività turistica più popolare dell'anno scorso.",
+    "Il fenomeno non riguarda solo la Corea: i ristoranti tradizionali chiudono in molti paesi, e quelli che {sopravvivono|4} spesso diventano locali per turisti o di alto livello."
+   ],
+   "words": [
+    [
+     "andare forte",
+     "to be a hit, to do very well",
+     "Il cibo coreano va forte ovunque."
+    ],
+    [
+     "l'ingrediente",
+     "ingredient",
+     "Gli ingredienti costano di più."
+    ],
+    [
+     "assumere",
+     "to hire",
+     "Fanno fatica ad assumere personale."
+    ],
+    [
+     "il contorno",
+     "side dish",
+     "Hanno tolto alcuni contorni."
+    ],
+    [
+     "sopravvivere",
+     "to survive",
+     "Pochi ristoranti sopravvivono."
+    ]
+   ],
+   "gloss": {
+    "cibo": [
+     "food",
+     ""
+    ],
+    "coreano": [
+     "Korean",
+     ""
+    ],
+    "mondo": [
+     "world",
+     ""
+    ],
+    "ristoranti": [
+     "restaurants",
+     ""
+    ],
+    "tradizionali": [
+     "traditional",
+     ""
+    ],
+    "stanno chiudendo": [
+     "are closing",
+     ""
+    ],
+    "ultimo": [
+     "last",
+     ""
+    ],
+    "anno": [
+     "year",
+     ""
+    ],
+    "chiusi": [
+     "closed",
+     ""
+    ],
+    "motivo": [
+     "reason",
+     ""
+    ],
+    "principale": [
+     "main",
+     ""
+    ],
+    "costi": [
+     "costs",
+     ""
+    ],
+    "prezzo": [
+     "price",
+     ""
+    ],
+    "riso": [
+     "rice",
+     ""
+    ],
+    "salito": [
+     "gone up",
+     ""
+    ],
+    "alga": [
+     "seaweed",
+     ""
+    ],
+    "oggi": [
+     "today",
+     ""
+    ],
+    "possono": [
+     "can",
+     ""
+    ],
+    "pesare": [
+     "to weigh",
+     ""
+    ],
+    "metà": [
+     "half",
+     ""
+    ],
+    "piatto": [
+     "dish",
+     ""
+    ],
+    "prima": [
+     "before",
+     ""
+    ],
+    "titolari": [
+     "owners",
+     ""
+    ],
+    "alzare": [
+     "to raise",
+     ""
+    ],
+    "prezzi": [
+     "prices",
+     ""
+    ],
+    "tradizionale": [
+     "traditional",
+     ""
+    ],
+    "costare": [
+     "to cost",
+     ""
+    ],
+    "poco": [
+     "little, cheap",
+     ""
+    ],
+    "fatica": [
+     "effort",
+     ""
+    ],
+    "personale": [
+     "staff",
+     ""
+    ],
+    "cucina": [
+     "kitchen",
+     ""
+    ],
+    "turni": [
+     "shifts",
+     ""
+    ],
+    "lunghi": [
+     "long",
+     ""
+    ],
+    "stipendi": [
+     "salaries",
+     ""
+    ],
+    "modesti": [
+     "modest",
+     ""
+    ],
+    "tolto": [
+     "removed",
+     ""
+    ],
+    "richiedono": [
+     "require",
+     ""
+    ],
+    "lavoro": [
+     "work",
+     ""
+    ],
+    "comprano": [
+     "buy",
+     ""
+    ],
+    "pronti": [
+     "ready-made",
+     ""
+    ],
+    "brodo": [
+     "broth",
+     ""
+    ],
+    "confezionato": [
+     "packaged",
+     ""
+    ],
+    "intanto": [
+     "meanwhile",
+     ""
+    ],
+    "giovani": [
+     "young people",
+     ""
+    ],
+    "preferiscono": [
+     "prefer",
+     ""
+    ],
+    "hamburgerie": [
+     "burger places",
+     ""
+    ],
+    "giapponesi": [
+     "Japanese",
+     ""
+    ],
+    "locali": [
+     "venues",
+     ""
+    ],
+    "occidentale": [
+     "Western",
+     ""
+    ],
+    "turisti": [
+     "tourists",
+     ""
+    ],
+    "spendono": [
+     "spend",
+     ""
+    ],
+    "volentieri": [
+     "gladly",
+     ""
+    ],
+    "sondaggio": [
+     "survey",
+     ""
+    ],
+    "governo": [
+     "government",
+     ""
+    ],
+    "gastronomici": [
+     "food (adj.)",
+     ""
+    ],
+    "attività": [
+     "activity",
+     ""
+    ],
+    "popolare": [
+     "popular",
+     ""
+    ],
+    "fenomeno": [
+     "phenomenon",
+     ""
+    ],
+    "riguarda": [
+     "concerns",
+     ""
+    ],
+    "paesi": [
+     "countries",
+     ""
+    ],
+    "spesso": [
+     "often",
+     ""
+    ],
+    "diventano": [
+     "become",
+     ""
+    ],
+    "livello": [
+     "level",
+     ""
+    ]
+   },
+   "quiz": [
+    [
+     "Qual è il motivo principale delle chiusure?",
+     [
+      "L'aumento dei costi degli ingredienti",
+      "La mancanza di turisti",
+      "Una nuova legge del governo"
+     ],
+     0,
+     "Secondo paragrafo: riso +20%, alga +40%, ingredienti fino a metà del prezzo del piatto."
+    ],
+    [
+     "Perché i titolari non alzano i prezzi?",
+     [
+      "Perché molti coreani pensano che il cibo tradizionale debba costare poco",
+      "Perché i turisti non pagano",
+      "Perché il governo lo vieta"
+     ],
+     0,
+     "Terzo paragrafo: il cibo tradizionale deve costare poco, per molti clienti."
+    ],
+    [
+     "«Ne sono stati chiusi circa 7.000» è un passivo con…",
+     [
+      "essere",
+      "venire",
+      "andare"
+     ],
+     0,
+     "«Sono stati chiusi» = essere + participio, al passato prossimo."
+    ]
+   ]
+  },
+  {
+   "title": "Il ritorno di «Ok, il prezzo è giusto!» non è stato un successo",
+   "img": "cinema",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Mediaset ci ha provato con la nostalgia, ma gli ascolti sono scesi.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/27/ok-il-prezzo-e-giusto-ritorno-flop/",
+   "why": "Tv, nostalgia e internet culture: perché riportare in tv i vecchi programmi non basta più. Nel testo c'è il verbo «andare» in un altro uso (andare in onda).",
+   "paragraphs": [
+    "Mediaset ha riportato in tv «Ok, il prezzo è giusto!», con Ilary Blasi alla conduzione. Fa parte di una strategia: riprendere i vecchi programmi per attirare il pubblico con la {nostalgia|0}.",
+    "La prima puntata, il 7 dicembre, è andata bene: 3,5 milioni di spettatori e il 23,6 per cento di share. Ma in parte è stato un caso, perché su Rai 1 andava in onda la prima dell'opera invece del quiz concorrente, «L'Eredità».",
+    "Quando «L'Eredità» è tornato, gli ascolti sono scesi: la media è stata circa il 15 per cento di {share|1}. Il giornale scrive che il tentativo «non ha funzionato». Mediaset sperava in un successo come quello della «Ruota della Fortuna», anche lei riportata in tv.",
+    "Blasi è stata criticata perché troppo {esuberante|2}, ma secondo l'articolo il problema è un altro: la fascia oraria era già debole e il formato oggi sembra meno attuale.",
+    "Il programma originale è andato in onda dal 1983 al 2001 e mostrava marchi reali, quindi funzionava un po' come una pubblicità. La nuova versione non li mostra. Inoltre oggi è più difficile {indovinare|3} i prezzi: ci sono più marche, i gusti sono frammentati e i prezzi cambiano di continuo, anche per i {prezzi dinamici|4}."
+   ],
+   "words": [
+    [
+     "la nostalgia",
+     "nostalgia",
+     "Mediaset punta sulla nostalgia."
+    ],
+    [
+     "lo share",
+     "audience share",
+     "Il 23,6 per cento di share."
+    ],
+    [
+     "esuberante",
+     "over-the-top, exuberant",
+     "Blasi è stata criticata perché troppo esuberante."
+    ],
+    [
+     "indovinare",
+     "to guess",
+     "È difficile indovinare i prezzi."
+    ],
+    [
+     "i prezzi dinamici",
+     "dynamic pricing",
+     "I prezzi cambiano con i prezzi dinamici."
+    ]
+   ],
+   "gloss": {
+    "riportato": [
+     "brought back",
+     ""
+    ],
+    "conduzione": [
+     "hosting",
+     ""
+    ],
+    "strategia": [
+     "strategy",
+     ""
+    ],
+    "riprendere": [
+     "to revive",
+     ""
+    ],
+    "vecchi": [
+     "old",
+     ""
+    ],
+    "programmi": [
+     "shows",
+     ""
+    ],
+    "attirare": [
+     "to attract",
+     ""
+    ],
+    "pubblico": [
+     "audience",
+     ""
+    ],
+    "puntata": [
+     "episode",
+     ""
+    ],
+    "spettatori": [
+     "viewers",
+     ""
+    ],
+    "parte": [
+     "part",
+     ""
+    ],
+    "caso": [
+     "chance",
+     ""
+    ],
+    "andava in onda": [
+     "was on air",
+     ""
+    ],
+    "opera": [
+     "opera",
+     ""
+    ],
+    "invece": [
+     "instead",
+     ""
+    ],
+    "quiz": [
+     "quiz show",
+     ""
+    ],
+    "concorrente": [
+     "rival",
+     ""
+    ],
+    "ascolti": [
+     "ratings",
+     ""
+    ],
+    "scesi": [
+     "dropped",
+     ""
+    ],
+    "media": [
+     "average",
+     ""
+    ],
+    "tentativo": [
+     "attempt",
+     ""
+    ],
+    "funzionato": [
+     "worked",
+     ""
+    ],
+    "sperava": [
+     "hoped",
+     ""
+    ],
+    "successo": [
+     "success",
+     ""
+    ],
+    "criticata": [
+     "criticised",
+     ""
+    ],
+    "problema": [
+     "problem",
+     ""
+    ],
+    "fascia oraria": [
+     "time slot",
+     ""
+    ],
+    "debole": [
+     "weak",
+     ""
+    ],
+    "formato": [
+     "format",
+     ""
+    ],
+    "attuale": [
+     "current",
+     ""
+    ],
+    "originale": [
+     "original",
+     ""
+    ],
+    "mostrava": [
+     "showed",
+     ""
+    ],
+    "marchi": [
+     "brands",
+     ""
+    ],
+    "reali": [
+     "real",
+     ""
+    ],
+    "pubblicità": [
+     "advertisement",
+     ""
+    ],
+    "versione": [
+     "version",
+     ""
+    ],
+    "difficile": [
+     "difficult",
+     ""
+    ],
+    "marche": [
+     "brands",
+     ""
+    ],
+    "gusti": [
+     "tastes",
+     ""
+    ],
+    "frammentati": [
+     "fragmented",
+     ""
+    ],
+    "cambiano": [
+     "change",
+     ""
+    ],
+    "continuo": [
+     "constantly",
+     ""
+    ],
+    "tornato": [
+     "came back",
+     ""
+    ],
+    "mediaset": [
+     "Italian private TV group",
+     ""
+    ],
+    "giornale": [
+     "newspaper",
+     ""
+    ],
+    "scrive": [
+     "writes",
+     ""
+    ]
+   }
+  }
+ ],
+ "grammar": {
+  "id": "passivo-andare",
+  "b2": "passivo-andare",
+  "title": "«Il lavoro va fatto»: il passivo con andare",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Ieri il passivo con essere e venire; oggi il terzo ausiliare, «andare»: per dire «bisogna» (va fatto) e per dire «si perde» (andò distrutto). Lo trovi nelle istruzioni, nei regolamenti e nei giornali.",
+  "sources": [
+   [
+    "Treccani, Lingua italiana, Andrea Sansò, «Perché il passivo in italiano ha tre ausiliari (essere, venire, andare)?»",
+    "https://www.treccani.it/magazine/lingua_italiana/speciali/i-perche-dell-italiano/09_sanso.html"
+   ],
+   [
+    "Simone Pols (insegnante di italiano), «La forma passiva in italiano: come si costruisce»",
+    "https://simonepols.com/grammatica-italiana/forma-passiva-italiano/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Con *andare + participio passato* si forma un passivo con due sensi diversi (Sansò, Treccani). Il participio concorda con il soggetto: «La verdura va lavata», «I moduli vanno compilati». Vale come per tutti i passivi: il soggetto subisce l'azione."
+   ],
+   [
+    "1) Obbligo: va fatto = deve essere fatto",
+    "Sansò porta l'esempio «Le fasi principali del processo *vanno decise* caso per caso» = «devono essere decise». Questo uso è *limitato ai tempi semplici, con esclusione del passato remoto*: presente (va fatto), imperfetto (andava fatto), futuro (andrà fatto). Con *sono decise* o *vengono decise* l'obbligo sparisce e resta un'abitudine («di solito sono decise caso per caso»). Anche l'insegnante Simone Pols contrasta «la porta va chiusa» (deve essere chiusa) con «la porta viene chiusa» (qualcuno la chiude)."
+   ],
+   [
+    "2) Perdita: andò distrutto, è andato perso",
+    "Secondo Sansò il secondo uso funziona in *tutti i tempi*, anche composti e passato remoto: «L'edificio andò distrutto nel 1981», «la casa è andata distrutta». Si usa solo con verbi di perdita o dissoluzione (*perdere, distruggere, esaurire, sprecare, vendere*): «il libro andò esaurito in pochi giorni». Dietro c'è una forza esterna, di solito non una persona, e *l'agente non si può esprimere*: non «andò distrutto dal Genio Civile»."
+   ],
+   [
+    "Quando NON usarlo",
+    "Non con qualsiasi verbo: «la cena è andata mangiata» non esiste. Nei tempi composti l'obbligo non si dice con andare: serve un altro giro («doveva essere consegnato»). E se vuoi dire solo che l'azione succede (non che *deve* succedere), usa essere o venire, come ieri."
+   ]
+  ],
+  "forms": {
+   "cap": "Andare + participio: obbligo (tempi semplici) o perdita (tutti i tempi)",
+   "head": [
+    "Tempo",
+    "Obbligo",
+    "Perdita"
+   ],
+   "rows": [
+    [
+     "Presente",
+     "Il report va consegnato",
+     "I dati vanno persi"
+    ],
+    [
+     "Imperfetto",
+     "Il report andava consegnato",
+     "Le foto andavano perse"
+    ],
+    [
+     "Futuro",
+     "Il report andrà consegnato",
+     "I dati andranno persi"
+    ],
+    [
+     "Passato remoto",
+     "— (escluso)",
+     "L'edificio andò distrutto"
+    ],
+    [
+     "Passato prossimo",
+     "— (non si usa)",
+     "La casa è andata distrutta"
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Il report è andato consegnato entro lunedì.",
+    "Il report va consegnato entro lunedì.",
+    "L'obbligo con *andare* si usa solo nei tempi semplici, mai nei composti."
+   ],
+   [
+    "Le istruzioni andarono lette con attenzione.",
+    "Le istruzioni andavano lette con attenzione.",
+    "Il passato remoto è escluso dal senso di obbligo (Treccani): usa l'imperfetto."
+   ],
+   [
+    "L'edificio andò distrutto dal Genio Civile.",
+    "L'edificio fu distrutto dal Genio Civile.",
+    "Con il senso di perdita l'agente non si esprime: se c'è una persona, serve essere."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "obbligo: va + participio",
+    "ex": [
+     [
+      "Il bucato [[va steso|passivo-andare]] prima di cena, non domani!",
+      "The laundry has to be hung up before dinner, not tomorrow!"
+     ],
+     [
+      "Il pesce [[va mangiato|passivo-andare]] fresco, quindi stasera, non venerdì.",
+      "The fish has to be eaten fresh, so tonight, not Friday."
+     ]
+    ]
+   },
+   {
+    "h": "Lavoro",
+    "gloss": "regole e scadenze",
+    "ex": [
+     [
+      "Le note spese [[vanno consegnate|passivo-andare]] entro venerdì.",
+      "Expense reports have to be handed in by Friday."
+     ],
+     [
+      "Il report [[andava inviato|passivo-andare]] ieri, ma nessuno l'ha detto.",
+      "The report had to be sent yesterday, but nobody said so."
+     ]
+    ]
+   },
+   {
+    "h": "Tempo libero e perdita",
+    "gloss": "perdita: tutti i tempi",
+    "ex": [
+     [
+      "Il cappotto vintage [[è andato venduto|passivo-andare]] in dieci minuti su Vinted.",
+      "The vintage coat sold out in ten minutes on Vinted."
+     ],
+     [
+      "Molte foto della festa [[sono andate perse|passivo-andare]] quando si è rotto il telefono.",
+      "Many photos of the party were lost when the phone broke."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con «andare» (obbligo): Il bucato deve essere steso prima di cena.",
+    "ans": [
+     "Il bucato va steso prima di cena.",
+     "Il bucato va steso prima di cena",
+     "Prima di cena il bucato va steso."
+    ],
+    "why": "Deve essere + participio → va + participio, concordato (il bucato → steso)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con «andare» (obbligo): Le note spese devono essere consegnate entro venerdì.",
+    "ans": [
+     "Le note spese vanno consegnate entro venerdì.",
+     "Le note spese vanno consegnate entro venerdì",
+     "Entro venerdì le note spese vanno consegnate."
+    ],
+    "why": "Soggetto plurale: vanno + consegnate."
+   },
+   {
+    "type": "trasforma",
+    "q": "Metti all'imperfetto (obbligo): Il report va inviato oggi.",
+    "ans": [
+     "Il report andava inviato ieri.",
+     "Il report andava inviato.",
+     "Il report andava inviato oggi."
+    ],
+    "why": "Andare resta nei tempi semplici: andava inviato. Nel passato prossimo non si direbbe."
+   },
+   {
+    "type": "coniuga",
+    "q": "Durante il trasloco molti vestiti ___ (perdere) per sempre. (passato prossimo con «andare»)",
+    "ans": [
+     "sono andati persi",
+     "sono andati perduti"
+    ],
+    "label": "Completa",
+    "why": "Senso di perdita: ammesso in tutti i tempi, anche composti. Il participio concorda con «vestiti»: andati persi."
+   },
+   {
+    "type": "coniuga",
+    "q": "Il pesce ___ (mangiare) fresco, dice la mamma di Kevin. (presente, obbligo)",
+    "ans": [
+     "va mangiato"
+    ],
+    "label": "Completa",
+    "why": "Obbligo, tempo semplice: va + mangiato (singolare maschile)."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "Il modulo è andato compilato ieri.",
+     "I biglietti sono andati esauriti in pochi minuti.",
+     "La cena è andata mangiata da Kevin."
+    ],
+    "correct": 1,
+    "why": "Esaurire è un verbo di perdita, quindi ammette andare in tutti i tempi. Le altre due non esistono."
+   },
+   {
+    "type": "scegli",
+    "q": "Che cosa vuol dire «Le istruzioni vanno lette»?",
+    "opts": [
+     "Di solito le istruzioni vengono lette",
+     "Le istruzioni devono essere lette",
+     "Le istruzioni sono andate perse"
+    ],
+    "correct": 1,
+    "why": "Va + participio = deve essere + participio: è un obbligo, non un'abitudine."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi sul tuo lavoro o su casa con Kevin: una con «va/vanno + participio» (obbligo) e una con «è andato/a perso/a» o «andò distrutto» (perdita)."
+   }
+  ],
+  "week": [
+   [
+    "passivo",
+    "Ieri, domenica",
+    "«La data è stata scelta dalla Chiesa»",
+    "Il passivo con essere e venire."
+   ],
+   [
+    "inf-pass",
+    "Sabato",
+    "«Dopo aver finito, sono uscita»",
+    "L'infinito passato."
+   ],
+   [
+    "part-ass",
+    "Venerdì",
+    "«Finita la cena, siamo crollati»",
+    "Il participio assoluto."
+   ]
+  ],
+  "next": [
+   "Il «si» passivante",
+   "«Si vendono mele»: quando il verbo concorda con l'oggetto."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cosa va fatto prima di capodanno?",
+    "why": "Dalla grammatica di oggi.",
+    "phrases": [
+     [
+      "Il bucato [[va steso|passivo-andare]] prima di cena, non domani!",
+      "The laundry has to be hung up before dinner, not tomorrow!"
+     ],
+     [
+      "Penso che i regali [[siano stati comprati|passivo]] troppo tardi.",
+      "I think the presents were bought too late."
+     ],
+     [
+      "Se avessi più tempo, metterei a posto tutta la casa.",
+      "If I had more time, I'd tidy the whole house."
+     ]
+    ],
+    "followups": [
+     "Chi cucina per capodanno?",
+     "Cosa va comprato oggi?",
+     "Dove andiamo a ballare?"
+    ]
+   },
+   {
+    "q": "Proviamo un ristorante coreano questa settimana?",
+    "why": "Dal secondo articolo.",
+    "phrases": [
+     [
+      "Il cibo coreano va forte, ma [[vanno pagati|passivo-andare]] anche gli ingredienti!",
+      "Korean food is a hit, but the ingredients have to be paid for too!"
+     ],
+     [
+      "Credo che il riso costi molto di più di quattro anni fa.",
+      "I think rice costs much more than four years ago."
+     ],
+     [
+      "Il tavolo [[è stato prenotato|passivo]] da me, ovviamente.",
+      "The table was booked by me, obviously."
+     ]
+    ],
+    "followups": [
+     "Quanto piccante lo mangi?",
+     "Chi sceglie il ristorante?",
+     "Dopo andiamo in centro?"
+    ]
+   },
+   {
+    "q": "Ti ricordi «Ok, il prezzo è giusto!»?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "Il prezzo [[va indovinato|passivo-andare]] senza guardare il telefono.",
+      "The price has to be guessed without looking at the phone."
+     ],
+     [
+      "Pare che il programma non sia piaciuto al pubblico.",
+      "It seems the show wasn't liked by the audience."
+     ],
+     [
+      "Se fosse ancora in tv, lo guarderei con te.",
+      "If it were still on tv, I'd watch it with you."
+     ]
+    ],
+    "followups": [
+     "Quanto costa secondo te un caffè a Torino?",
+     "Quale quiz guardavi da piccolo?",
+     "Giochiamo a indovinare i prezzi al supermercato?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Il divano [[è stato occupato|passivo]] da Kevin per tutto il weekend.",
+    "The sofa was occupied by Kevin all weekend."
+   ],
+   [
+    "I piatti [[vanno lavati|passivo-andare]] prima di cena, ma Kevin ha dei dubbi.",
+    "The dishes have to be washed before dinner, but Kevin has doubts."
+   ],
+   [
+    "La sveglia [[veniva spenta|passivo]] da Kevin ogni cinque minuti.",
+    "The alarm was switched off by Kevin every five minutes."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Il bucato va steso prima di cena.",
+   "Le note spese vanno consegnate entro venerdì.",
+   "Molte foto sono andate perse.",
+   "Penso che sia una buona idea.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Cosa va fatto in casa tua prima di capodanno?",
+    "passivo con andare"
+   ],
+   [
+    "Cosa è andato perso o sprecato questa settimana?",
+    "è andato/a perso/a, sprecato/a"
+   ],
+   [
+    "Cosa pensi del cibo coreano?",
+    "secondo me, credo che"
+   ],
+   [
+    "Quale programma in tv è tornato dopo tanti anni?",
+    "è stato riportato, [[passivo]]"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Ordina un caffè e chiedi se va pagato subito o alla fine.",
+   [
+    "Buongiorno, un caffè, per favore.",
+    "Scusi, il conto va pagato adesso o dopo?",
+    "Buone feste!"
+   ]
+  ],
+  [
+   "Per strada",
+   "Chiedi a una persona se ha mai mangiato coreano.",
+   [
+    "Scusi, ha mai provato il cibo coreano?",
+    "Dicono che i ristoranti tradizionali stiano chiudendo.",
+    "Grazie, buone feste!"
+   ]
+  ],
+  [
+   "In un negozio",
+   "Chiedi come vanno lavati i vestiti.",
+   [
+    "Scusi, come va lavato questo maglione?",
+    "Va stirato o no?",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi se il cappotto è ancora disponibile.",
+   [
+    "Buongiorno, il cappotto è ancora disponibile?",
+    "Va ritirato di persona o viene spedito?",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Ieri io e Marta siamo ___ al cinema.",
+    [
+     "andate",
+     "andati",
+     "andata"
+    ],
+    0,
+    "Soggetto «io e Marta» = due donne: siamo andate.",
+    "andato-andata"
+   ],
+   [
+    "Vivo a Torino, ma domani vado ___ Milano e poi ___ Spagna.",
+    [
+     "a … in",
+     "in … a",
+     "a … a"
+    ],
+    0,
+    "Con le città si usa «a», con le nazioni «in» (Treccani, voce «In»).",
+    "a-in-luoghi"
+   ],
+   [
+    "Penso che il film ___ troppo lungo.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «penso che» (opinione) serve il congiuntivo presente: sia.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se avessi un mese libero, ___ a Belgrado.",
+    [
+     "andrei",
+     "andrò",
+     "andavo"
+    ],
+    0,
+    "Se + congiuntivo imperfetto, poi condizionale presente: andrei.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "To be a hit",
+   "Andare forte"
+  ],
+  [
+   "To go on air",
+   "Andare in onda"
+  ],
+  [
+   "Back rent",
+   "Gli affitti arretrati"
+  ],
+  [
+   "To hire staff",
+   "Assumere personale"
+  ],
+  [
+   "To lose its appeal",
+   "Perdere appeal"
+  ],
+  [
+   "Dynamic pricing",
+   "I prezzi dinamici"
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: tre articoli di Il Post (27 dicembre, dal feed /cultura/feed/) letti e riscritti con parole mie (non copiati), con link all'originale. Grammatica (passivo con andare) verificata su Treccani (Lingua italiana, Andrea Sansò) e sulla lezione dell'insegnante Simone Pols; nessun thread Reddit consultato. Il drill su «a/in» con città e nazioni si basa su Treccani (La grammatica italiana, «In»); le altre voci del drill sono regole standard non ricontrollate oggi. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
