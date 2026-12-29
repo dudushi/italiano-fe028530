@@ -1,0 +1,1274 @@
+{
+ "version": 2,
+ "date": "2026-12-29",
+ "dateLabel": "Martedì 29 dicembre",
+ "greeting": {
+  "lede": "Buon martedì! Oggi una cartoleria che cresce del 56% con le penne a forma di panda, Jumanji che batte Avengers e Dune al botteghino e le prime recensioni della serie di Harry Potter. In grammatica: il «si» passivante, «Si vendono biciclette».",
+  "notes": [
+   [
+    "Come stai oggi? Cosa si fa a capodanno?",
+    "diario"
+   ],
+   [
+    "Guardiamo Jumanji con Kevin questo weekend?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «in» o «a», congiuntivo. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Cosa si fa in casa nostra?",
+   "desc": "Prompt e prese in giro con il «si» passivante.",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Come stai oggi? Cosa si fa a capodanno?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Legami, la cartoleria dei panda",
+   "desc": "Penne kawaii e 380 milioni di fatturato.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "art"
+  },
+  {
+   "id": "gr",
+   "title": "«Si vendono biciclette»",
+   "desc": "Il «si» passivante: l'oggetto decide il verbo.",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a qualcuno dove si comprano le penne più carine.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Jumanji contro Avengers e Dune",
+   "desc": "Il box office di Natale.",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "jr",
+   "title": "Cosa si fa a capodanno?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Harry Potter in serie: com'è?",
+   "desc": "Recensioni contrastanti per la serie HBO.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Legami, la cartoleria che non arranca",
+   "img": "art",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Penne a forma di panda, 380 milioni di ricavi e un negozio nuovo a Milano.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/28/legami-negozio-milano-cartoleria/",
+   "why": "Moda, gadget e Milano: come si vende la «carineria» quando tutti scrivono al computer. Nel testo trovi un «si» passivante e un «si» impersonale.",
+   "paragraphs": [
+    "Alla fine di novembre Legami, azienda di cancelleria nata nella zona di Bergamo, ha aperto a Milano il suo negozio più grande: 450 metri quadrati su due piani, in pieno centro. Qui non si vendono solo quaderni e penne: ci sono anche giocattoli per bambini e tanti {oggetti|0} per la casa.",
+    "I numeri sono insoliti per un settore in difficoltà. Tra aprile 2025 e marzo 2026 il {fatturato|1} ha superato i 380 milioni di euro, il 56% in più dell'anno precedente. Nel frattempo la cancelleria soffre per la scrittura digitale, per il costo delle materie prime e per la concorrenza asiatica, e diversi concorrenti europei hanno {licenziato|2} personale o sono falliti.",
+    "Il catalogo conta circa 5.000 prodotti in 17 categorie, dalle borracce agli ombrelli. Lo stile è colorato e tenero, con animali e frutta come personaggi, e si ispira al *kawaii* giapponese. Il prodotto simbolo è la penna a gel cancellabile a forma di panda, unicorno o corgi, che costa circa due euro.",
+    "Le edizioni limitate hanno creato un vero mercato di {collezionisti|3} e di rivendita, e in alcune scuole francesi e belghe queste penne sono state vietate perché distraevano gli studenti e creavano rivalità.",
+    "L'azienda è stata fondata nel 2003 da Alberto Fassi e all'inizio vendeva solo {elastici|4} per tenere chiusi i libri alle librerie, per poi arrivare nelle grandi catene come Feltrinelli. Il nome viene dalla parola italiana «legami». Nel novembre 2025 De Agostini ha comprato il 42% della società, mentre Fassi ha mantenuto la maggioranza. L'obiettivo dichiarato è «creare prodotti che portano gioia»."
+   ],
+   "words": [
+    [
+     "l'oggetto",
+     "object, item",
+     "Ci sono tanti oggetti per la casa."
+    ],
+    [
+     "il fatturato",
+     "turnover, revenue",
+     "Il fatturato è cresciuto del 56%."
+    ],
+    [
+     "licenziare",
+     "to lay off",
+     "Alcuni concorrenti hanno licenziato personale."
+    ],
+    [
+     "il collezionista",
+     "collector",
+     "Le edizioni limitate attirano i collezionisti."
+    ],
+    [
+     "l'elastico",
+     "rubber band, strap",
+     "Vendeva elastici per i libri."
+    ]
+   ],
+   "gloss": {
+    "cancelleria": [
+     "stationery"
+    ],
+    "azienda": [
+     "company"
+    ],
+    "zona": [
+     "area"
+    ],
+    "negozio": [
+     "shop"
+    ],
+    "metri": [
+     "metres"
+    ],
+    "quadrati": [
+     "square"
+    ],
+    "piani": [
+     "floors"
+    ],
+    "centro": [
+     "centre"
+    ],
+    "quaderni": [
+     "notebooks"
+    ],
+    "penne": [
+     "pens"
+    ],
+    "giocattoli": [
+     "toys"
+    ],
+    "bambini": [
+     "children"
+    ],
+    "casa": [
+     "home"
+    ],
+    "numeri": [
+     "numbers"
+    ],
+    "insoliti": [
+     "unusual"
+    ],
+    "settore": [
+     "sector, industry"
+    ],
+    "difficoltà": [
+     "difficulty"
+    ],
+    "aprile": [
+     "April"
+    ],
+    "marzo": [
+     "March"
+    ],
+    "anno": [
+     "year"
+    ],
+    "precedente": [
+     "previous"
+    ],
+    "nel frattempo": [
+     "meanwhile"
+    ],
+    "scrittura": [
+     "writing"
+    ],
+    "digitale": [
+     "digital"
+    ],
+    "costo": [
+     "cost"
+    ],
+    "materie prime": [
+     "raw materials"
+    ],
+    "concorrenza": [
+     "competition"
+    ],
+    "asiatica": [
+     "Asian"
+    ],
+    "concorrenti": [
+     "competitors"
+    ],
+    "europei": [
+     "European"
+    ],
+    "falliti": [
+     "gone bankrupt"
+    ],
+    "catalogo": [
+     "catalogue"
+    ],
+    "prodotti": [
+     "products"
+    ],
+    "categorie": [
+     "categories"
+    ],
+    "borracce": [
+     "water bottles"
+    ],
+    "ombrelli": [
+     "umbrellas"
+    ],
+    "stile": [
+     "style"
+    ],
+    "colorato": [
+     "colourful"
+    ],
+    "tenero": [
+     "cute, tender"
+    ],
+    "animali": [
+     "animals"
+    ],
+    "frutta": [
+     "fruit"
+    ],
+    "ispira": [
+     "is inspired"
+    ],
+    "giapponese": [
+     "Japanese"
+    ],
+    "simbolo": [
+     "symbol"
+    ],
+    "gel": [
+     "gel"
+    ],
+    "cancellabile": [
+     "erasable"
+    ],
+    "costa": [
+     "costs"
+    ],
+    "edizioni": [
+     "editions"
+    ],
+    "limitate": [
+     "limited"
+    ],
+    "rivendita": [
+     "resale"
+    ],
+    "scuole": [
+     "schools"
+    ],
+    "vietate": [
+     "banned"
+    ],
+    "distraevano": [
+     "distracted"
+    ],
+    "studenti": [
+     "students"
+    ],
+    "rivalità": [
+     "rivalry"
+    ],
+    "fondata": [
+     "founded"
+    ],
+    "librerie": [
+     "bookshops"
+    ],
+    "catene": [
+     "chains"
+    ],
+    "maggioranza": [
+     "majority"
+    ],
+    "obiettivo": [
+     "goal"
+    ],
+    "dichiarato": [
+     "stated"
+    ],
+    "gioia": [
+     "joy"
+    ],
+    "arranca": [
+     "struggles (arrancare)"
+    ],
+    "ricavi": [
+     "revenue"
+    ]
+   },
+   "quiz": [
+    [
+     "Che cosa non si vende solo nel nuovo negozio di Milano?",
+     [
+      "Quaderni e penne",
+      "Solo giocattoli",
+      "Solo ombrelli"
+     ],
+     0,
+     "«Non si vendono solo quaderni e penne»: si passivante con oggetto plurale, verbo plurale."
+    ],
+    [
+     "Perché alcune scuole hanno vietato le penne?",
+     [
+      "Costavano troppo",
+      "Distraevano gli studenti e creavano rivalità",
+      "Erano pericolose"
+     ],
+     1,
+     "Lo dice il testo: distrazione e rivalità."
+    ],
+    [
+     "Nella frase «Qui non si vendono solo quaderni» il verbo è plurale perché…",
+     [
+      "concorda con «quaderni»",
+      "concorda con «si»",
+      "è un errore"
+     ],
+     0,
+     "Nel «si» passivante il verbo concorda con l'oggetto (che diventa il soggetto grammaticale)."
+    ]
+   ],
+   "tellKevin": "Kevin, hai presente Legami? Vendono penne a forma di panda e fatturano 380 milioni. Io ne voglio una a forma di corgi."
+  },
+  {
+   "title": "Jumanji: Open World batte la concorrenza di Natale",
+   "img": "cinema",
+   "meta": "Da Il Post, 3 minuti",
+   "min": 5,
+   "desc": "Il quinto capitolo della saga va bene, nonostante Avengers e Dune.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/28/jumanji-open-world/",
+   "why": "Cinema, nostalgia anni Novanta e numeri del box office: ottimo per parlarne con Kevin sul divano.",
+   "paragraphs": [
+    "Il quinto capitolo della saga di Jumanji, «Open World», sta andando bene al {botteghino|0}, nonostante la concorrenza di «Avengers: Doomsday» e «Dune – Parte tre». Nel weekend di Natale negli Stati Uniti ha incassato 56 milioni di dollari, e il primo giorno (25,8 milioni) è stato il miglior debutto natalizio mai registrato.",
+    "Anche in Italia i risultati sono buoni: sopra i tre milioni di euro e terzo film più visto del weekend, pur essendo uscito lo stesso giorno di due commedie italiane.",
+    "La trama ribalta la premessa dei film precedenti: stavolta i personaggi e le creature del gioco escono nel mondo reale e creano {caos|1} in una cittadina del New Hampshire.",
+    "La saga è cominciata nel 1995 con il film con Robin Williams, seguito nel 2005 dal flop dello spin-off «Zathura». Il {rilancio|2} del 2017, con Dwayne Johnson e Jack Black, ha incassato quasi un miliardo di dollari: il punto di forza era trasformare il gioco da tavolo in videogioco, con avatar dalla personalità opposta a quella dei giocatori.",
+    "Le recensioni sono {contrastanti|3}. Per alcuni critici è un film confuso e troppo lungo; altri lo apprezzano come film per famiglie leggero e divertente. Peter Bradshaw del «Guardian» lo ha definito un'alternativa piacevolmente sobria ai grandi franchise, mentre per Brian Tallerico di RogerEbert.com diverte, anche se resta superficiale."
+   ],
+   "words": [
+    [
+     "il botteghino",
+     "box office",
+     "Il film va bene al botteghino."
+    ],
+    [
+     "il caos",
+     "chaos",
+     "I personaggi creano caos."
+    ],
+    [
+     "il rilancio",
+     "relaunch, reboot",
+     "Il rilancio del 2017 ha incassato molto."
+    ],
+    [
+     "contrastante",
+     "mixed, conflicting",
+     "Le recensioni sono contrastanti."
+    ]
+   ],
+   "gloss": {
+    "capitolo": [
+     "chapter"
+    ],
+    "saga": [
+     "saga"
+    ],
+    "concorrenza": [
+     "competition"
+    ],
+    "incassato": [
+     "grossed"
+    ],
+    "milioni": [
+     "millions"
+    ],
+    "dollari": [
+     "dollars"
+    ],
+    "debutto": [
+     "opening"
+    ],
+    "natalizio": [
+     "Christmas (adj.)"
+    ],
+    "registrato": [
+     "recorded"
+    ],
+    "risultati": [
+     "results"
+    ],
+    "commedie": [
+     "comedies"
+    ],
+    "trama": [
+     "plot"
+    ],
+    "ribalta": [
+     "flips (ribaltare)"
+    ],
+    "premessa": [
+     "premise"
+    ],
+    "creature": [
+     "creatures"
+    ],
+    "gioco": [
+     "game"
+    ],
+    "mondo": [
+     "world"
+    ],
+    "cittadina": [
+     "small town"
+    ],
+    "flop": [
+     "flop"
+    ],
+    "miliardo": [
+     "billion"
+    ],
+    "punto di forza": [
+     "strong point"
+    ],
+    "gioco da tavolo": [
+     "board game"
+    ],
+    "videogioco": [
+     "video game"
+    ],
+    "personalità": [
+     "personality"
+    ],
+    "opposta": [
+     "opposite"
+    ],
+    "giocatori": [
+     "players"
+    ],
+    "recensioni": [
+     "reviews"
+    ],
+    "critici": [
+     "critics"
+    ],
+    "confuso": [
+     "confusing"
+    ],
+    "lungo": [
+     "long"
+    ],
+    "apprezzano": [
+     "appreciate"
+    ],
+    "famiglie": [
+     "families"
+    ],
+    "leggero": [
+     "light"
+    ],
+    "divertente": [
+     "fun"
+    ],
+    "alternativa": [
+     "alternative"
+    ],
+    "sobria": [
+     "restrained, sober"
+    ],
+    "definito": [
+     "described"
+    ],
+    "diverte": [
+     "entertains"
+    ],
+    "superficiale": [
+     "superficial"
+    ],
+    "stavolta": [
+     "this time"
+    ],
+    "pur essendo": [
+     "although it was"
+    ]
+   },
+   "quiz": [
+    [
+     "Qual è la novità della trama?",
+     [
+      "I personaggi del gioco escono nel mondo reale",
+      "Il gioco diventa un film muto",
+      "Tutto si svolge nel 1995"
+     ],
+     0,
+     "Lo dice il testo."
+    ],
+    [
+     "«Pur essendo uscito lo stesso giorno di due commedie» significa…",
+     [
+      "anche se è uscito lo stesso giorno",
+      "perché è uscito prima",
+      "dopo essere uscito"
+     ],
+     0,
+     "Pur + gerundio = concessivo (anche se)."
+    ],
+    [
+     "Come sono le recensioni?",
+     [
+      "Tutte positive",
+      "Contrastanti",
+      "Tutte negative"
+     ],
+     1,
+     "Alcuni lo trovano confuso, altri divertente."
+    ]
+   ]
+  },
+  {
+   "title": "Harry Potter in serie: le prime reazioni sono contrastanti",
+   "img": "cinema",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Cura dei dettagli sì, creatività meno: cosa si dice dei primi due episodi HBO.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/26/harry-potter-serie-tv-hbo-recensioni/",
+   "why": "Internet culture e cinema: la serie di cui si discute dappertutto. Nel titolo originale c'è un «si» impersonale.",
+   "paragraphs": [
+    "I primi due episodi della nuova serie di Harry Potter prodotta da HBO sono usciti il 25 dicembre. La prima stagione ne ha otto: gli altri arrivano ogni settimana a partire dal 4 gennaio. Le prime recensioni confrontano la serie soprattutto con i film, più che con i libri.",
+    "Il primo episodio comincia con la notte in cui Voldemort uccide i genitori di Harry e presenta fin dall'inizio Harry come una {leggenda|0}. Gran parte della puntata si svolge a casa dei Dursley. I critici notano anche più attenzione per Ron e Hermione, con una scena in cui la professoressa McGonagall va a trovare i genitori «babbani» di Hermione.",
+    "Il secondo episodio è ambientato soprattutto a Diagon Alley. Alcuni recensori apprezzano il mondo più ricco, il castello di Hogwarts e gli effetti speciali; un critico lo trova più debole, anche per il cast di giovani sconosciuti.",
+    "Il giudizio complessivo è diviso. C'è chi elogia scenografie, cast e produzione, e fa notare che la durata più lunga permette più {dettagli|1} rispetto ai film. Altri sostengono che la serie manchi di originalità, segua troppo i libri e somigli a una «fan fiction» tirata per le lunghe.",
+    "J.K. Rowling ha scritto su X che questa volta le cose sono state fatte bene: per l'articolo è un segnale che non fosse del tutto soddisfatta dei film. La cosa si collega al suo scontro con alcuni attori dei film per le sue posizioni sui diritti delle persone trans."
+   ],
+   "words": [
+    [
+     "la leggenda",
+     "legend",
+     "Harry è una leggenda fin dall'inizio."
+    ],
+    [
+     "il dettaglio",
+     "detail",
+     "La serie ha più spazio per i dettagli."
+    ]
+   ],
+   "gloss": {
+    "episodi": [
+     "episodes"
+    ],
+    "serie": [
+     "series"
+    ],
+    "prodotta": [
+     "produced"
+    ],
+    "stagione": [
+     "season"
+    ],
+    "gennaio": [
+     "January"
+    ],
+    "recensioni": [
+     "reviews"
+    ],
+    "confrontano": [
+     "compare"
+    ],
+    "libri": [
+     "books"
+    ],
+    "uccide": [
+     "kills"
+    ],
+    "genitori": [
+     "parents"
+    ],
+    "puntata": [
+     "episode"
+    ],
+    "svolge": [
+     "takes place"
+    ],
+    "critici": [
+     "critics"
+    ],
+    "notano": [
+     "note"
+    ],
+    "attenzione": [
+     "attention"
+    ],
+    "professoressa": [
+     "teacher (f.)"
+    ],
+    "babbani": [
+     "Muggle"
+    ],
+    "ambientato": [
+     "set"
+    ],
+    "recensori": [
+     "reviewers"
+    ],
+    "apprezzano": [
+     "appreciate"
+    ],
+    "castello": [
+     "castle"
+    ],
+    "effetti speciali": [
+     "special effects"
+    ],
+    "debole": [
+     "weak"
+    ],
+    "sconosciuti": [
+     "unknown"
+    ],
+    "giudizio": [
+     "verdict"
+    ],
+    "complessivo": [
+     "overall"
+    ],
+    "diviso": [
+     "divided"
+    ],
+    "elogia": [
+     "praises"
+    ],
+    "scenografie": [
+     "sets"
+    ],
+    "durata": [
+     "running time"
+    ],
+    "permette": [
+     "allows"
+    ],
+    "sostengono": [
+     "claim"
+    ],
+    "manchi": [
+     "lacks (subj.)"
+    ],
+    "originalità": [
+     "originality"
+    ],
+    "segua": [
+     "follows (subj.)"
+    ],
+    "somigli": [
+     "resembles (subj.)"
+    ],
+    "tirata per le lunghe": [
+     "dragged out"
+    ],
+    "scritto": [
+     "written"
+    ],
+    "segnale": [
+     "sign"
+    ],
+    "soddisfatta": [
+     "satisfied"
+    ],
+    "scontro": [
+     "clash"
+    ],
+    "attori": [
+     "actors"
+    ],
+    "posizioni": [
+     "positions"
+    ],
+    "diritti": [
+     "rights"
+    ],
+    "si collega": [
+     "is connected"
+    ]
+   }
+  }
+ ],
+ "grammar": {
+  "id": "si-passivante",
+  "b2": "si-pass",
+  "title": "«Si vendono biciclette»: il si passivante",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Ieri il passivo con «andare»; oggi un passivo senza «essere»: il «si» passivante, che trovi su ogni cartello («Si affittano camere»), nei ristoranti e nelle ricette. Ed è nel primo articolo di oggi: «non si vendono solo quaderni».",
+  "sources": [
+   [
+    "University of Iowa, «D'accordo!» (Pressbooks), capitolo «Si impersonale» (con il «si passivante»)",
+    "https://pressbooks.uiowa.edu/daccordo/chapter/si-impersonale/"
+   ],
+   [
+    "Univ. of Wisconsin, «Italian for Reading & Translation» (L. Surovi, C. Carroll), cap. 16, il «si» passivo",
+    "https://wisc.pb.unizin.org/italianreadingtranslation/?p=201"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Con un verbo transitivo seguito da un complemento oggetto, *si + verbo* si comporta come un passivo: l'oggetto diventa il soggetto grammaticale e il verbo concorda con lui. Singolare: «Si mangia la pizza». Plurale: «Si mangiano buoni spaghetti». (Iowa)"
+   ],
+   [
+    "Come è costruita la frase",
+    "*si* + verbo alla 3ª persona (singolare o plurale) + oggetto. Ordine tipico: «Qui si vendono giacche di pelle» ≈ «Qui sono vendute giacche di pelle». Il verbo guarda l'oggetto, non il «si». Esempi dei manuali: «Le medicine si vendono in farmacia», «Come si pronuncia questa parola?» (Wisconsin)."
+   ],
+   [
+    "Tempi composti",
+    "Si usa sempre *essere*, e il participio concorda con l'oggetto: «Non si è vinta neanche una partita», «Si sono vinte molte partite». (Iowa)"
+   ],
+   [
+    "Quando NON è passivante",
+    "Senza oggetto il verbo resta sempre singolare: «Si mangia bene in questo ristorante». Quello è il *si impersonale* (domani!). Con i verbi riflessivi diventa «ci si»: «Ci si diverte»."
+   ]
+  ],
+  "forms": {
+   "cap": "Si + verbo: l'oggetto decide il verbo",
+   "head": [
+    "Oggetto",
+    "Presente",
+    "Passato prossimo"
+   ],
+   "rows": [
+    [
+     "la pizza (sing.)",
+     "Si mangia la pizza",
+     "Si è mangiata la pizza"
+    ],
+    [
+     "gli spaghetti (pl.)",
+     "Si mangiano gli spaghetti",
+     "Si sono mangiati gli spaghetti"
+    ],
+    [
+     "la partita (sing., f.)",
+     "Si vince la partita",
+     "Si è vinta la partita"
+    ],
+    [
+     "le partite (pl., f.)",
+     "Si vincono le partite",
+     "Si sono vinte le partite"
+    ],
+    [
+     "nessun oggetto",
+     "Si mangia bene (impersonale)",
+     "Si è mangiato bene (impersonale)"
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Si vende biciclette usate.",
+    "Si vendono biciclette usate.",
+    "L'oggetto è plurale: il verbo va al plurale."
+   ],
+   [
+    "Si è mangiato le lasagne.",
+    "Si sono mangiate le lasagne.",
+    "Nei tempi composti: essere + participio concordato con l'oggetto."
+   ],
+   [
+    "Si mangiano bene qui.",
+    "Si mangia bene qui.",
+    "Senza oggetto il verbo resta singolare (impersonale)."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "cosa si fa a casa",
+    "ex": [
+     [
+      "In casa nostra [[si dormono|si-pass]] almeno nove ore a notte.",
+      "In our house we sleep at least nine hours a night."
+     ],
+     [
+      "Da noi [[si mangia|si-pass]] la pizza il venerdì.",
+      "At ours, we eat pizza on Fridays."
+     ]
+    ]
+   },
+   {
+    "h": "Vinted e negozi",
+    "gloss": "oggetto plurale → verbo plurale",
+    "ex": [
+     [
+      "Su Vinted [[si trovano|si-pass]] cappotti incredibili.",
+      "On Vinted you find incredible coats."
+     ],
+     [
+      "Da Legami [[si vendono|si-pass]] penne a forma di panda.",
+      "At Legami they sell panda-shaped pens."
+     ]
+    ]
+   },
+   {
+    "h": "Passato",
+    "gloss": "essere + participio concordato",
+    "ex": [
+     [
+      "Ieri [[si sono viste|si-pass]] tre puntate di fila.",
+      "Yesterday we watched three episodes in a row."
+     ],
+     [
+      "Quest'anno [[si è venduta|si-pass]] più cancelleria del previsto.",
+      "This year more stationery than expected was sold."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Qui (vendere) ___ cappotti vintage a prezzi onesti.",
+    "ans": [
+     "si vendono"
+    ],
+    "why": "Oggetto plurale (cappotti): si vendono."
+   },
+   {
+    "type": "coniuga",
+    "q": "Nel negozio nuovo (trovare) ___ anche giocattoli per bambini.",
+    "ans": [
+     "si trovano"
+    ],
+    "why": "Giocattoli è plurale: si trovano."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con il «si» passivante: Questi libri sono pubblicati in Italia.",
+    "ans": [
+     "Questi libri si pubblicano in Italia.",
+     "Questi libri si pubblicano in Italia",
+     "In Italia si pubblicano questi libri.",
+     "Si pubblicano questi libri in Italia."
+    ],
+    "why": "essere + participio → si + verbo; il verbo concorda con «libri»."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con il «si» passivante: La pasta viene cucinata con poco sale.",
+    "ans": [
+     "La pasta si cucina con poco sale.",
+     "Si cucina la pasta con poco sale.",
+     "Si cucina la pasta con poco sale",
+     "La pasta si cucina con poco sale"
+    ],
+    "why": "Singolare: si cucina."
+   },
+   {
+    "type": "trasforma",
+    "q": "Metti al passato prossimo: Si vincono molte partite.",
+    "ans": [
+     "Si sono vinte molte partite.",
+     "Si sono vinte molte partite"
+    ],
+    "why": "Essere + participio concordato (femminile plurale)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Metti al passato prossimo: Si mangia la torta.",
+    "ans": [
+     "Si è mangiata la torta.",
+     "Si è mangiata la torta"
+    ],
+    "why": "Essere + participio concordato con «la torta»: mangiata."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase NON è un «si» passivante, ma impersonale?",
+    "opts": [
+     "Si mangiano spaghetti buoni.",
+     "Si mangia bene in questo ristorante.",
+     "Si vende una bici usata."
+    ],
+    "correct": 1,
+    "why": "Senza oggetto diretto il verbo è singolare: impersonale."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su cosa si fa o si vende a Torino (es. «A Torino si bevono…», «Nei mercatini si trovano…») con il «si» passivante."
+   }
+  ],
+  "week": [
+   [
+    "passivo-andare",
+    "Ieri, lunedì",
+    "«Il lavoro va fatto»",
+    "Il passivo con andare."
+   ],
+   [
+    "passivo",
+    "Domenica",
+    "«La data è stata scelta dalla Chiesa»",
+    "Il passivo con essere e venire."
+   ],
+   [
+    "inf-pass",
+    "Sabato",
+    "«Dopo aver finito, sono uscita»",
+    "L'infinito passato."
+   ]
+  ],
+  "next": [
+   "Il «si» impersonale",
+   "«Ci si alza tardi», «si è stanchi»: quando il soggetto è «uno qualsiasi»."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cosa si fa a capodanno, secondo te?",
+    "why": "Dalla grammatica di oggi.",
+    "phrases": [
+     [
+      "A capodanno [[si mangiano|si-pass]] le lenticchie, no?",
+      "On New Year's Eve you eat lentils, right?"
+     ],
+     [
+      "In casa nostra [[si dorme|si-pass]] fino a tardi: ammettilo!",
+      "In our house we sleep late: admit it!"
+     ],
+     [
+      "Penso che il lavoro [[vada fatto|passivo-andare]] prima di partire.",
+      "I think the work has to be done before leaving."
+     ]
+    ],
+    "followups": [
+     "Dove si va a ballare?",
+     "Che cosa si compra per la cena?",
+     "Chi cucina?"
+    ]
+   },
+   {
+    "q": "Hai visto le prime puntate di Harry Potter?",
+    "why": "Dal terzo articolo.",
+    "phrases": [
+     [
+      "Dicono che la serie [[sia stata prodotta|passivo]] con molta cura.",
+      "They say the series was produced with great care."
+     ],
+     [
+      "Se avessi tempo, guarderei le due puntate stasera.",
+      "If I had time, I'd watch both episodes tonight."
+     ],
+     [
+      "Non [[si vedono|si-pass]] più film così lunghi!",
+      "You don't see films that long anymore!"
+     ]
+    ],
+    "followups": [
+     "Preferisci i film o i libri?",
+     "Che casa di Hogwarts saresti?",
+     "Guardiamo Jumanji domenica?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Il divano [[è stato occupato|passivo]] da Kevin per tutto il weekend.",
+    "The sofa was occupied by Kevin all weekend."
+   ],
+   [
+    "Da noi [[si fanno|si-pass]] grandi progetti, ma soprattutto dal letto.",
+    "In our house we make big plans, mostly from bed."
+   ],
+   [
+    "Nel weekend [[si vedono|si-pass]] tre puntate di fila: colpa di Kevin.",
+    "On weekends we watch three episodes in a row: Kevin's fault."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Qui si vendono penne a forma di panda.",
+   "Su Vinted si trovano cappotti incredibili.",
+   "Si sono viste tre puntate di fila.",
+   "Penso che sia una buona idea.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Che cosa si compra di solito a capodanno?",
+    "[[si passivante|si-pass]]: si mangiano, si comprano"
+   ],
+   [
+    "Cosa si trova di bello a Torino?",
+    "si trovano, si vendono"
+   ],
+   [
+    "Quale film si guarda di solito a Natale a casa tua?",
+    "si guarda, si guardano"
+   ],
+   [
+    "Cosa pensi della serie di Harry Potter?",
+    "secondo me, credo che"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Chiedi se si servono ancora cornetti.",
+   [
+    "Buongiorno, un caffè, per favore.",
+    "Scusi, si servono ancora i cornetti?",
+    "Buone feste!"
+   ]
+  ],
+  [
+   "In cartoleria",
+   "Chiedi dove si trovano le penne gel.",
+   [
+    "Scusi, dove si trovano le penne a gel?",
+    "Si vendono anche quaderni colorati?",
+    "Grazie!"
+   ]
+  ],
+  [
+   "Per strada",
+   "Chiedi come si arriva in un negozio.",
+   [
+    "Scusi, come si arriva in piazza Castello?",
+    "Si va dritto?",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi se si spedisce.",
+   [
+    "Buongiorno, il cappotto è ancora disponibile?",
+    "Si spedisce anche a Torino?",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Ieri Giulia e io siamo ___ a ballare.",
+    [
+     "andate",
+     "andati",
+     "andato"
+    ],
+    0,
+    "Soggetto = due donne: siamo andate.",
+    "andato-andata"
+   ],
+   [
+    "La settimana prossima vado ___ Roma e poi ___ Francia.",
+    [
+     "a … in",
+     "in … a",
+     "a … a"
+    ],
+    0,
+    "Città: «a»; nazioni: «in».",
+    "a-in-luoghi"
+   ],
+   [
+    "Credo che Kevin ___ ancora a letto.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «credo che»: congiuntivo presente.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se avessi più soldi, ___ una borsa vintage.",
+    [
+     "comprerei",
+     "comprerò",
+     "compravo"
+    ],
+    0,
+    "Se + congiuntivo imperfetto → condizionale.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Box office",
+   "Il botteghino"
+  ],
+  [
+   "To lay off staff",
+   "Licenziare personale"
+  ],
+  [
+   "Mixed reviews",
+   "Recensioni contrastanti"
+  ],
+  [
+   "Revenue / turnover",
+   "Il fatturato"
+  ],
+  [
+   "To go well (film)",
+   "Andare bene"
+  ],
+  [
+   "Limited edition",
+   "L'edizione limitata"
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: tre articoli di Il Post (26 e 28 dicembre, dal feed /cultura/feed/), riscritti con parole mie (non copiati) a partire da quanto letto, con link all'originale. Grammatica (si passivante) verificata sui manuali universitari University of Iowa (D'accordo!) e University of Wisconsin (Italian for Reading & Translation); nessuna pagina Crusca/Treccani raggiungibile oggi e nessun thread Reddit trovato, quindi le regole sono limitate a quanto confermato da questi due testi. Le voci del drill sono regole standard non ricontrollate. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
