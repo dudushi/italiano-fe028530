@@ -1,0 +1,1145 @@
+{
+ "version": 2,
+ "date": "2026-12-30",
+ "dateLabel": "Mercoledì 30 dicembre",
+ "greeting": {
+  "lede": "Buon mercoledì! Oggi si ricicla un regalo senza sensi di colpa, DJ Shadow compie trent'anni con un disco fatto di dischi e il BHV di Parigi chiude dopo 170 anni. In grammatica: il «si» impersonale, «ci si alza tardi».",
+  "notes": [
+   [
+    "Come stai oggi? Come finisci l'anno?",
+    "diario"
+   ],
+   [
+    "Che cosa facciamo a capodanno, io e Kevin?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «in» o «a», congiuntivo. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Cosa si fa a capodanno con Kevin?",
+   "desc": "Prompt e prese in giro con «ci si».",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Come stai oggi? Come finisci l'anno?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Va bene riciclare i regali",
+   "desc": "Regifting, Vinted e un tabù che cade.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "food"
+  },
+  {
+   "id": "gr",
+   "title": "«Ci si alza tardi»",
+   "desc": "Il si impersonale: «si è stanchi», «ci si diverte».",
+   "min": 10,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a qualcuno cosa si fa di bello a Torino a capodanno.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "DJ Shadow e i campioni",
+   "desc": "Trent'anni di un disco fatto di dischi.",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "music"
+  },
+  {
+   "id": "jr",
+   "title": "Come si finisce l'anno?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "L'ultimo giorno del BHV",
+   "desc": "Dopo 170 anni chiude il grande magazzino di Parigi.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "rack"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Va bene riciclare i regali",
+   "img": "food",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Il «regifting» non è più un tabù: sondaggi, uno studio del 2012 e consigli per farlo bene.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/29/regali-riciclati-regifting/",
+   "why": "Vinted, usato e vita di coppia: come si regala (e si rigenera) dopo Natale. Nel testo trovi un «si» impersonale e un congiuntivo in una relativa.",
+   "paragraphs": [
+    "Nella serie «Seinfeld» Elaine scopre che un regalo fatto a un'amica è finito a Jerry: da lì nasce il termine *re-gifter*, cioè chi passa a qualcun altro un regalo ricevuto. Per decenni questa abitudine è stata un {tabù|0}: chi ha fatto il regalo si offende, perché ha speso tempo e soldi.",
+    "Oggi però le cose cambiano. Il costo della vita sale, la sostenibilità preoccupa di più e l'usato è sempre meno un problema, anche grazie al vintage e a piattaforme come eBay e Vinted. Secondo un {sondaggio|1} di YouGov commissionato da eBay, il 32% degli italiani rimette in circolo i regali che non vuole, e il 36% non si offenderebbe a riceverne uno riciclato.",
+    "Uno studio del 2012 su 450 persone, pubblicato su «Psychological Science», ha mostrato che chi ricicla un regalo {sovrastima|2} la delusione di chi lo ha fatto: in realtà chi regala preferisce che l'oggetto vada a qualcun altro piuttosto che finisca nella spazzatura.",
+    "I consigli degli esperti sono semplici. I regali personali o fatti a mano si tengono; quelli neutri, come candele profumate o maglioni, si possono riciclare. Meglio scegliere una persona a cui l'oggetto piaccia davvero e controllare che sembri nuovo, con la confezione e il {sigillo|3} intatti."
+   ],
+   "words": [
+    [
+     "il tabù",
+     "taboo",
+     "Regalare di nuovo un regalo era un tabù."
+    ],
+    [
+     "il sondaggio",
+     "survey, poll",
+     "Un sondaggio dice che il 32% ricicla i regali."
+    ],
+    [
+     "sovrastimare",
+     "to overestimate",
+     "Chi ricicla sovrastima la delusione dell'altro."
+    ],
+    [
+     "il sigillo",
+     "seal",
+     "Il sigillo della confezione era intatto."
+    ]
+   ],
+   "gloss": {
+    "serie": [
+     "series"
+    ],
+    "scopre": [
+     "discovers"
+    ],
+    "finito": [
+     "ended up"
+    ],
+    "nasce": [
+     "is born"
+    ],
+    "termine": [
+     "term"
+    ],
+    "passa": [
+     "passes on"
+    ],
+    "abitudine": [
+     "habit"
+    ],
+    "decenni": [
+     "decades"
+    ],
+    "si offende": [
+     "gets offended"
+    ],
+    "speso": [
+     "spent"
+    ],
+    "tempo": [
+     "time"
+    ],
+    "soldi": [
+     "money"
+    ],
+    "costo": [
+     "cost"
+    ],
+    "sostenibilità": [
+     "sustainability"
+    ],
+    "preoccupa": [
+     "worries"
+    ],
+    "usato": [
+     "second-hand"
+    ],
+    "piattaforme": [
+     "platforms"
+    ],
+    "commissionato": [
+     "commissioned"
+    ],
+    "rimette in circolo": [
+     "puts back into circulation"
+    ],
+    "riciclato": [
+     "recycled"
+    ],
+    "studio": [
+     "study"
+    ],
+    "delusione": [
+     "disappointment"
+    ],
+    "spazzatura": [
+     "rubbish"
+    ],
+    "consigli": [
+     "advice"
+    ],
+    "fatti a mano": [
+     "handmade"
+    ],
+    "neutri": [
+     "neutral"
+    ],
+    "candele": [
+     "candles"
+    ],
+    "profumate": [
+     "scented"
+    ],
+    "maglioni": [
+     "jumpers"
+    ],
+    "confezione": [
+     "packaging"
+    ],
+    "intatti": [
+     "intact"
+    ],
+    "finisca": [
+     "ends up (subj.)"
+    ],
+    "piaccia": [
+     "likes (subj.)"
+    ]
+   },
+   "quiz": [
+    [
+     "Quanti italiani, secondo il sondaggio, non si offenderebbero a ricevere un regalo riciclato?",
+     [
+      "Il 36%",
+      "Il 32%",
+      "Il 56%"
+     ],
+     0,
+     "Il 32% ricicla; il 36% accetterebbe di riceverne uno."
+    ],
+    [
+     "Cosa ha mostrato lo studio del 2012?",
+     [
+      "Chi regala preferisce il riciclo allo spreco",
+      "Chi regala si offende sempre",
+      "Nessuno ricicla i regali"
+     ],
+     0,
+     "Chi ricicla sovrastima la delusione di chi ha fatto il regalo."
+    ],
+    [
+     "Perché «a cui l'oggetto piaccia davvero» ha il congiuntivo?",
+     [
+      "È una relativa che esprime un requisito desiderato",
+      "C'è un «se» nascosto",
+      "È un passato remoto"
+     ],
+     0,
+     "Relativa con il congiuntivo: cerchi una persona con una certa caratteristica."
+    ]
+   ],
+   "tellKevin": "Kevin, ho letto che si possono riciclare i regali senza offendere nessuno. Quindi la candela profumata di tua zia... ti dice niente?"
+  },
+  {
+   "title": "DJ Shadow, trent'anni di «Endtroducing.....»",
+   "img": "music",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Il disco costruito solo con campioni di altri dischi compie trent'anni.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/29/dj-shadow-endtroducing-30-anni/",
+   "why": "Musica e cultura dei dischi: come si fa un album senza suonare nulla. Nel testo c'è un «si» passivante e uno impersonale.",
+   "paragraphs": [
+    "Il 18 dicembre DJ Shadow ha suonato alla Barbican Hall di Londra insieme alla BBC Symphony Orchestra per i trent'anni di «Endtroducing.....», il suo album d'esordio. BBC Radio 6 Music ha trasmesso il concerto il 24 dicembre.",
+    "Il disco, uscito nel 1996, è fatto interamente di {campioni|0}: frammenti di dischi di generi ed epoche diverse, ricomposti in un insieme coerente. Joshua Davis lo ha costruito in gran parte nel {seminterrato|1} di un negozio di dischi di Sacramento, tra jazz, funk, heavy metal, colonne sonore e perfino un dialogo di «Twin Peaks».",
+    "Lavorava con due giradischi e un campionatore che aveva solo 13 secondi di memoria: tagliava, accelerava, rallentava e ripeteva i frammenti, suonando la macchina come uno strumento. Ha passato centinaia di ore ad ascoltare migliaia di dischi, in un'epoca in cui non c'era lo streaming e la musica straniera si trovava solo nei negozi specializzati e nei {mercatini|2}.",
+    "Uscito in Gran Bretagna per l'etichetta Mo' Wax, l'album è considerato un {caposaldo|3} del trip hop. Negli anni successivi Davis ha pubblicato altri sei dischi, apprezzati ma senza lo stesso impatto."
+   ],
+   "words": [
+    [
+     "il campione",
+     "sample",
+     "Il disco è fatto di campioni."
+    ],
+    [
+     "il seminterrato",
+     "basement",
+     "Lo ha costruito in un seminterrato."
+    ],
+    [
+     "il mercatino",
+     "flea market",
+     "La musica si trovava nei mercatini."
+    ],
+    [
+     "il caposaldo",
+     "cornerstone",
+     "È un caposaldo del trip hop."
+    ]
+   ],
+   "gloss": {
+    "suonato": [
+     "played"
+    ],
+    "insieme": [
+     "together"
+    ],
+    "esordio": [
+     "debut"
+    ],
+    "trasmesso": [
+     "broadcast"
+    ],
+    "uscito": [
+     "released"
+    ],
+    "interamente": [
+     "entirely"
+    ],
+    "frammenti": [
+     "fragments"
+    ],
+    "epoche": [
+     "eras"
+    ],
+    "ricomposti": [
+     "reassembled"
+    ],
+    "coerente": [
+     "coherent"
+    ],
+    "costruito": [
+     "built"
+    ],
+    "negozio": [
+     "shop"
+    ],
+    "colonne sonore": [
+     "soundtracks"
+    ],
+    "perfino": [
+     "even"
+    ],
+    "dialogo": [
+     "dialogue"
+    ],
+    "giradischi": [
+     "turntables"
+    ],
+    "campionatore": [
+     "sampler"
+    ],
+    "memoria": [
+     "memory"
+    ],
+    "tagliava": [
+     "cut"
+    ],
+    "accelerava": [
+     "sped up"
+    ],
+    "rallentava": [
+     "slowed down"
+    ],
+    "ripeteva": [
+     "looped, repeated"
+    ],
+    "strumento": [
+     "instrument"
+    ],
+    "centinaia": [
+     "hundreds"
+    ],
+    "migliaia": [
+     "thousands"
+    ],
+    "epoca": [
+     "era"
+    ],
+    "straniera": [
+     "foreign"
+    ],
+    "specializzati": [
+     "specialised"
+    ],
+    "etichetta": [
+     "label"
+    ],
+    "successivi": [
+     "following"
+    ],
+    "apprezzati": [
+     "appreciated"
+    ],
+    "impatto": [
+     "impact"
+    ]
+   },
+   "quiz": [
+    [
+     "Con che cosa è fatto interamente il disco?",
+     [
+      "Campioni di altri dischi",
+      "Strumenti dal vivo",
+      "Solo voci"
+     ],
+     0,
+     "Frammenti di dischi di generi diversi."
+    ],
+    [
+     "Quanta memoria aveva il campionatore?",
+     [
+      "13 secondi",
+      "13 minuti",
+      "13 ore"
+     ],
+     0,
+     "Lo dice il testo."
+    ],
+    [
+     "«La musica straniera si trovava solo nei negozi specializzati»: il verbo è singolare perché…",
+     [
+      "il soggetto grammaticale è «la musica» (singolare)",
+      "il «si» è sempre singolare",
+      "è un errore"
+     ],
+     0,
+     "Si passivante: il verbo concorda con l'oggetto, «la musica»."
+    ]
+   ],
+   "tellKevin": "Kevin, un disco fatto solo con pezzetti di altri dischi e con 13 secondi di memoria. E tu non riesci nemmeno a fare il letto!"
+  },
+  {
+   "title": "L'ultimo giorno del BHV, il grande magazzino di Parigi",
+   "img": "rack",
+   "meta": "Da Il Post, 4 minuti",
+   "min": 6,
+   "desc": "Dopo 170 anni chiude il BHV: Shein, debiti e un tribunale che ha detto no a tutte le offerte.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/27/bhv-chiusura-parigi/",
+   "why": "Moda, fast fashion e fine di un'epoca: perfetto per parlare di cosa si compra e di cosa si perde.",
+   "paragraphs": [
+    "Domenica 27 dicembre alle 19 il BHV, il più famoso {grande magazzino|0} di Parigi, ha chiuso per sempre dopo 170 anni. Da tempo il negozio, nel quartiere del Marais, era in crisi e faticava a pagare i fornitori.",
+    "L'immagine del BHV ha sofferto quando ha accolto il primo negozio fisico di Shein, azienda cinese di fast fashion accusata di pratiche commerciali ingannevoli e di sfruttare i lavoratori. Nei mesi successivi marchi come Dior, Chanel e Guerlain hanno chiuso i loro punti vendita per {protesta|1}.",
+    "A novembre l'azienda che gestiva il negozio ha chiesto una procedura di {risanamento|2} per trovare un compratore, ma il tribunale ha respinto tutte le offerte. Il fondo Brookfield, proprietario dell'edificio, dice di aspettare 26 milioni di euro di affitti non pagati.",
+    "Il BHV era nato nel 1856 come negozio di attrezzi per il fai da te, fondato da Xavier Ruel, un ambulante; poi si è allargato ad abbigliamento, mobili e cartoleria. L'11 gennaio il tribunale dovrebbe dichiarare ufficialmente il {fallimento|3}."
+   ],
+   "words": [
+    [
+     "il grande magazzino",
+     "department store",
+     "Il BHV è un grande magazzino."
+    ],
+    [
+     "la protesta",
+     "protest",
+     "Molti marchi hanno chiuso per protesta."
+    ],
+    [
+     "il risanamento",
+     "restructuring (procedure)",
+     "Ha chiesto una procedura di risanamento."
+    ],
+    [
+     "il fallimento",
+     "bankruptcy",
+     "Il tribunale dichiarerà il fallimento."
+    ]
+   ],
+   "gloss": {
+    "domenica": [
+     "Sunday"
+    ],
+    "chiuso": [
+     "closed"
+    ],
+    "per sempre": [
+     "for good"
+    ],
+    "tempo": [
+     "time"
+    ],
+    "quartiere": [
+     "district"
+    ],
+    "crisi": [
+     "crisis"
+    ],
+    "faticava": [
+     "struggled"
+    ],
+    "fornitori": [
+     "suppliers"
+    ],
+    "immagine": [
+     "image"
+    ],
+    "sofferto": [
+     "suffered"
+    ],
+    "accolto": [
+     "hosted"
+    ],
+    "fisico": [
+     "physical"
+    ],
+    "cinese": [
+     "Chinese"
+    ],
+    "accusata": [
+     "accused"
+    ],
+    "pratiche": [
+     "practices"
+    ],
+    "ingannevoli": [
+     "deceptive"
+    ],
+    "sfruttare": [
+     "to exploit"
+    ],
+    "lavoratori": [
+     "workers"
+    ],
+    "marchi": [
+     "brands"
+    ],
+    "punti vendita": [
+     "outlets"
+    ],
+    "gestiva": [
+     "ran"
+    ],
+    "compratore": [
+     "buyer"
+    ],
+    "tribunale": [
+     "court"
+    ],
+    "respinto": [
+     "rejected"
+    ],
+    "offerte": [
+     "offers"
+    ],
+    "proprietario": [
+     "owner"
+    ],
+    "edificio": [
+     "building"
+    ],
+    "affitti": [
+     "rents"
+    ],
+    "attrezzi": [
+     "tools"
+    ],
+    "fai da te": [
+     "DIY"
+    ],
+    "ambulante": [
+     "street seller"
+    ],
+    "allargato": [
+     "expanded"
+    ],
+    "abbigliamento": [
+     "clothing"
+    ],
+    "mobili": [
+     "furniture"
+    ],
+    "cartoleria": [
+     "stationery"
+    ],
+    "dichiarare": [
+     "to declare"
+    ]
+   }
+  }
+ ],
+ "grammar": {
+  "id": "si-impersonale",
+  "b2": "si-impers",
+  "title": "«Ci si alza tardi»: il si impersonale",
+  "meta": "Grammatica, 10 minuti",
+  "why": "Ieri il «si» passivante («si vendono biciclette»); oggi il suo gemello: il «si» impersonale, quello di «si è stanchi» e «ci si diverte». Lo usi per dire «uno», «la gente», «noi» senza dire chi, come in «a capodanno ci si alza tardi».",
+  "sources": [
+   [
+    "University of Iowa, «D'accordo!» (Pressbooks), capitolo «Si impersonale»",
+    "https://pressbooks.uiowa.edu/daccordo/chapter/si-impersonale/"
+   ],
+   [
+    "Treccani, Enciclopedia dell'Italiano, «impersonali, verbi»",
+    "https://www.treccani.it/enciclopedia/verbi-impersonali_(Enciclopedia-dell'Italiano)/"
+   ],
+   [
+    "Univ. of Wisconsin, «Italian for Reading & Translation», cap. 16, il «si» impersonale e passivo",
+    "https://wisc.pb.unizin.org/italianreadingtranslation/?p=201"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "*Si* + verbo alla 3ª persona singolare esprime un soggetto generico (la gente, uno, noi): «In Italia si cena alle otto», «Qui non si fuma», «Si deve studiare per laurearsi». Funziona con verbi intransitivi o con verbi transitivi *senza* oggetto espresso. A volte sostituisce «noi»: «Che si fa stasera? Si esce?». (Iowa)"
+   ],
+   [
+    "Aggettivi e participi",
+    "Il verbo resta singolare, ma aggettivi e nomi che lo seguono vanno al *plurale*: «Quando si è stanchi, ci si sente nervosi». Il femminile plurale si usa solo se il gruppo è tutto femminile. Se la persona generica non è specifica può restare singolare: «quando si è un genio degli scacchi». (Iowa, Treccani)"
+   ],
+   [
+    "Tempi composti",
+    "Sempre con *essere*. Se il verbo di solito vuole «essere», il participio è plurale: «Si è andati tutti al cinema». Se di solito vuole «avere», il participio è maschile singolare: «Si è mangiato bene a casa sua», «si è discusso fino a sera». (Iowa, Treccani)"
+   ],
+   [
+    "Verbi riflessivi: «ci si»",
+    "Con i riflessivi la sequenza «si si» non esiste: si dice *ci si*. «Ci si diverte sempre a casa sua», «Quando il treno ritarda ci si innervosisce», «ieri ci si è pentiti di aver parlato». Con un oggetto diretto il «si» è passivante: il verbo concorda con l'oggetto (vedi ieri), e la distinzione dal «si» impersonale non è sempre netta («si attraversa la strada»). (Iowa, Treccani)"
+   ]
+  ],
+  "forms": {
+   "cap": "Si impersonale: il verbo è singolare, aggettivo e participio no",
+   "head": [
+    "Tipo",
+    "Presente",
+    "Passato prossimo"
+   ],
+   "rows": [
+    [
+     "verbo con «essere» (andare)",
+     "Si va tutti insieme",
+     "Si è andati tutti insieme"
+    ],
+    [
+     "verbo con «avere» (mangiare)",
+     "Si mangia bene",
+     "Si è mangiato bene"
+    ],
+    [
+     "essere + aggettivo",
+     "Si è stanchi",
+     "Si è stati stanchi"
+    ],
+    [
+     "riflessivo (divertirsi)",
+     "Ci si diverte",
+     "Ci si è divertiti"
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Quando si è stanco, si dorme.",
+    "Quando si è stanchi, si dorme.",
+    "Dopo «si è» l'aggettivo va al plurale."
+   ],
+   [
+    "Si è andato tutti al mare.",
+    "Si è andati tutti al mare.",
+    "Con «essere» il participio è plurale."
+   ],
+   [
+    "Si si diverte molto.",
+    "Ci si diverte molto.",
+    "Con i riflessivi: «ci si», mai «si si»."
+   ],
+   [
+    "Si è mangiati bene.",
+    "Si è mangiato bene.",
+    "Con un verbo con «avere» il participio resta maschile singolare."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "cosa si fa insieme",
+    "ex": [
+     [
+      "Quando [[si è stanchi|si-impers]], [[ci si|si-impers]] butta sul divano e non ci si alza più.",
+      "When you're tired, you flop on the sofa and don't get up."
+     ],
+     [
+      "Nel weekend [[ci si alza|si-impers]] tardi: ammettilo!",
+      "On weekends we get up late: admit it!"
+     ]
+    ]
+   },
+   {
+    "h": "Alle feste",
+    "gloss": "ci si + riflessivo",
+    "ex": [
+     [
+      "Ai concerti [[ci si diverte|si-impers]] di più se [[si è|si-impers]] in compagnia.",
+      "At concerts you have more fun when you're with others."
+     ],
+     [
+      "Con sconosciuti [[ci si sente|si-impers]] subito un po' timidi.",
+      "With strangers you feel a bit shy right away."
+     ]
+    ]
+   },
+   {
+    "h": "Passato",
+    "gloss": "essere + participio plurale",
+    "ex": [
+     [
+      "Ieri sera [[si è usciti|si-impers]] tardi e [[si è mangiato|si-impers]] benissimo.",
+      "Last night we went out late and ate really well."
+     ],
+     [
+      "A capodanno [[ci si è abbracciati|si-impers]] tutti.",
+      "On New Year's Eve everybody hugged."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "Quando ___ (essere, impersonale) stanchi, si fa meno attenzione.",
+    "ans": [
+     "si è"
+    ],
+    "why": "Si impersonale + essere: «si è», e poi l'aggettivo al plurale."
+   },
+   {
+    "type": "coniuga",
+    "q": "Alle feste ___ (divertirsi) sempre quando la musica è giusta.",
+    "ans": [
+     "ci si diverte"
+    ],
+    "why": "Riflessivo + si impersonale: «ci si diverte»."
+   },
+   {
+    "type": "coniuga",
+    "label": "Passato prossimo",
+    "q": "Ieri a cena (mangiare, impersonale) ___ benissimo.",
+    "ans": [
+     "si è mangiato"
+    ],
+    "why": "Mangiare vuole «avere»: participio maschile singolare."
+   },
+   {
+    "type": "coniuga",
+    "label": "Passato prossimo",
+    "q": "Sabato (andare, impersonale) ___ tutti a ballare.",
+    "ans": [
+     "si è andati"
+    ],
+    "why": "Andare vuole «essere»: participio plurale."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con il «si» impersonale: In Italia di solito noi cenamo molto tardi.",
+    "ans": [
+     "In Italia di solito si cena molto tardi.",
+     "In Italia di solito si cena molto tardi",
+     "Di solito in Italia si cena molto tardi.",
+     "Di solito in Italia si cena molto tardi"
+    ],
+    "why": "Noi + cenare → si cena (3ª sing.)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Riscrivi con il «si» impersonale: Quando siamo in ritardo, ci arrabbiamo subito.",
+    "ans": [
+     "Quando si è in ritardo, ci si arrabbia subito.",
+     "Quando si è in ritardo ci si arrabbia subito.",
+     "Quando si è in ritardo, ci si arrabbia subito",
+     "Quando si è in ritardo ci si arrabbia subito"
+    ],
+    "why": "Essere → si è; riflessivo → ci si arrabbia."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "Quando si è stanchi, ci si riposa volentieri.",
+     "Quando si è stanco, si si riposa volentieri.",
+     "Quando si è stanchi, si si riposa volentieri."
+    ],
+    "correct": 0,
+    "why": "Aggettivo plurale dopo «si è» e «ci si» davanti ai riflessivi."
+   },
+   {
+    "type": "scegli",
+    "q": "In quale frase il «si» è passivante e non impersonale?",
+    "opts": [
+     "Si dorme bene in montagna.",
+     "Si vendono cappotti vintage.",
+     "Ci si alza tardi la domenica."
+    ],
+    "correct": 1,
+    "why": "C'è un oggetto (cappotti) con cui il verbo concorda."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su cosa si fa a capodanno con il «si» impersonale (es. «A capodanno ci si…», «Quando si è con gli amici…»)."
+   }
+  ],
+  "week": [
+   [
+    "si-pass",
+    "Ieri, martedì",
+    "«Si vendono biciclette»",
+    "Il si passivante."
+   ],
+   [
+    "passivo-andare",
+    "Lunedì",
+    "«Il lavoro va fatto»",
+    "Il passivo con andare."
+   ],
+   [
+    "passivo",
+    "Domenica",
+    "«La data è stata scelta dalla Chiesa»",
+    "Il passivo con essere e venire."
+   ]
+  ],
+  "next": [
+   "I pronomi combinati",
+   "«Me lo dici», «glielo porto»: due pronomi insieme."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Come finiamo l'anno, secondo te?",
+    "why": "Dalla grammatica di oggi.",
+    "phrases": [
+     [
+      "A capodanno [[ci si alza|si-impers]] tardi, [[si è stanchi|si-impers]] e [[si mangiano|si-pass]] le lenticchie.",
+      "On New Year's Day you get up late, you're tired and you eat lentils."
+     ],
+     [
+      "Quando [[si è|si-impers]] a casa nostra, [[ci si diverte|si-impers]] anche in pigiama.",
+      "At our place you have fun even in pyjamas."
+     ],
+     [
+      "Penso che [[sia meglio|cong-pres]] restare a casa.",
+      "I think it's better to stay home."
+     ]
+    ],
+    "followups": [
+     "Dove si va a ballare?",
+     "Che cosa si porta alla festa?",
+     "Chi si sveglia per primo?"
+    ]
+   },
+   {
+    "q": "Tu ricicleresti un regalo?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "Se la candela [[fosse|ipot-2]] brutta, la [[regalerei|ipot-2]] a tua zia.",
+      "If the candle were ugly, I'd give it to your aunt."
+     ],
+     [
+      "Non [[si è sempre|si-impers]] sinceri con i regali, no?",
+      "You're not always honest about gifts, right?"
+     ],
+     [
+      "Cerco qualcuno a cui [[piaccia|cong-rel]] davvero.",
+      "I'm looking for someone who really likes it."
+     ]
+    ],
+    "followups": [
+     "Quale regalo hai già riciclato?",
+     "Ti offenderesti?",
+     "Lo diresti alla persona?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Quando [[si è|si-impers]] con Kevin, [[ci si alza|si-impers]] solo per aprire la porta al fattorino.",
+    "With Kevin you only get up to open the door to the delivery guy."
+   ],
+   [
+    "In casa nostra [[si fanno|si-pass]] grandi progetti, ma [[si è|si-impers]] sempre troppo stanchi per cominciarli.",
+    "In our house we make big plans but are always too tired to start them."
+   ],
+   [
+    "La domenica [[ci si sveglia|si-impers]] a mezzogiorno e [[ci si lamenta|si-impers]] che è già tardi.",
+    "On Sundays you wake at noon and complain it's already late."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "A capodanno ci si alza tardi.",
+   "Quando si è stanchi, ci si butta sul divano.",
+   "Ieri sera si è usciti tardi e si è mangiato benissimo.",
+   "Ai concerti ci si diverte di più in compagnia.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Come si passa di solito l'ultimo dell'anno a casa tua?",
+    "[[si impersonale|si-impers]]: ci si alza, si mangia, si è stanchi"
+   ],
+   [
+    "Cosa si fa quando si è stanchi dopo il lavoro?",
+    "si è stanchi, ci si riposa"
+   ],
+   [
+    "Ti offenderesti se ti regalassero un oggetto riciclato?",
+    "se + congiuntivo imperfetto + condizionale"
+   ],
+   [
+    "Come si fa un disco con i campioni?",
+    "si taglia, si ripete"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Chiedi cosa si beve di solito a capodanno.",
+   [
+    "Buongiorno, un caffè, per favore.",
+    "Scusi, cosa si beve di solito a capodanno?",
+    "Buone feste!"
+   ]
+  ],
+  [
+   "In negozio",
+   "Chiedi se si può cambiare un regalo.",
+   [
+    "Scusi, si può cambiare questo maglione?",
+    "Serve lo scontrino?",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Per strada",
+   "Chiedi dove si mangia bene a Torino.",
+   [
+    "Scusi, dove si mangia bene qui vicino?",
+    "Ci si va a piedi?",
+    "Grazie!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi se si può abbassare il prezzo.",
+   [
+    "Buongiorno, il cappotto è ancora disponibile?",
+    "Si può fare un piccolo sconto?",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Marta e Giulia sono ___ in palestra stamattina.",
+    [
+     "andate",
+     "andati",
+     "andato"
+    ],
+    0,
+    "Soggetto femminile plurale: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Quest'estate vado ___ Lisbona e poi ___ Portogallo.",
+    [
+     "a … in",
+     "in … a",
+     "a … a"
+    ],
+    0,
+    "Città: «a»; nazioni: «in».",
+    "a-in-luoghi"
+   ],
+   [
+    "Penso che Kevin ___ ancora sotto le coperte.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «penso che»: congiuntivo presente.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se avessi tempo, ___ al mercatino di Porta Palazzo.",
+    [
+     "andrei",
+     "andrò",
+     "andavo"
+    ],
+    0,
+    "Se + congiuntivo imperfetto → condizionale.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Gift that is passed on",
+   "Regalo riciclato"
+  ],
+  [
+   "Survey / poll",
+   "Il sondaggio"
+  ],
+  [
+   "Flea market",
+   "Il mercatino"
+  ],
+  [
+   "Department store",
+   "Il grande magazzino"
+  ],
+  [
+   "Bankruptcy",
+   "Il fallimento"
+  ],
+  [
+   "When you're tired…",
+   "Quando si è stanchi…"
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: tre articoli di Il Post (27 e 29 dicembre, dal feed /cultura/feed/), riscritti con parole mie (non copiati), con link all'originale. Grammatica (si impersonale) verificata su: manuale University of Iowa (D'accordo!), Treccani Enciclopedia dell'Italiano «verbi impersonali» e manuale University of Wisconsin; nessun thread Reddit o pagina Crusca trovati sul tema, quindi le regole sono limitate a quanto confermato da questi testi (la pagina Treccani sul «ci si» con oggetto diretto non era raggiungibile: ho evitato quella regola). Le voci del drill sono regole standard non ricontrollate. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
