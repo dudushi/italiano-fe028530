@@ -1,0 +1,1205 @@
+{
+ "version": 2,
+ "date": "2026-12-31",
+ "dateLabel": "Giovedì 31 dicembre",
+ "greeting": {
+  "lede": "Buon ultimo dell'anno! Oggi uno stagno finto diventa una cascata su Google Maps, il pop ha la sua «classe media» e la serie di Harry Potter divide il mondo. In grammatica: «te lo dico», «glielo do», i pronomi combinati.",
+  "notes": [
+   [
+    "Come stai oggi? Come finisci l'anno?",
+    "diario"
+   ],
+   [
+    "Cosa ci diciamo a mezzanotte, io e Kevin?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «in» o «a», congiuntivo. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Cosa ci diciamo a mezzanotte?",
+   "desc": "Prompt e prese in giro con «te lo dico», «glielo dico».",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Come stai oggi? Cosa farai stasera?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Lo stagno che finge di essere una cascata",
+   "desc": "Recensioni false e umorismo britannico.",
+   "min": 6,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "night"
+  },
+  {
+   "id": "gr",
+   "title": "«Te lo dico io»: i pronomi combinati",
+   "desc": "Me lo, glielo, ce ne: due pronomi insieme.",
+   "min": 12,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a qualcuno cosa fa a capodanno e se ha un consiglio.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "La classe media del pop",
+   "desc": "Tinashe, Carly Rae Jepsen e i fandom.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "music"
+  },
+  {
+   "id": "jr",
+   "title": "Com'è stato il tuo 2026?",
+   "desc": "Scrivi 3–5 frasi e premi «Copia per Claude».",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Ripasso frasi",
+   "desc": "Espressioni da dire tu, non solo da riconoscere.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Frasi"
+  },
+  {
+   "id": "n3",
+   "title": "Harry Potter e il boicottaggio",
+   "desc": "Quando un autore divide il pubblico.",
+   "min": 7,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Lo stagno di Manchester che i turisti scambiano per una cascata",
+   "img": "night",
+   "meta": "Da Il Post, riscritto, 4 minuti",
+   "min": 6,
+   "desc": "Uno scherzo collettivo ha trasformato una pozza d'acqua in un'attrazione su Google Maps.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/30/levenshulme-cascate-scherzo-recensioni-google/",
+   "why": "Internet culture pura: recensioni false, foto truccate e umorismo britannico. Nel testo trovi un passato prossimo con «essere» e un congiuntivo dopo «come se».",
+   "paragraphs": [
+    "A Levenshulme, un quartiere residenziale di Manchester, c'è uno stagno che da anni {inganna|0} i turisti: su Google Maps viene presentato come una cascata spettacolare, addirittura paragonabile a quella del Niagara.",
+    "Decine di persone hanno lasciato recensioni entusiaste, parlando di acqua cristallina e di una {gemma|1} nascosta capace di far tacere chi accusa Manchester di avere poca natura. Qualcuno consigliava di passarci l'intera giornata. Quando l'articolo è uscito le recensioni erano circa sessanta, quasi tutte da cinque stelle, e molte erano accompagnate da foto false.",
+    "Chi ci è andato davvero, però, ha trovato una pozza con un dislivello di pochi decimetri. Secondo il Guardian, tra i delusi c'erano visitatori dai Paesi Bassi, dalla Spagna, dal Pakistan e dalla Cambogia. Una turista furiosa ha scritto di aver perso un giorno intero con i figli, convinta che le immagini fossero {truccate|2}. Dopo la pioggia il ruscello si gonfia un po', e con l'inquadratura giusta una foto può fare quasi effetto.",
+    "Gli abitanti ci hanno preso gusto: hanno aperto un account Instagram, la «Levenshulme Waterfall Society», e messo dei cartelli che indicano lo stagno. La deputata locale Hannah Spencer ha parlato di «umorismo britannico al suo meglio». Ora le recensioni false sono state {rimosse|3} e le foto mostrano lo stagno com'è davvero."
+   ],
+   "words": [
+    [
+     "ingannare",
+     "to deceive",
+     "Il finto video inganna i turisti."
+    ],
+    [
+     "la gemma",
+     "gem",
+     "Una gemma nascosta in periferia."
+    ],
+    [
+     "truccato",
+     "faked, doctored",
+     "Le foto erano truccate."
+    ],
+    [
+     "rimosso",
+     "removed",
+     "Le recensioni false sono state rimosse."
+    ]
+   ],
+   "gloss": {
+    "quartiere": [
+     "district"
+    ],
+    "residenziale": [
+     "residential"
+    ],
+    "stagno": [
+     "pond"
+    ],
+    "presentato": [
+     "presented"
+    ],
+    "spettacolare": [
+     "spectacular"
+    ],
+    "addirittura": [
+     "even"
+    ],
+    "paragonabile": [
+     "comparable"
+    ],
+    "decine": [
+     "dozens"
+    ],
+    "recensioni": [
+     "reviews"
+    ],
+    "entusiaste": [
+     "enthusiastic"
+    ],
+    "cristallina": [
+     "crystal-clear"
+    ],
+    "nascosta": [
+     "hidden"
+    ],
+    "capace": [
+     "able"
+    ],
+    "accusa": [
+     "accuses"
+    ],
+    "intera": [
+     "whole"
+    ],
+    "stelle": [
+     "stars"
+    ],
+    "accompagnate": [
+     "accompanied"
+    ],
+    "pozza": [
+     "puddle, pool"
+    ],
+    "dislivello": [
+     "drop in height"
+    ],
+    "decimetri": [
+     "decimetres"
+    ],
+    "delusi": [
+     "disappointed"
+    ],
+    "furiosa": [
+     "furious"
+    ],
+    "convinta": [
+     "convinced"
+    ],
+    "immagini": [
+     "images"
+    ],
+    "ruscello": [
+     "stream"
+    ],
+    "si gonfia": [
+     "swells"
+    ],
+    "inquadratura": [
+     "framing"
+    ],
+    "abitanti": [
+     "residents"
+    ],
+    "hanno preso gusto": [
+     "got a taste for it"
+    ],
+    "cartelli": [
+     "signs"
+    ],
+    "deputata": [
+     "MP"
+    ],
+    "umorismo": [
+     "humour"
+    ],
+    "scherzo": [
+     "prank"
+    ]
+   },
+   "quiz": [
+    [
+     "Che cosa c'è davvero a Levenshulme?",
+     [
+      "Una pozza d'acqua con un dislivello minimo",
+      "Una cascata alta come il Niagara",
+      "Un lago artificiale"
+     ],
+     0,
+     "Il testo parla di pochi decimetri di dislivello."
+    ],
+    [
+     "Chi ha messo i cartelli verso lo stagno?",
+     [
+      "Gli abitanti del quartiere",
+      "Il comune di Manchester",
+      "Google"
+     ],
+     0,
+     "Gli abitanti hanno anche aperto un account Instagram."
+    ],
+    [
+     "«Convinta che le immagini fossero truccate»: perché «fossero»?",
+     [
+      "Congiuntivo imperfetto dopo «convinta che», con un'opinione al passato",
+      "Condizionale",
+      "Passato remoto"
+     ],
+     0,
+     "Dopo verbi/aggettivi di opinione si usa il congiuntivo; qui il tempo è l'imperfetto."
+    ]
+   ],
+   "tellKevin": "Kevin, a Manchester c'è uno stagno con 60 recensioni da cinque stelle. Se facciamo una recensione falsa del nostro divano, la gente ci viene a trovare?"
+  },
+  {
+   "title": "Anche il pop ha la sua «classe media» (e quest'anno ha vinto)",
+   "img": "music",
+   "meta": "Da Il Post, riscritto, 5 minuti",
+   "min": 7,
+   "desc": "Carly Rae Jepsen, Tinashe, Zara Larsson e Slayyyter: gli artisti «di mezzo» che nel 2026 hanno fatto il salto.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/30/classe-media-pop/",
+   "why": "Musica, fandom e internet: capire perché alcuni artisti esplodono dopo anni. Nel testo trovi il passato prossimo con «essere» e un periodo con «dopo che».",
+   "paragraphs": [
+    "Il pop non è fatto solo di superstar come Beyoncé o Harry Styles. Nel 2023 il critico Shaad D'Souza ha chiamato «classe media del pop» quei cantanti che hanno un pubblico fedele ma non riempiono gli stadi: Carly Rae Jepsen, Zara Larsson, Slayyyter, Sky Ferreira. Sono {famosi|0} sui social, a volte hanno avuto un successo in classifica o su TikTok, ma non sono mai arrivati al centro del mercato, o non ci sono rimasti.",
+    "Nel 2026 la critica Cat Zhang ha notato che molti di loro hanno finalmente fatto il salto. La canzone «Run Away With Me» di Carly Rae Jepsen, del 2015, è finita nella colonna sonora di GTA VI: dopo l'uscita del gioco i suoi ascolti quotidiani negli Stati Uniti sono aumentati di oltre dieci volte. Tinashe, 33 anni, ha pubblicato a settembre l'album «Popstar»: i fan hanno lanciato lo slogan «uplift Tinashe», a ottobre Charli XCX l'ha fatta salire sul palco all'Austin City Limits, e il disco è entrato nella top ten degli album più ascoltati negli Stati Uniti, con le prime candidature ai Grammy. Slayyyter, con «Wor$t Girl in America», ha convinto la critica; aveva confessato di aver pensato a «un ultimo album» prima di tornare a studiare.",
+    "Perché proprio adesso? Secondo Zhang, il pubblico è stufo dell'élite miliardaria della musica: il matrimonio di Taylor Swift a Manhattan, che ha bloccato mezzo centro, e la scatola di legno venduta da Beyoncé a quasi mille dollari per i vent'anni di «B'Day» sono sembrati {distanti|1} dalla vita normale. Chi ha lottato per anni lontano dai riflettori, invece, viene {ammirato|2} per la sua ostinazione.",
+    "Molto dipende dai fandom online, soprattutto su X: fan in gran parte queer che seguono ogni uscita e spingono i loro artisti nelle tendenze come se fossero star mondiali. Esiste anche un termine meno affettuoso, «Khia Asylum», un manicomio immaginario per i cantanti ancora noti ma ormai irrilevanti. Charli XCX ne è uscita con «Brat», ma ha ricordato che si può sempre {rientrare|3}."
+   ],
+   "words": [
+    [
+     "famoso",
+     "famous",
+     "Sono famosi sui social."
+    ],
+    [
+     "distante",
+     "distant, out of touch",
+     "Il matrimonio sembrava distante dalla vita normale."
+    ],
+    [
+     "ammirare",
+     "to admire",
+     "Si ammira la loro ostinazione."
+    ],
+    [
+     "rientrare",
+     "to go back in",
+     "Si può sempre rientrare nel manicomio."
+    ]
+   ],
+   "gloss": {
+    "superstar": [
+     "superstar"
+    ],
+    "critico": [
+     "critic"
+    ],
+    "fedele": [
+     "loyal"
+    ],
+    "stadi": [
+     "stadiums"
+    ],
+    "classifica": [
+     "chart"
+    ],
+    "mercato": [
+     "market"
+    ],
+    "salto": [
+     "leap"
+    ],
+    "colonna sonora": [
+     "soundtrack"
+    ],
+    "ascolti": [
+     "streams, listens"
+    ],
+    "quotidiani": [
+     "daily"
+    ],
+    "oltre": [
+     "more than"
+    ],
+    "slogan": [
+     "slogan"
+    ],
+    "palco": [
+     "stage"
+    ],
+    "candidature": [
+     "nominations"
+    ],
+    "convinto": [
+     "convinced"
+    ],
+    "confessato": [
+     "admitted"
+    ],
+    "stufo": [
+     "fed up"
+    ],
+    "miliardaria": [
+     "billionaire"
+    ],
+    "bloccato": [
+     "blocked"
+    ],
+    "scatola": [
+     "box"
+    ],
+    "lottato": [
+     "fought"
+    ],
+    "riflettori": [
+     "spotlight"
+    ],
+    "ostinazione": [
+     "stubbornness"
+    ],
+    "fandom": [
+     "fandom"
+    ],
+    "seguono": [
+     "follow"
+    ],
+    "uscita": [
+     "release"
+    ],
+    "tendenze": [
+     "trends"
+    ],
+    "affettuoso": [
+     "affectionate"
+    ],
+    "manicomio": [
+     "asylum"
+    ],
+    "immaginario": [
+     "imaginary"
+    ],
+    "irrilevanti": [
+     "irrelevant"
+    ],
+    "candidate": [
+     "nominated"
+    ]
+   },
+   "quiz": [
+    [
+     "Chi ha inventato l'espressione «classe media del pop»?",
+     [
+      "Il critico Shaad D'Souza",
+      "La critica Cat Zhang",
+      "Charli XCX"
+     ],
+     0,
+     "D'Souza nel 2023; Zhang ha notato il cambiamento nel 2026."
+    ],
+    [
+     "Che cosa ha spinto «Run Away With Me» nelle classifiche?",
+     [
+      "Il videogioco GTA VI",
+      "Un matrimonio a Manhattan",
+      "Un talent show"
+     ],
+     0,
+     "È nella colonna sonora del gioco."
+    ],
+    [
+     "«Dopo che il gioco è uscito, i suoi ascolti sono aumentati»: che tempo si usa dopo «dopo che» con fatti reali?",
+     [
+      "L'indicativo",
+      "Il congiuntivo",
+      "Il condizionale"
+     ],
+     0,
+     "Con «dopo che» e fatti reali si usa l'indicativo (nel testo: «dopo l'uscita del gioco»)."
+    ]
+   ],
+   "tellKevin": "Kevin, nel pop c'è una classe media e io sono nella classe media del divano: tutti mi vogliono bene, ma nessuno riempie lo stadio per me."
+  },
+  {
+   "title": "La serie di Harry Potter va benissimo, nonostante il boicottaggio",
+   "img": "cinema",
+   "meta": "Da Il Post, riscritto, 5 minuti",
+   "min": 7,
+   "desc": "46,8 milioni di spettatori in tre giorni: perché il boicottaggio contro J. K. Rowling sembra non funzionare.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/29/successo-serie-harry-potter/",
+   "why": "Cinema, serie e un dibattito che divide: come si discute di un autore controverso. Nel testo trovi un congiuntivo dopo «sebbene» e il «si» impersonale.",
+   "paragraphs": [
+    "La nuova serie tratta da Harry Potter, uscita a Natale su HBO Max, sta ottenendo risultati enormi. Secondo HBO, il primo episodio è stato visto da circa 46,8 milioni di persone in tutto il mondo nei primi tre giorni, il secondo da 43,1 milioni. Nel Regno Unito il giorno di Natale gli spettatori sono stati 2,7 milioni, il miglior risultato per HBO dalla fine di «Game of Thrones» nel 2019, e la piattaforma dice di non aver mai avuto tanti nuovi abbonati in un solo giorno.",
+    "Eppure molte associazioni e attivisti chiedono di {boicottare|0} la serie per via di J. K. Rowling, che da anni sostiene l'esclusione delle donne trans dagli spazi femministi e nel 2025 ha creato un fondo per pagare avvocati che contestano le leggi sull'accesso agli spazi riservati alle donne. Lei respinge l'accusa di transfobia e sostiene di difendere diritti e sicurezza delle donne cisgender. Guadagna dalla serie come produttrice esecutiva e con i diritti d'autore.",
+    "Il precedente non è incoraggiante: nel 2023 il videogioco «Hogwarts Legacy» fu boicottato da molti, ma vendette 12 milioni di copie in due settimane e più di 40 milioni a fine 2025. Una ex editrice di un sito di fan sostiene che oggi, con la ricchezza di Rowling, rifiutarsi di comprare qualcosa non basta più. Alcuni fan ignorano la serie in silenzio, altri hanno {disdetto|1} l'abbonamento, altri ancora la guardano di nascosto per non litigare con gli amici.",
+    "Per molti spettatori, poi, il boicottaggio nemmeno esiste: i libri hanno venduto oltre 600 milioni di copie in più di 80 lingue, e in tante parti del mondo la polemica è poco conosciuta. Gli esperti citati dall'articolo ricordano che Harry Potter è ormai più grande della sua autrice: lo si può amare senza essere fan di Rowling, perché è legato all'infanzia, alla famiglia e ai {ricordi|2} condivisi. Ma il dibattito, {sebbene|3} stanco, è tutt'altro che chiuso."
+   ],
+   "words": [
+    [
+     "boicottare",
+     "to boycott",
+     "Molti vogliono boicottare la serie."
+    ],
+    [
+     "disdire",
+     "to cancel (a subscription)",
+     "Ha disdetto l'abbonamento."
+    ],
+    [
+     "il ricordo",
+     "memory",
+     "I ricordi dell'infanzia."
+    ],
+    [
+     "sebbene",
+     "although (+ subj.)",
+     "Sebbene sia stanco, il dibattito continua."
+    ]
+   ],
+   "gloss": {
+    "tratta": [
+     "based"
+    ],
+    "ottenendo": [
+     "getting"
+    ],
+    "risultati": [
+     "results"
+    ],
+    "enormi": [
+     "huge"
+    ],
+    "spettatori": [
+     "viewers"
+    ],
+    "abbonati": [
+     "subscribers"
+    ],
+    "eppure": [
+     "and yet"
+    ],
+    "associazioni": [
+     "associations"
+    ],
+    "attivisti": [
+     "activists"
+    ],
+    "sostiene": [
+     "supports"
+    ],
+    "esclusione": [
+     "exclusion"
+    ],
+    "spazi": [
+     "spaces"
+    ],
+    "fondo": [
+     "fund"
+    ],
+    "avvocati": [
+     "lawyers"
+    ],
+    "contestano": [
+     "challenge"
+    ],
+    "riservati": [
+     "reserved"
+    ],
+    "respinge": [
+     "rejects"
+    ],
+    "accusa": [
+     "accusation"
+    ],
+    "transfobia": [
+     "transphobia"
+    ],
+    "produttrice esecutiva": [
+     "executive producer"
+    ],
+    "diritti d'autore": [
+     "royalties"
+    ],
+    "precedente": [
+     "precedent"
+    ],
+    "incoraggiante": [
+     "encouraging"
+    ],
+    "copie": [
+     "copies"
+    ],
+    "ricchezza": [
+     "wealth"
+    ],
+    "rifiutarsi": [
+     "to refuse"
+    ],
+    "ignorano": [
+     "ignore"
+    ],
+    "di nascosto": [
+     "secretly"
+    ],
+    "litigare": [
+     "to argue"
+    ],
+    "polemica": [
+     "controversy"
+    ],
+    "esperti": [
+     "experts"
+    ],
+    "infanzia": [
+     "childhood"
+    ],
+    "condivisi": [
+     "shared"
+    ],
+    "dibattito": [
+     "debate"
+    ],
+    "tutt'altro che": [
+     "far from"
+    ]
+   },
+   "quiz": [
+    [
+     "Quanti spettatori ha avuto il primo episodio nei primi tre giorni?",
+     [
+      "Circa 46,8 milioni",
+      "Circa 2,7 milioni",
+      "Circa 12 milioni"
+     ],
+     0,
+     "2,7 milioni è il dato britannico del giorno di Natale."
+    ],
+    [
+     "Perché «Hogwarts Legacy» è citato?",
+     [
+      "Perché un boicottaggio non ne ha fermato le vendite",
+      "Perché è stato un flop",
+      "Perché è uscito nel 2025"
+     ],
+     0,
+     "12 milioni di copie in due settimane."
+    ],
+    [
+     "«Sebbene stanco, il dibattito…»: nella forma completa «sebbene sia stanco», il verbo è…",
+     [
+      "Congiuntivo presente",
+      "Indicativo presente",
+      "Condizionale"
+     ],
+     0,
+     "«Sebbene» regge il congiuntivo."
+    ]
+   ],
+   "tellKevin": "Kevin, 46 milioni di persone hanno guardato la serie. Noi finiamo comunque a guardarla in pigiama, boicottaggio o no."
+  }
+ ],
+ "grammar": {
+  "id": "pronomi-combinati",
+  "b2": "combinati",
+  "title": "«Me lo dici?» «Glielo porto»: i pronomi combinati",
+  "meta": "Grammatica, 12 minuti",
+  "why": "Due pronomi in una volta sola: «Mi presti il cappotto?» → «Te lo presto». Nei dialoghi veloci con Kevin, o con sconosciuti, ti fanno parlare come una madrelingua: «Dimmelo!», «Glielo dico io».",
+  "sources": [
+   [
+    "University of Iowa, «D'accordo!» (Pressbooks), «Pronomi oggetto combinati»",
+    "https://pressbooks.uiowa.edu/daccordo/chapter/pronomi-oggetto-combinati/"
+   ],
+   [
+    "University of Iowa, «Piacere» (Pressbooks), «Imperativo e pronomi»",
+    "https://pressbooks.uiowa.edu/piacere/chapter/imperativo-e-pronomi"
+   ],
+   [
+    "Libreriamo, «Italiano: “glielo” o “glie lo”, qual è la forma corretta?»",
+    "https://libreriamo.it/lingua-italiana/italiano-glielo-o-glie-lo-corretta/"
+   ]
+  ],
+  "theory": [
+   [
+    "La regola",
+    "Quando in una frase ci sono un complemento di termine (a chi?) e un oggetto diretto (che cosa?), i due pronomi si uniscono: prima il pronome indiretto, poi *lo, la, li, le* o *ne*. «Dai un regalo a Carlo?» → «Sì, *glielo* do.» (Iowa)"
+   ],
+   [
+    "Come cambiano",
+    "*mi, ti, ci, vi, si* diventano *me, te, ce, ve, se* davanti a lo/la/li/le/ne: *me lo, te la, ce li, ve ne, se le*. *Gli* e *le* (a lui / a lei) diventano *glie-* e si fondono in una sola parola: *glielo, gliela, glieli, gliele, gliene*. Si scrive sempre unito («glie lo» è un errore) e vale anche per «a lei». (Iowa, Libreriamo)"
+   ],
+   [
+    "Dove si mettono",
+    "Come i pronomi semplici: prima del verbo («non glielo voglio dire») oppure attaccati all'infinito, che perde la «-e»: «non voglio dir*glielo*». All'imperativo affermativo si attaccano al verbo: *dimmelo, dammelo, digliela*; con di', da', fa', sta', va' la consonante raddoppia, tranne con *gli* (*daglielo*, *digliela*). All'imperativo negativo la posizione è libera: «non me lo dire» / «non dirmelo». (Iowa)"
+   ],
+   [
+    "Passato prossimo e elisione",
+    "Con lo, la, li, le (e con *ne* di quantità) davanti al verbo il participio concorda: «Hai comprato la torta a Carlo?» → «Sì, gliel'ho comprata.»; «Quante pizze ci hai portato?» → «*Ve ne* ho portate tre.» Lo e la si elidono davanti a «ho, hai, ha…»: *gliel'ho, te l'ho detto*. Esistono anche espressioni fisse con ce/se + la: *farcela, cavarsela, prendersela, godersela*. (Iowa)"
+   ]
+  ],
+  "forms": {
+   "cap": "I pronomi combinati: indiretto + diretto",
+   "head": [
+    "",
+    "+ lo",
+    "+ la",
+    "+ li",
+    "+ le",
+    "+ ne"
+   ],
+   "rows": [
+    [
+     "mi",
+     "me lo",
+     "me la",
+     "me li",
+     "me le",
+     "me ne"
+    ],
+    [
+     "ti",
+     "te lo",
+     "te la",
+     "te li",
+     "te le",
+     "te ne"
+    ],
+    [
+     "gli / le",
+     "glielo",
+     "gliela",
+     "glieli",
+     "gliele",
+     "gliene"
+    ],
+    [
+     "ci",
+     "ce lo",
+     "ce la",
+     "ce li",
+     "ce le",
+     "ce ne"
+    ],
+    [
+     "vi",
+     "ve lo",
+     "ve la",
+     "ve li",
+     "ve le",
+     "ve ne"
+    ],
+    [
+     "si",
+     "se lo",
+     "se la",
+     "se li",
+     "se le",
+     "se ne"
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Gli lo dico domani.",
+    "Glielo dico domani.",
+    "Gli/le + lo diventa «glielo», in una parola."
+   ],
+   [
+    "Glie lo dico.",
+    "Glielo dico.",
+    "Mai separato: «glielo» è una parola sola."
+   ],
+   [
+    "Mi lo compri?",
+    "Me lo compri?",
+    "Mi → me davanti a lo/la/li/le/ne."
+   ],
+   [
+    "Ho comprato la torta e gliel'ho portato.",
+    "…e gliel'ho portata.",
+    "Il participio concorda con «la» (la torta)."
+   ],
+   [
+    "Daglilo!",
+    "Daglielo!",
+    "Con «gli» la consonante non raddoppia e il pronome resta «glielo»."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "mi, ti → me, te",
+    "ex": [
+     [
+      "– Mi porti il caffè a letto? – [[Te lo porto|combinati]], ma poi ti alzi.",
+      "– Will you bring me coffee in bed? – I'll bring it to you, but then you get up."
+     ],
+     [
+      "Il mio cappotto vintage? [[Te l'ho mostrato|combinati]] dieci volte!",
+      "My vintage coat? I've shown it to you ten times!"
+     ]
+    ]
+   },
+   {
+    "h": "Al lavoro",
+    "gloss": "gli / le → glie-",
+    "ex": [
+     [
+      "Il report? [[Glielo mando|combinati]] domani mattina.",
+      "The report? I'll send it to him/her tomorrow morning."
+     ],
+     [
+      "Quando il capo chiede i dati, [[glieli ho già dati|combinati]]: sono loro che non leggono.",
+      "When the boss asks for the data, I've already given them: they just don't read."
+     ]
+    ]
+   },
+   {
+    "h": "Imperativo e infinito",
+    "gloss": "pronomi attaccati",
+    "ex": [
+     [
+      "[[Dimmelo|combinati]] subito, non tenermelo nascosto!",
+      "Tell me right away, don't keep it from me!"
+     ],
+     [
+      "Non voglio [[dirglielo|combinati]]: [[non glielo voglio dire|combinati]].",
+      "I don't want to tell him: same thing in either order."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "– Mi presti la giacca? – Sì, ___ (prestare) volentieri.",
+    "ans": [
+     "te la presto",
+     "te la presto."
+    ],
+    "why": "Ti + la → te la; poi il verbo."
+   },
+   {
+    "type": "coniuga",
+    "q": "– Hai detto a Kevin del regalo? – Sì, ___ (dire) ieri sera.",
+    "ans": [
+     "glielo ho detto",
+     "gliel'ho detto",
+     "glielho detto",
+     "gliel' ho detto"
+    ],
+    "why": "A Kevin = gli; il regalo = lo → glielo; davanti a «ho» si elide."
+   },
+   {
+    "type": "coniuga",
+    "q": "– Hai comprato le patatine ai tuoi? – Sì, ___ (comprare) due sacchetti.",
+    "ans": [
+     "gliene ho comprati",
+     "gliene ho comprato"
+    ],
+    "why": "Gli + ne → gliene; il participio concorda con la quantità (due sacchetti → comprati; «comprato» è accettato nell'uso)."
+   },
+   {
+    "type": "coniuga",
+    "label": "Imperativo",
+    "q": "Il mio numero? ___ (dare, tu) a lei, per favore. (a lei + lo)",
+    "ans": [
+     "daglielo",
+     "daglielo."
+    ],
+    "why": "Da' + gli + lo → daglielo (con gli non si raddoppia)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Sostituisci i complementi con pronomi combinati: Ho mandato il messaggio a Marta.",
+    "ans": [
+     "Gliel'ho mandato.",
+     "Gliel'ho mandato",
+     "Glielo ho mandato.",
+     "Glielo ho mandato"
+    ],
+    "why": "a Marta = gli/le; il messaggio = lo → glielo (+ ho → gliel'ho)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Sostituisci i complementi con pronomi combinati: Kevin mi ha cucinato la pasta.",
+    "ans": [
+     "Me l'ha cucinata.",
+     "Me l'ha cucinata",
+     "Me la ha cucinata.",
+     "Me la ha cucinata"
+    ],
+    "why": "mi + la → me la; con «ha» elisione e participio femminile: me l'ha cucinata."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è corretta?",
+    "opts": [
+     "Non voglio dirglielo.",
+     "Non voglio dirgli lo.",
+     "Non voglio dir glielo."
+    ],
+    "correct": 0,
+    "why": "All'infinito il pronome si attacca e cade la «-e»: dirglielo."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi su un regalo o su un segreto, usando due pronomi combinati (es. «Te lo…», «Glielo…», «Me ne…»)."
+   }
+  ],
+  "week": [
+   [
+    "si-impers",
+    "Ieri, mercoledì",
+    "«Ci si alza tardi»",
+    "Il si impersonale."
+   ],
+   [
+    "si-pass",
+    "Martedì",
+    "«Si vendono biciclette»",
+    "Il si passivante."
+   ],
+   [
+    "passivo-andare",
+    "Lunedì",
+    "«Il lavoro va fatto»",
+    "Il passivo con andare."
+   ]
+  ],
+  "next": [
+   "«Ce n'è, ne ho presi due»",
+   "Le particelle «ci» e «ne»: quando sostituiscono un luogo, una quantità, un argomento."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Cosa ci diciamo a mezzanotte?",
+    "why": "Dalla grammatica di oggi.",
+    "phrases": [
+     [
+      "[[Te lo dico|combinati]] a mezzanotte: quest'anno voglio alzarmi prima di te.",
+      "I'll tell you at midnight: this year I want to get up before you."
+     ],
+     [
+      "Il brindisi? [[Me lo fai|combinati]] tu, io l'ho già fatto l'anno scorso.",
+      "The toast? You do it for me; I already did it last year."
+     ],
+     [
+      "Penso che [[sia meglio|cong-pres]] restare a casa.",
+      "I think it's better to stay home."
+     ]
+    ],
+    "followups": [
+     "Che promessa mi fai per il 2027?",
+     "Chi dei due la mantiene?",
+     "Dove ci si bacia a mezzanotte?"
+    ]
+   },
+   {
+    "q": "Faresti una recensione falsa per scherzo?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "Se [[fossi|ipot-2]] il capo, [[gliela scriverei|combinati]] io, la recensione.",
+      "If I were the boss, I'd write it for him myself."
+     ],
+     [
+      "La foto? [[Gliel'ho truccata|combinati]] un po', ma niente di grave.",
+      "The photo? I doctored it a bit for him, nothing serious."
+     ],
+     [
+      "Non credo che [[sia|cong-pres]] una cascata vera.",
+      "I don't think it's a real waterfall."
+     ]
+    ],
+    "followups": [
+     "Chi ci casca di più?",
+     "Lo racconteresti ai tuoi?",
+     "Quale luogo falso vorresti inventare?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "– Mi porti il caffè? – [[Te lo porto|combinati]] se ti alzi tu per primo.",
+    "– Will you bring me coffee? – I'll bring it if you get up first."
+   ],
+   [
+    "I tuoi calzini? [[Te li ho già raccolti|combinati]] tre volte: ora [[raccoglili|combinati]] da solo!",
+    "Your socks? I've picked them up for you three times: now pick them up yourself!"
+   ],
+   [
+    "Il segreto del divano? [[Non te lo dico|combinati]]: Kevin lo conosce meglio di me.",
+    "The sofa secret? I won't tell you: Kevin knows it better than I do."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Te lo dico a mezzanotte.",
+   "– Me lo dici? – Glielo dico io.",
+   "Dimmelo subito, non tenermelo nascosto!",
+   "Gliel'ho già mandato ieri sera.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Cosa hai promesso a qualcuno quest'anno e cosa gli hai detto?",
+    "[[combinati]]: glielo ho promesso, gliel'ho detto"
+   ],
+   [
+    "Cosa regaleresti a Kevin e come glielo daresti?",
+    "glielo darei, gliela porterei"
+   ],
+   [
+    "Hai mai creduto a una recensione falsa online?",
+    "passato prossimo + imperfetto"
+   ],
+   [
+    "Quale artista «di mezzo» merita più successo, secondo te?",
+    "penso che + congiuntivo"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Chiedi cosa si fa a capodanno e se ti consigliano un posto.",
+   [
+    "Buongiorno, un caffè, per favore.",
+    "Scusi, mi consiglia un posto per stasera? Me lo dice volentieri?",
+    "Buon anno!"
+   ]
+  ],
+  [
+   "In negozio",
+   "Chiedi di incartare un regalo per qualcuno.",
+   [
+    "Scusi, me lo può incartare?",
+    "Glielo porto domani, va bene lo stesso?",
+    "Grazie mille!"
+   ]
+  ],
+  [
+   "Per strada",
+   "Chiedi dove si può comprare qualcosa di buono per stasera.",
+   [
+    "Scusi, dove posso comprare lo spumante? Me lo sa dire?",
+    "Ci si va a piedi?",
+    "Grazie e buon anno!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi se il venditore può spedirti l'oggetto.",
+   [
+    "Buongiorno, me lo può spedire entro venerdì?",
+    "Glielo pago subito.",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Le mie amiche sono ___ a Milano per capodanno.",
+    [
+     "andate",
+     "andati",
+     "andato"
+    ],
+    0,
+    "Soggetto femminile plurale: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Per capodanno vado ___ Torino, ___ Italia.",
+    [
+     "a … in",
+     "in … a",
+     "a … a"
+    ],
+    0,
+    "Città: «a»; nazioni: «in». (Torino è una città, l'Italia una nazione.)",
+    "a-in-luoghi"
+   ],
+   [
+    "Credo che Kevin ___ già a letto.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «credo che»: congiuntivo presente.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se avessi più tempo, ___ in palestra ogni sera.",
+    [
+     "andrei",
+     "andrò",
+     "andavo"
+    ],
+    0,
+    "Se + congiuntivo imperfetto → condizionale presente.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Fake review",
+   "La recensione falsa"
+  ],
+  [
+   "Pond",
+   "Lo stagno"
+  ],
+  [
+   "Fandom / fan community",
+   "Il fandom"
+  ],
+  [
+   "To boycott",
+   "Boicottare"
+  ],
+  [
+   "I'll tell it to you",
+   "Te lo dico"
+  ],
+  [
+   "I told him/her",
+   "Gliel'ho detto"
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: tre articoli di Il Post (29-30 dicembre, dal feed /cultura/feed/), riscritti con parole mie (non copiati), con link all'originale; ho aperto le pagine complete per leggerne i dati. Grammatica (pronomi combinati) verificata su: manuale University of Iowa «D'accordo!» (forme, ordine, concordanza, elisione), manuale University of Iowa «Piacere» (imperativo e pronomi) e Libreriamo (glielo, scritto unito). Non ho trovato una pagina Crusca/Treccani raggiungibile né thread Reddit sul tema: le regole sono limitate a quanto confermato da questi testi (la regola sul raddoppio con di'/da' e sull'imperativo negativo viene dal manuale «Piacere»; gli esempi «dimmelo/dammelo» applicano quella regola). Le voci del drill sono regole standard non ricontrollate. Nessun export dell'app (data/latest.json assente): niente correzioni né dati personali nuovi."
+}
