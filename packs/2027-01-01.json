@@ -1,0 +1,1023 @@
+{
+ "version": 2,
+ "date": "2027-01-01",
+ "dateLabel": "Venerdì 1 gennaio",
+ "greeting": {
+  "lede": "Buon anno! Si comincia il 2027 con un finale perduto di Fellini, Patti Smith che compie ottant'anni e un «Dune» che in Cina rischiava di non uscire. In grammatica: «ci» e «ne», le due particelle piccole che fanno un lavoro enorme.",
+  "notes": [
+   [
+    "Come stai oggi? Com'è andata la notte di capodanno?",
+    "diario"
+   ],
+   [
+    "Quale promessa ci facciamo per il 2027, io e Kevin?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «in» o «a», congiuntivo. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Promesse per il 2027",
+   "desc": "Prompt e prese in giro con «ci» e «ne».",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Come stai oggi? Cosa farai oggi, il primo dell'anno?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "Il finale perduto di «8½»",
+   "desc": "Fellini, un'altra fine e Claudia Cardinale.",
+   "min": 7,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "gr",
+   "title": "«Ce ne sono tre», «non ci credo»: ci e ne",
+   "desc": "Luogo, quantità, argomento: due particelle, tanti usi.",
+   "min": 12,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a qualcuno che propositi ha per il nuovo anno.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "Patti Smith compie ottant'anni",
+   "desc": "Trenta foto e una vita da rockstar.",
+   "min": 6,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "music"
+  },
+  {
+   "id": "jr",
+   "title": "Diario",
+   "desc": "Scrivi 5 righe sul primo giorno dell'anno.",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Parole nuove",
+   "desc": "Ripassa le parole e le frasi di oggi.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Parole"
+  },
+  {
+   "id": "n3",
+   "title": "«Dune» e il Dalai Lama",
+   "desc": "Quando un costume diventa un caso politico.",
+   "min": 7,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "cinema"
+  }
+ ],
+ "articles": [
+  {
+   "title": "Il finale alternativo di «8½» è stato ritrovato",
+   "img": "cinema",
+   "meta": "Da Il Post, riscritto, 4 minuti",
+   "min": 7,
+   "desc": "Un finale girato da Fellini nel 1962 è tornato alla luce dopo più di sessant'anni.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/30/finale-alternativo-otto-e-mezzo/",
+   "why": "Cinema d'autore e una piccola caccia al tesoro. Nel testo trovi un passato remoto, un «se» ipotetico e un congiuntivo dopo «sebbene».",
+   "paragraphs": [
+    "Federico Fellini girò un finale alternativo di «8½» vicino a Ostia, tra l'11 e il 13 ottobre del 1962. Fu presentato alla censura il 26 febbraio 1963, poi {sparì|0} nel nulla.",
+    "Più di sessant'anni dopo l'ha ritrovato Roberto Chiesi, critico e responsabile del Centro Studi Archivio Pasolini della Cineteca di Bologna. Martedì l'ha proiettato per la prima volta al cinema Fulgor di Rimini. Chiesi dice che non si sa ancora quando il pubblico potrà vederlo, perché ci sono da tempo {problemi|1} di diritti.",
+    "All'inizio Fellini lo aveva pensato come un {trailer|2}: un modo per promuovere il film senza svelarne la trama, con scene mai viste e quasi tutto il cast. Poi, cambiando le inquadrature e il ritmo, lo trasformò nel vero finale.",
+    "La versione di Rimini dura circa due minuti in meno di quella definitiva ed è più {dinamica|3}: 44 inquadrature contro nove. Contiene scene nuove, come uno scontro tra Luisa e Carla e una scena con la Saraghina. C'è anche Claudia Cardinale, che nel film finito non compare perché si era trasferita in Sicilia per girare «Il gattopardo». Fellini aveva pensato anche a un finale più cupo, in cui il protagonista viene ucciso dal marito di Carla, ma non lo sviluppò mai."
+   ],
+   "words": [
+    [
+     "sparire",
+     "to vanish",
+     "Il film sparì nel nulla."
+    ],
+    [
+     "i diritti",
+     "rights",
+     "Ci sono problemi di diritti."
+    ],
+    [
+     "il trailer",
+     "trailer / teaser",
+     "Un trailer senza svelare la trama."
+    ],
+    [
+     "dinamico",
+     "dynamic",
+     "Un montaggio più dinamico."
+    ]
+   ],
+   "gloss": {
+    "girò": [
+     "shot (a film)",
+     "passato remoto di girare"
+    ],
+    "alternativo": [
+     "alternative"
+    ],
+    "vicino": [
+     "near"
+    ],
+    "censura": [
+     "censorship board"
+    ],
+    "nulla": [
+     "nothing"
+    ],
+    "ritrovato": [
+     "found again"
+    ],
+    "critico": [
+     "critic"
+    ],
+    "responsabile": [
+     "head, person in charge"
+    ],
+    "proiettato": [
+     "screened"
+    ],
+    "pubblico": [
+     "audience"
+    ],
+    "promuovere": [
+     "to promote"
+    ],
+    "svelarne": [
+     "to reveal (of it)",
+     "svelare + ne"
+    ],
+    "trama": [
+     "plot"
+    ],
+    "cast": [
+     "cast"
+    ],
+    "inquadrature": [
+     "shots, framing"
+    ],
+    "ritmo": [
+     "pace, rhythm"
+    ],
+    "definitiva": [
+     "final"
+    ],
+    "scontro": [
+     "clash"
+    ],
+    "scena": [
+     "scene"
+    ],
+    "compare": [
+     "appears"
+    ],
+    "trasferita": [
+     "moved (to live)"
+    ],
+    "cupo": [
+     "dark, gloomy"
+    ],
+    "marito": [
+     "husband"
+    ],
+    "sviluppò": [
+     "developed",
+     "passato remoto"
+    ],
+    "dura": [
+     "lasts"
+    ]
+   },
+   "quiz": [
+    [
+     "Perché il pubblico non può ancora vedere il finale?",
+     [
+      "a) È troppo lungo",
+      "b) Ci sono problemi di diritti",
+      "c) È andato perso di nuovo"
+     ],
+     1,
+     "Il testo dice che ci sono da tempo problemi di diritti."
+    ],
+    [
+     "«Più di sessant'anni dopo l'ha ritrovato Roberto Chiesi»: «l'» sostituisce…",
+     [
+      "il finale",
+      "Roberto Chiesi",
+      "Fellini"
+     ],
+     0,
+     "Pronome diretto: ritrovato + il finale."
+    ],
+    [
+     "Perché Claudia Cardinale non è nel finale definitivo?",
+     [
+      "Fu tagliata dalla censura",
+      "Era in Sicilia per «Il gattopardo»",
+      "Non voleva partecipare"
+     ],
+     1,
+     "Si era trasferita in Sicilia per girare «Il gattopardo»."
+    ]
+   ],
+   "tellKevin": "Kevin, hanno ritrovato un finale perduto di «8½»: tu quale finale cambieresti in un film?"
+  },
+  {
+   "title": "Patti Smith compie ottant'anni: la sua vita in trenta foto",
+   "img": "music",
+   "meta": "Da Il Post, riscritto, 3 minuti",
+   "min": 6,
+   "desc": "Una galleria di immagini celebra la poetessa del rock.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/30/patti-smith-in-trenta-foto/",
+   "why": "Musica e icone femminili. Nel testo trovi il passato prossimo e un «che» con il congiuntivo.",
+   "paragraphs": [
+    "Per gli ottant'anni di Patti Smith, Il Post ha scelto trenta foto che la mostrano da giovane e da anziana, sul palco e fuori, insieme ad amici di lunga data come Michael Stipe, Bono e Lou Reed. La prima immagine la ritrae in concerto a Central Park, a New York, il 4 agosto 1978.",
+    "Smith ha contribuito a cambiare l'immagine e il {ruolo|0} delle donne nel rock, ha aperto la strada al punk e ha ispirato movimenti femministi e di protesta. Ha scritto canzoni diventate {simboli|1}, come «Because the Night» e «People Have the Power».",
+    "In una carriera lunga e piena di concerti ha influenzato almeno quattro generazioni di musicisti. Nel corso della vita ha incontrato anche personalità molto diverse, dal Dalai Lama a papa Leone XIV, e ancora oggi continua a {esibirsi|2} sul palco."
+   ],
+   "words": [
+    [
+     "il ruolo",
+     "role",
+     "Il ruolo delle donne nel rock."
+    ],
+    [
+     "il simbolo",
+     "symbol",
+     "Una canzone diventata simbolo."
+    ],
+    [
+     "esibirsi",
+     "to perform",
+     "Si esibisce ancora sul palco."
+    ]
+   ],
+   "gloss": {
+    "ottant'anni": [
+     "eighty years"
+    ],
+    "scelto": [
+     "chosen"
+    ],
+    "anziana": [
+     "elderly"
+    ],
+    "palco": [
+     "stage"
+    ],
+    "amici": [
+     "friends"
+    ],
+    "lunga": [
+     "long"
+    ],
+    "ritrae": [
+     "portrays"
+    ],
+    "concerto": [
+     "concert"
+    ],
+    "contribuito": [
+     "contributed"
+    ],
+    "immagine": [
+     "image"
+    ],
+    "aperto": [
+     "opened"
+    ],
+    "strada": [
+     "way, road"
+    ],
+    "ispirato": [
+     "inspired"
+    ],
+    "movimenti": [
+     "movements"
+    ],
+    "protesta": [
+     "protest"
+    ],
+    "canzoni": [
+     "songs"
+    ],
+    "carriera": [
+     "career"
+    ],
+    "influenzato": [
+     "influenced"
+    ],
+    "generazioni": [
+     "generations"
+    ],
+    "musicisti": [
+     "musicians"
+    ],
+    "incontrato": [
+     "met"
+    ],
+    "personalità": [
+     "public figures"
+    ],
+    "papa": [
+     "pope"
+    ]
+   }
+  },
+  {
+   "title": "«Dune – Parte tre» uscirà in Cina, nonostante il caso del Dalai Lama",
+   "img": "cinema",
+   "meta": "Da Il Post, riscritto, 4 minuti",
+   "min": 7,
+   "desc": "Un commento sui costumi aveva fatto saltare le anteprime cinesi.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/30/dune-parte-tre-uscita-cina/",
+   "why": "Cinema e politica. Nel testo trovi un congiuntivo dopo «nonostante» e un passivo con «venire».",
+   "paragraphs": [
+    "Il terzo film della saga fantascientifica di Denis Villeneuve, «Dune – Parte tre», uscirà in Cina giovedì 31 dicembre, come previsto. Per qualche giorno, però, l'uscita era sembrata {incerta|0}.",
+    "Il motivo è un'intervista in cui la costumista Jacqueline West ha detto di essersi ispirata al Dalai Lama per uno degli abiti indossati da Paul Atreides. Poco dopo sono state annullate, con pochissimo preavviso, le anteprime di Pechino e di altre città cinesi. Le autorità non hanno dato alcuna spiegazione ufficiale.",
+    "Il Dalai Lama, Tenzin Gyatso, è la massima guida spirituale del buddismo tibetano. Il governo cinese lo considera un {sostenitore|1} dell'indipendenza del Tibet. Lasciò il Tibet nel 1959, dopo una rivolta {repressa|2} dalla Cina, e da allora vive in esilio."
+   ],
+   "words": [
+    [
+     "incerto",
+     "uncertain",
+     "L'uscita era incerta."
+    ],
+    [
+     "il sostenitore",
+     "supporter",
+     "Un sostenitore dell'indipendenza."
+    ],
+    [
+     "represso",
+     "suppressed",
+     "Una rivolta repressa con la forza."
+    ]
+   ],
+   "gloss": {
+    "saga": [
+     "saga"
+    ],
+    "fantascientifica": [
+     "sci-fi"
+    ],
+    "uscirà": [
+     "will be released"
+    ],
+    "previsto": [
+     "expected, planned"
+    ],
+    "motivo": [
+     "reason"
+    ],
+    "costumista": [
+     "costume designer"
+    ],
+    "ispirata": [
+     "inspired"
+    ],
+    "abiti": [
+     "outfits"
+    ],
+    "indossati": [
+     "worn"
+    ],
+    "annullate": [
+     "cancelled"
+    ],
+    "preavviso": [
+     "notice"
+    ],
+    "anteprime": [
+     "premieres, previews"
+    ],
+    "autorità": [
+     "authorities"
+    ],
+    "spiegazione": [
+     "explanation"
+    ],
+    "ufficiale": [
+     "official"
+    ],
+    "massima": [
+     "highest"
+    ],
+    "guida": [
+     "leader, guide"
+    ],
+    "spirituale": [
+     "spiritual"
+    ],
+    "buddismo": [
+     "Buddhism"
+    ],
+    "governo": [
+     "government"
+    ],
+    "indipendenza": [
+     "independence"
+    ],
+    "rivolta": [
+     "revolt"
+    ],
+    "esilio": [
+     "exile"
+    ]
+   }
+  }
+ ],
+ "grammar": {
+  "id": "ci-ne",
+  "b2": "ci-ne",
+  "title": "«Ce ne sono tre», «non ci credo»: ci e ne",
+  "meta": "Grammatica, 12 minuti",
+  "why": "«Ci» e «ne» sono le parole più piccole e più usate dell'italiano parlato: «Quanti ne vuoi?», «Non ci credo!», «Ci vuole pazienza». Se le usi bene, non ripeti più i nomi e suoni molto più naturale.",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Ci»",
+    "https://www.treccani.it/enciclopedia/ci_(La-grammatica-italiana)/"
+   ],
+   [
+    "Treccani, Vocabolario, «Ci¹»",
+    "https://www.treccani.it/vocabolario/ci1/"
+   ],
+   [
+    "Maria Macrì (docente e filologa), Geopop, «Il “ne”, la minuscola particella che fa un lavoro enorme»",
+    "https://www.geopop.it/il-ne-la-minuscola-particella-che-fa-un-lavoro-enorme-nella-lingua-italiana-quando-si-usa/"
+   ]
+  ],
+  "theory": [
+   [
+    "*Ci*: luogo, cose, «esserci»",
+    "*Ci* = «lì / qui»: «Conosco bene il posto perché *ci* vado spesso», «Ci passo spesso». Con *essere* indica presenza: «C'è ancora tempo», «Ci sono moltissime specie». Dopo una preposizione sostituisce una cosa («a ciò, su ciò, in ciò»): «Non *ci* credo», «*Ci* puoi contare», «Non *ci* capisco nulla». In più: *volerci* («Ci vuole ben altro!»)."
+   ],
+   [
+    "*Ne*: quantità, argomento, provenienza",
+    "*Ne* sostituisce un nome e dice quanto: «Quanti caffè bevi? – *Ne* bevo tre», «*Ne* ho comprato un chilo» (partitivo). Richiama un'idea intera: «Io *ne* sono felice» (= di questo). Indica allontanamento da un luogo: «*ne* è uscito poco dopo», «me *ne* vado», «se *n*'è andato». Con «sentire parlare»: «*Ne* ho sentito parlare». Sta prima del verbo («ne parlo») o attaccato all'infinito («parlarne»)."
+   ],
+   [
+    "Insieme e con le persone",
+    "Davanti a *lo, la, li, le, ne* «ci» diventa *ce*: «ce ne sono tre», «ce l'hai l'ombrello?». Con le persone «ci» funziona solo nel senso di *con lui/lei/loro* («Con lui non ci vado più»). Nel parlato popolare si sente «A Maria ci ho telefonato», ma Treccani lo segnala come uso da evitare: si dice «le ho telefonato»."
+   ],
+   [
+    "Non confondere",
+    "*Ne* (senza accento) è la particella; *né* (con accento) significa «e non»: «Non ho visto né Marco né Luca». Anche «ci» ha omonimi: «ci» = «noi» («ci chiama») è un pronome personale, non il «ci» di luogo."
+   ]
+  ],
+  "forms": {
+   "cap": "Ci e ne: che cosa sostituiscono",
+   "head": [
+    "Particella",
+    "Sostituisce",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "ci",
+     "luogo (lì / qui)",
+     "Ci vado spesso."
+    ],
+    [
+     "ci",
+     "a / in / su ciò",
+     "Non ci credo."
+    ],
+    [
+     "ci",
+     "esistenza (esserci)",
+     "Ci sono tre uova."
+    ],
+    [
+     "ci",
+     "tempo / cosa necessaria (volerci)",
+     "Ci vuole pazienza."
+    ],
+    [
+     "ne",
+     "quantità",
+     "Ne bevo tre."
+    ],
+    [
+     "ne",
+     "di ciò, di lui/lei/loro",
+     "Ne ho sentito parlare."
+    ],
+    [
+     "ne",
+     "da un luogo",
+     "Me ne vado."
+    ],
+    [
+     "ce ne",
+     "ci + ne insieme",
+     "Ce ne sono tre."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Mi ci vuole due ore.",
+    "Ci vogliono due ore.",
+    "«Volerci» concorda con ciò che serve: una cosa sola → ci vuole; più cose → ci vogliono."
+   ],
+   [
+    "A Maria ci ho telefonato.",
+    "A Maria ho telefonato. / Le ho telefonato.",
+    "«Ci» per «a lei» è un uso popolare da evitare (Treccani)."
+   ],
+   [
+    "Ci sono due uova in frigo. – Quante ci sono?",
+    "Quante ce ne sono?",
+    "Con «quante» serve «ne» (la quantità) e «ci» diventa «ce»."
+   ],
+   [
+    "Non ne credo.",
+    "Non ci credo.",
+    "Credere a qualcosa → ci, non ne."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "ci = lì, ne = quantità",
+    "ex": [
+     [
+      "– Quanti cuscini vuoi sul letto? – [[Ne voglio|ci-ne]] cinque, ma [[ce ne sono|ci-ne]] solo due.",
+      "– How many pillows do you want on the bed? – I want five, but there are only two."
+     ],
+     [
+      "Domani mattina [[ci alziamo|ci-ne]]… ah no, [[non ci credo|ci-ne]] nemmeno io.",
+      "Tomorrow morning we get up… no, not even I believe it."
+     ]
+    ]
+   },
+   {
+    "h": "Al lavoro",
+    "gloss": "ne = di questo",
+    "ex": [
+     [
+      "La riunione? [[Ne ho sentito parlare|ci-ne]], ma nessuno me ne ha detto l'orario.",
+      "The meeting? I've heard of it, but nobody told me the time."
+     ],
+     [
+      "Per finire il report [[ci vogliono|ci-ne]] due giorni: [[puoi contarci|ci-ne]].",
+      "The report takes two days: you can count on it."
+     ]
+    ]
+   },
+   {
+    "h": "Vinted e cinema",
+    "gloss": "ce ne / me ne",
+    "ex": [
+     [
+      "Cappotti vintage? [[Ce ne sono|ci-ne]] tanti, ma [[me ne piace|ci-ne]] uno solo.",
+      "Vintage coats? There are lots, but I like only one."
+     ],
+     [
+      "Il film era lungo, [[me ne sono andata|ci-ne]] a metà.",
+      "The film was long, I left halfway."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "q": "– Quanti caffè bevi al giorno? – ___ (bere) tre.",
+    "ans": [
+     "ne bevo tre",
+     "ne bevo tre.",
+     "Ne bevo tre"
+    ],
+    "why": "Quantità di un nome già detto → ne + verbo."
+   },
+   {
+    "type": "coniuga",
+    "label": "Completa",
+    "q": "– Vai spesso in palestra? – Sì, ___ (andare) quasi ogni sera.",
+    "ans": [
+     "ci vado",
+     "ci vado.",
+     "Ci vado"
+    ],
+    "why": "Ci = in palestra (luogo)."
+   },
+   {
+    "type": "coniuga",
+    "q": "Per un buon ragù ___ (volerci) molta pazienza.",
+    "ans": [
+     "ci vuole",
+     "ci vuole."
+    ],
+    "why": "Volerci: ci vuole + singolare (Treccani: «Ci vuole ben altro!»)."
+   },
+   {
+    "type": "coniuga",
+    "q": "– Quanti yogurt ci sono in frigo? – ___ (essere) due.",
+    "ans": [
+     "ce ne sono",
+     "ce ne sono due",
+     "Ce ne sono"
+    ],
+    "why": "Ci diventa ce davanti a ne; essere concorda: sono."
+   },
+   {
+    "type": "trasforma",
+    "q": "Sostituisci le parole sottolineate con ci o ne: Non credo a questa storia.",
+    "ans": [
+     "Non ci credo.",
+     "Non ci credo",
+     "Io non ci credo."
+    ],
+    "why": "Credere a qualcosa → ci (= a ciò)."
+   },
+   {
+    "type": "trasforma",
+    "q": "Usa ne: Ho sentito parlare di quel film.",
+    "ans": [
+     "Ne ho sentito parlare.",
+     "Ne ho sentito parlare",
+     "Ho sentito parlarne.",
+     "Ho sentito parlarne"
+    ],
+    "why": "Argomento (di quel film) → ne, prima del verbo o attaccato all'infinito."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è da evitare nell'italiano corretto?",
+    "opts": [
+     "A Maria ci ho telefonato.",
+     "Ci puoi contare.",
+     "Non ci capisco nulla."
+    ],
+    "correct": 0,
+    "why": "Ci = a lei è un uso popolare da evitare; si dice «le ho telefonato»."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi sul primo giorno dell'anno: una con «ne» (quantità o argomento) e una con «ci» (luogo o «non ci credo»)."
+   }
+  ],
+  "week": [
+   [
+    "combinati",
+    "Ieri, giovedì",
+    "«Te lo dico», «glielo do»",
+    "I pronomi combinati."
+   ],
+   [
+    "si-impers",
+    "Mercoledì",
+    "«Ci si alza tardi»",
+    "Il si impersonale."
+   ],
+   [
+    "si-pass",
+    "Martedì",
+    "«Si vendono biciclette»",
+    "Il si passivante."
+   ]
+  ],
+  "next": [
+   "«Il libro di cui ti parlo»",
+   "I pronomi relativi: che, cui, il quale."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Quale promessa ci facciamo per il 2027?",
+    "why": "Dalla grammatica di oggi.",
+    "phrases": [
+     [
+      "Quest'anno [[ce ne faremo|ci-ne]] poche, ma [[ci crederemo|ci-ne]] davvero.",
+      "This year we'll make few, but we'll really believe in them."
+     ],
+     [
+      "Colazione a letto? [[Ci vuole|ci-ne]] un cameriere: ti candidi tu?",
+      "Breakfast in bed? It takes a waiter: will you volunteer?"
+     ],
+     [
+      "Penso che [[sia meglio|cong-pres]] cominciare domani.",
+      "I think it's better to start tomorrow."
+     ]
+    ],
+    "followups": [
+     "Quante promesse hai rotto l'anno scorso?",
+     "Quale ti riesce meglio, alzarti presto o andare in palestra?",
+     "Chi dei due ci crede di più?"
+    ]
+   },
+   {
+    "q": "Come finirebbe il nostro film, se lo girassimo?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "Se [[girassimo|ipot-2]] un film, [[ne scriverei|ci-ne]] io il finale.",
+      "If we shot a film, I'd write the ending."
+     ],
+     [
+      "Tu di finali [[ne vuoi|ci-ne]] due, come Fellini.",
+      "You want two endings, like Fellini."
+     ],
+     [
+      "Non credo che [[sia|cong-pres]] facile scegliere.",
+      "I don't think it's easy to choose."
+     ]
+    ],
+    "followups": [
+     "Quale film ha il finale più bello?",
+     "Quale finale cambieresti?",
+     "Chi dei due piange di più?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Le sveglie? [[Ce ne sono|ci-ne]] cinque e tu non ne senti nemmeno una.",
+    "Alarm clocks? There are five and you don't hear a single one."
+   ],
+   [
+    "Alzarsi alle sette? [[Non ci credo|ci-ne]] finché non lo vedo.",
+    "Getting up at seven? I won't believe it until I see it."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Quanti ne vuoi? Ce ne sono tre.",
+   "Non ci credo, davvero!",
+   "Ci vuole un po' di pazienza.",
+   "Me ne vado, ci vediamo domani.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Quanti propositi hai per il nuovo anno e quali ti sembrano facili?",
+    "[[ne ho, ce ne sono|ci-ne]]"
+   ],
+   [
+    "Per cosa ci vuole più coraggio, secondo te?",
+    "[[ci vuole|ci-ne]]"
+   ],
+   [
+    "Quale finale di film ti è rimasto in mente?",
+    "passato prossimo + imperfetto"
+   ],
+   [
+    "Quale artista, come Patti Smith, ha cambiato la musica?",
+    "penso che + congiuntivo"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Chiedi se hanno ancora dei cornetti e quanti ne restano.",
+   [
+    "Buongiorno, ne avete ancora?",
+    "Ce ne sono di vuoti?",
+    "Buon anno!"
+   ]
+  ],
+  [
+   "In negozio",
+   "Chiedi se ci sono taglie più grandi.",
+   [
+    "Ce n'è una più grande?",
+    "Ci vuole molto per il cambio?",
+    "Grazie e buon anno!"
+   ]
+  ],
+  [
+   "Per strada",
+   "Chiedi come arrivare in un posto e quanto tempo ci vuole.",
+   [
+    "Scusi, quanto ci vuole a piedi?",
+    "Ci si va da qui?",
+    "Grazie!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi al venditore se ne ha altri simili.",
+   [
+    "Buongiorno, ne ha altri così?",
+    "Ci può fare uno sconto?",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ]
+  ],
+  "drill": [
+   [
+    "Le mie cugine sono ___ a Roma per capodanno.",
+    [
+     "andate",
+     "andati",
+     "andato"
+    ],
+    0,
+    "Soggetto femminile plurale: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Domani vado ___ Milano e poi ___ Francia.",
+    [
+     "a … in",
+     "in … a",
+     "a … a"
+    ],
+    0,
+    "Città → a; nazioni → in.",
+    "a-in-luoghi"
+   ],
+   [
+    "Credo che Kevin ___ ancora a letto.",
+    [
+     "sia",
+     "è",
+     "sarebbe"
+    ],
+    0,
+    "Dopo «credo che»: congiuntivo presente.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se avessimo un giorno libero, ___ al cinema.",
+    [
+     "andremmo",
+     "andiamo",
+     "andavamo"
+    ],
+    0,
+    "Se + congiuntivo imperfetto → condizionale presente.",
+    "se-condizionale"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "Three of them",
+   "Ce ne sono tre"
+  ],
+  [
+   "I don't believe it",
+   "Non ci credo"
+  ],
+  [
+   "It takes patience",
+   "Ci vuole pazienza"
+  ],
+  [
+   "I heard about it",
+   "Ne ho sentito parlare"
+  ],
+  [
+   "I'm leaving",
+   "Me ne vado"
+  ],
+  [
+   "Costume designer",
+   "La costumista"
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: tre articoli di Il Post (30 dicembre, dal feed /cultura/feed/), riscritti con parole mie (non copiati), con link all'originale; ho letto le pagine per i fatti. Grammatica (ci e ne) verificata su: Treccani, La grammatica italiana «Ci» e Vocabolario «Ci¹» (pagine aperte), e l'articolo firmato di Maria Macrì su Geopop per «ne». Non ho trovato una pagina Treccani/Crusca aperta sul solo «ne» né thread Reddit raggiungibili (old.reddit.com bloccato): le regole su «ne» sono limitate a quanto scritto da Macrì; la regola su «volerci» al plurale e le voci del drill sono regole standard non ricontrollate. Nessun export dell'app (data/latest.json assente): nessuna correzione, story/learned/prefs ripresi dal pacchetto precedente."
+}
