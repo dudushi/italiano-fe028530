@@ -1,0 +1,1113 @@
+{
+ "version": 2,
+ "date": "2027-01-02",
+ "dateLabel": "Sabato 2 gennaio",
+ "greeting": {
+  "lede": "Buongiorno! Oggi c'è «Rocky sono io», il film che non dice tutto su Stallone, la «classe media» del pop che nel 2026 ce l'ha fatta e la Rai che ferma un programma dopo le polemiche. In grammatica: i pronomi relativi, «che», «cui», «il cui» e «il quale».",
+  "notes": [
+   [
+    "Com'è andato il primo giorno dell'anno? Hai già fatto un proposito?",
+    "diario"
+   ],
+   [
+    "Che film, secondo te, potrebbe avere una storia dietro la storia?",
+    "kevin"
+   ]
+  ]
+ },
+ "tasks": [
+  {
+   "id": "er",
+   "title": "I tuoi errori della settimana",
+   "desc": "Andata/andato, «a» o «in», congiuntivo. 5 minuti.",
+   "min": 5,
+   "link": "parole",
+   "cat": "Errori",
+   "imp": true
+  },
+  {
+   "id": "kv",
+   "title": "Il film della nostra vita",
+   "desc": "Prompt e prese in giro con «che», «cui» e «il cui».",
+   "min": 15,
+   "link": "kevin",
+   "cat": "Kevin",
+   "imp": true,
+   "img": "bed"
+  },
+  {
+   "id": "av",
+   "title": "Dillo ad alta voce in tram",
+   "desc": "5 frasi da ripetere e 4 domande. Niente viene registrato.",
+   "min": 6,
+   "link": "voce",
+   "cat": "Ad alta voce",
+   "imp": true
+  },
+  {
+   "id": "ci",
+   "title": "Check-in del mattino",
+   "desc": "Come stai oggi? Cosa farai oggi?",
+   "min": 2,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "n1",
+   "title": "«Rocky sono io»",
+   "desc": "La storia dietro la storia di Stallone.",
+   "min": 7,
+   "link": "notizie",
+   "cat": "Notizia",
+   "img": "cinema"
+  },
+  {
+   "id": "gr",
+   "title": "«Il libro di cui ti parlo»: i pronomi relativi",
+   "desc": "Che, cui, il cui, il quale: chi fa cosa nella frase.",
+   "min": 12,
+   "link": "grammatica",
+   "cat": "Grammatica"
+  },
+  {
+   "id": "cg",
+   "title": "Una domanda a uno sconosciuto",
+   "desc": "Chiedi a qualcuno quale film o disco consiglia per il weekend.",
+   "min": 8,
+   "link": "coraggio",
+   "cat": "Coraggio"
+  },
+  {
+   "id": "n2",
+   "title": "La «classe media» del pop",
+   "desc": "Carly Rae Jepsen, Tinashe e il potere dei fan.",
+   "min": 7,
+   "link": "notizie/2",
+   "cat": "Notizia",
+   "img": "music"
+  },
+  {
+   "id": "jr",
+   "title": "Diario",
+   "desc": "Scrivi 5 righe: una persona, un luogo o una cosa «di cui» parlerai oggi.",
+   "min": 8,
+   "link": "diario",
+   "cat": "Diario"
+  },
+  {
+   "id": "pr",
+   "title": "Parole nuove",
+   "desc": "Ripassa le parole e le frasi di oggi.",
+   "min": 6,
+   "link": "parole",
+   "cat": "Parole"
+  },
+  {
+   "id": "n3",
+   "title": "BellaMa' si ferma",
+   "desc": "Quando un capo urla: TV e lavoro tossico.",
+   "min": 6,
+   "link": "notizie/3",
+   "cat": "Notizia",
+   "img": "night"
+  }
+ ],
+ "articles": [
+  {
+   "title": "«Rocky sono io»: la storia dietro la storia di Stallone",
+   "img": "cinema",
+   "meta": "Da Il Post, riscritto, 4 minuti",
+   "min": 7,
+   "desc": "Un nuovo film racconta come nacque «Rocky», ma tace su ciò che Stallone perse.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/31/rocky-sono-io/",
+   "why": "Cinema e soldi. Nel testo trovi tanti pronomi relativi («che», «di cui», «a cui») e un congiuntivo dopo «nonostante».",
+   "paragraphs": [
+    "Dal 31 dicembre è nei cinema italiani «Rocky sono io», il film che racconta come nacque «Rocky», la pellicola del 1976 che fece diventare {famoso|0} Sylvester Stallone. Stallone, allora un attore senza successo, scrisse la sceneggiatura in tre giorni, dopo aver visto un incontro di pugilato tra Muhammad Ali e Chuck Wepner.",
+    "I produttori Irwin Winkler e Robert Chartoff, ai quali il copione piacque moltissimo, cercarono di convincerlo a non recitare nella parte del protagonista, perché lo studio non voleva finanziare un film senza una star. Stallone rifiutò una grossa somma per vendere solo la sceneggiatura e accettò un budget molto più piccolo. Nel film le offerte crescono una dopo l'altra, ma secondo l'articolo ce ne fu una sola.",
+    "Ciò che il film non dice è il prezzo vero di quella scelta: Stallone rinunciò ai {diritti|1} su «Rocky» e sui suoi personaggi. Nel 1985, prima di «Rocky IV», provò a trattare una quota, ma il contratto non cambiò mai. La disputa è durata quasi quarant'anni ed è finita nel 2022; non fu una battaglia legale, ma una guerra di trattative e di {dichiarazioni|2} pubbliche.",
+    "Per fare «Rocky sono io» il regista Peter Farrelly ha cercato la benedizione di Stallone, che pare abbia ricevuto una parte degli incassi senza lavorare al film. I diritti di cui c'era davvero bisogno, quelli della colonna sonora e delle immagini originali, appartenevano a MGM e a Winkler, che li ha venduti per circa 400 mila dollari. Nel film Winkler è un personaggio {simpatico|3}."
+   ],
+   "words": [
+    [
+     "famoso",
+     "famous",
+     "Un attore diventato famoso."
+    ],
+    [
+     "i diritti",
+     "rights",
+     "Rinunciò ai diritti."
+    ],
+    [
+     "la dichiarazione",
+     "statement",
+     "Dichiarazioni pubbliche."
+    ],
+    [
+     "simpatico",
+     "likeable",
+     "Un personaggio simpatico."
+    ]
+   ],
+   "gloss": {
+    "pellicola": [
+     "film (reel)",
+     "un po' formale"
+    ],
+    "sceneggiatura": [
+     "screenplay"
+    ],
+    "incontro": [
+     "match, bout"
+    ],
+    "pugilato": [
+     "boxing"
+    ],
+    "produttori": [
+     "producers"
+    ],
+    "copione": [
+     "script"
+    ],
+    "convincerlo": [
+     "to convince him"
+    ],
+    "recitare": [
+     "to act"
+    ],
+    "protagonista": [
+     "lead"
+    ],
+    "studio": [
+     "studio"
+    ],
+    "finanziare": [
+     "to finance"
+    ],
+    "somma": [
+     "sum"
+    ],
+    "rifiutò": [
+     "refused",
+     "passato remoto"
+    ],
+    "accettò": [
+     "accepted",
+     "passato remoto"
+    ],
+    "offerte": [
+     "offers"
+    ],
+    "prezzo": [
+     "price"
+    ],
+    "rinunciò": [
+     "gave up",
+     "passato remoto di rinunciare"
+    ],
+    "personaggi": [
+     "characters"
+    ],
+    "quota": [
+     "share"
+    ],
+    "trattare": [
+     "to negotiate"
+    ],
+    "contratto": [
+     "contract"
+    ],
+    "disputa": [
+     "dispute"
+    ],
+    "battaglia": [
+     "battle"
+    ],
+    "legale": [
+     "legal"
+    ],
+    "trattative": [
+     "negotiations"
+    ],
+    "regista": [
+     "director"
+    ],
+    "benedizione": [
+     "blessing"
+    ],
+    "incassi": [
+     "box office takings"
+    ],
+    "colonna": [
+     "soundtrack (colonna sonora)"
+    ],
+    "appartenevano": [
+     "belonged"
+    ],
+    "circa": [
+     "about"
+    ]
+   },
+   "quiz": [
+    [
+     "Quale fu il vero costo della scelta di Stallone?",
+     [
+      "a) Perse la parte",
+      "b) Rinunciò ai diritti su «Rocky»",
+      "c) Non fu pagato"
+     ],
+     1,
+     "Il testo dice che rinunciò ai diritti su «Rocky» e sui suoi personaggi."
+    ],
+    [
+     "«I diritti di cui c'era bisogno»: «cui» sostituisce…",
+     [
+      "di + i diritti",
+      "che + i diritti",
+      "a + i diritti"
+     ],
+     0,
+     "Aver bisogno di qualcosa → di cui."
+    ],
+    [
+     "Perché i produttori non volevano Stallone come protagonista?",
+     [
+      "Era troppo vecchio",
+      "Lo studio voleva una star",
+      "Non sapeva recitare"
+     ],
+     1,
+     "Lo studio non voleva finanziare un film senza una star."
+    ]
+   ],
+   "tellKevin": "Kevin, hai visto che c'è un film su come è nato «Rocky»? Tu rinunceresti ai diritti su un'idea tua per fare il film della vita?"
+  },
+  {
+   "title": "Anche la musica pop ha una sua «classe media»",
+   "img": "music",
+   "meta": "Da Il Post, riscritto, 4 minuti",
+   "min": 7,
+   "desc": "Nel 2026 molti artisti di culto sono usciti dalla nicchia, grazie ai fan e ai meme.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/30/classe-media-pop/",
+   "why": "Musica e internet culture. Nel testo trovi il passato prossimo, relative con «che» e il verbo «diventare».",
+   "paragraphs": [
+    "Secondo Il Post, anche il pop ha la sua «classe media»: cantanti amate da un pubblico fedele e molto attivo sui social, che però non riempiono gli stadi. L'espressione l'ha inventata nel 2023 il critico Shaad D'Souza, che ci metteva dentro Carly Rae Jepsen, Zara Larsson, Slayyyter e Sky Ferreira: artiste molto note, ma mai davvero al centro del mercato, o arrivate lì e poi {scivolate|0} via.",
+    "Nel 2026, scrive la critica Cat Zhang, molte di loro hanno finalmente fatto il salto. «Run Away With Me» di Carly Rae Jepsen, una canzone del 2015 finita nella colonna sonora di «GTA VI», ha moltiplicato per più di dieci i suoi ascolti giornalieri negli Stati Uniti ed è entrata in classifica per la prima volta. Tinashe, che fa musica da più di dieci anni, aveva lasciato la RCA perché non si sentiva sostenuta; i fan hanno lanciato lo slogan «uplift Tinashe» e Charli XCX l'ha portata sul palco dell'Austin City Limits. Il suo album «Popstar» è il primo nella top ten americana e ha ottenuto le prime nomination ai Grammy.",
+    "Secondo Lindsay Zoladz del «New York Times», i meme di questi fan nascono dal {sospetto|1} verso il successo improvviso, che spesso si attribuisce ai soldi di famiglia, al marketing o all'intelligenza artificiale. Zara Larsson ha rilanciato la carriera con un meme su TikTok legato al disco del 2025; Slayyyter ha ricevuto un'attenzione mai avuta prima, dopo aver pensato di smettere se l'album non avesse funzionato.",
+    "Zhang collega questo successo alla {stanchezza|2} verso le star più ricche, come Taylor Swift, il cui matrimonio a Madison Square Garden ha fatto discutere, o Beyoncé, criticata per una scatola di legno vuota da circa mille dollari. Molte di queste artiste devono la carriera a fandom attivi, spesso LGBTQ+, su X, e la loro musica mostra una {profonda|3} conoscenza della storia del pop."
+   ],
+   "words": [
+    [
+     "scivolare",
+     "to slip",
+     "Sono scivolate via dal mercato."
+    ],
+    [
+     "il sospetto",
+     "suspicion",
+     "Sospetto verso il successo."
+    ],
+    [
+     "la stanchezza",
+     "fatigue",
+     "Stanchezza verso le star."
+    ],
+    [
+     "profondo",
+     "deep",
+     "Una conoscenza profonda."
+    ]
+   ],
+   "gloss": {
+    "fedele": [
+     "loyal"
+    ],
+    "attivo": [
+     "active"
+    ],
+    "riempiono": [
+     "fill",
+     "riempire"
+    ],
+    "stadi": [
+     "stadiums"
+    ],
+    "espressione": [
+     "expression, term"
+    ],
+    "inventata": [
+     "coined"
+    ],
+    "critico": [
+     "critic"
+    ],
+    "note": [
+     "well-known",
+     "f. pl. di noto"
+    ],
+    "mercato": [
+     "market"
+    ],
+    "salto": [
+     "leap"
+    ],
+    "finita": [
+     "ended up"
+    ],
+    "ascolti": [
+     "streams, listens"
+    ],
+    "giornalieri": [
+     "daily"
+    ],
+    "classifica": [
+     "chart"
+    ],
+    "sostenuta": [
+     "supported"
+    ],
+    "lanciato": [
+     "launched"
+    ],
+    "slogan": [
+     "slogan"
+    ],
+    "palco": [
+     "stage"
+    ],
+    "nomination": [
+     "nomination"
+    ],
+    "improvviso": [
+     "sudden"
+    ],
+    "attribuisce": [
+     "attributes",
+     "attribuire"
+    ],
+    "intelligenza": [
+     "intelligence"
+    ],
+    "rilanciato": [
+     "relaunched"
+    ],
+    "disco": [
+     "album"
+    ],
+    "smettere": [
+     "to quit"
+    ],
+    "funzionato": [
+     "worked"
+    ],
+    "collega": [
+     "links"
+    ],
+    "matrimonio": [
+     "wedding"
+    ],
+    "fatto discutere": [
+     "sparked debate"
+    ],
+    "scatola": [
+     "box"
+    ],
+    "legno": [
+     "wood"
+    ],
+    "vuota": [
+     "empty"
+    ],
+    "fandom": [
+     "fan community"
+    ],
+    "devono": [
+     "owe",
+     "dovere"
+    ],
+    "conoscenza": [
+     "knowledge"
+    ]
+   }
+  },
+  {
+   "title": "La Rai sospende il programma di Pierluigi Diaco per sette settimane",
+   "img": "night",
+   "meta": "Da Il Post, riscritto, 3 minuti",
+   "min": 6,
+   "desc": "Dopo le polemiche su un'intervista e le testimonianze di ex ospiti, «BellaMa'» si ferma.",
+   "source": "Il Post",
+   "url": "https://www.ilpost.it/2026/12/30/pierluigi-diaco-bellama-sospeso/",
+   "why": "Televisione e lavoro tossico (un tema che conosci). Nel testo trovi i relativi «che» e «cui», e «nonostante» con il congiuntivo.",
+   "paragraphs": [
+    "La Rai ha sospeso per sette settimane, dal 4 gennaio al 22 febbraio, «BellaMa'», il programma di Rai 2 che Pierluigi Diaco conduce dal 2022. Diaco l'ha annunciato in diretta mercoledì 30 dicembre. Secondo la Rai, la pausa servirà a rivedere l'impostazione e l'organizzazione del programma, dopo un'inchiesta interna sulla sua gestione e sulla conduzione. La puntata già registrata per il 31 dicembre andrà comunque in onda.",
+    "La polemica è cominciata a novembre, dopo l'intervista in diretta del 3 con Alberto Ravagnani, influencer ed ex prete. Diaco lo incalzò con domande ripetute sulla sua vita privata e sulle sue preferenze sessuali, {nonostante|0} il suo evidente disagio. Angelo Mellone, il dirigente che si occupa dell'intrattenimento del day time, si è scusato pubblicamente.",
+    "L'11 novembre la giornalista Selvaggia Lucarelli ha pubblicato le {testimonianze|1} di cinque ex partecipanti, che descrivevano comportamenti verbalmente aggressivi, insieme a una registrazione segreta in cui Diaco urla e chiama qualcuno «bestie». A quel punto la Rai ha aperto l'inchiesta; la puntata del 25 novembre è stata cancellata senza spiegazioni. Lucarelli ha poi diffuso altri audio e ha intervistato i fratelli Eleonora e Manuel Cicco, che hanno raccontato di essere stati {sgridati|2} da Diaco.",
+    "Il programma, in cui si sfidano venti concorrenti, dieci sotto i 26 anni e dieci sopra i 55, prevede anche trenta commentatori in studio."
+   ],
+   "words": [
+    [
+     "nonostante",
+     "despite",
+     "Nonostante il disagio."
+    ],
+    [
+     "la testimonianza",
+     "testimony",
+     "Cinque testimonianze."
+    ],
+    [
+     "sgridare",
+     "to scold",
+     "Sono stati sgridati."
+    ]
+   ],
+   "gloss": {
+    "sospeso": [
+     "suspended"
+    ],
+    "conduce": [
+     "hosts",
+     "condurre"
+    ],
+    "diretta": [
+     "live broadcast"
+    ],
+    "rivedere": [
+     "to review"
+    ],
+    "impostazione": [
+     "approach"
+    ],
+    "inchiesta": [
+     "investigation"
+    ],
+    "gestione": [
+     "management"
+    ],
+    "conduzione": [
+     "hosting"
+    ],
+    "puntata": [
+     "episode"
+    ],
+    "registrata": [
+     "recorded"
+    ],
+    "polemica": [
+     "controversy"
+    ],
+    "prete": [
+     "priest"
+    ],
+    "incalzò": [
+     "pressed",
+     "passato remoto di incalzare"
+    ],
+    "ripetute": [
+     "repeated"
+    ],
+    "preferenze": [
+     "preferences"
+    ],
+    "disagio": [
+     "discomfort"
+    ],
+    "dirigente": [
+     "executive"
+    ],
+    "intrattenimento": [
+     "entertainment"
+    ],
+    "si è scusato": [
+     "apologized"
+    ],
+    "ex": [
+     "former"
+    ],
+    "partecipanti": [
+     "participants"
+    ],
+    "aggressivi": [
+     "aggressive"
+    ],
+    "registrazione": [
+     "recording"
+    ],
+    "urla": [
+     "shouts"
+    ],
+    "cancellata": [
+     "cancelled"
+    ],
+    "diffuso": [
+     "released"
+    ],
+    "fratelli": [
+     "siblings, brothers"
+    ],
+    "concorrenti": [
+     "contestants"
+    ],
+    "commentatori": [
+     "commentators"
+    ]
+   }
+  }
+ ],
+ "grammar": {
+  "id": "relativi",
+  "b2": "relativi",
+  "title": "«Il libro di cui ti parlo»: i pronomi relativi",
+  "meta": "Grammatica, 12 minuti",
+  "why": "I relativi ti permettono di unire due frasi in una sola e di non ripetere i nomi: «Il film di cui ti parlo», «La ragazza che ho conosciuto», «Un'amica il cui fidanzato…». Sono fondamentali al B2, nello scritto e nel parlato.",
+  "sources": [
+   [
+    "Treccani, La grammatica italiana, «Pronomi relativi»",
+    "https://www.treccani.it/enciclopedia/pronomi-relativi_(La-grammatica-italiana)/"
+   ],
+   [
+    "Accademia della Crusca, Consulenza linguistica, «Il pronome relativo cui»",
+    "https://accademiadellacrusca.it/it/consulenza/il-pronome-relativo-cui/90"
+   ]
+  ],
+  "theory": [
+   [
+    "*Che*: soggetto e oggetto, senza preposizione",
+    "*Che* non cambia mai (genere e numero) e si riferisce a persone, animali e cose. Può essere soggetto («La ragazza *che* sta parlando è la figlia del direttore») o complemento oggetto («La ragazza *che* stai guardando…»). *Che* non si usa dopo una preposizione: con la preposizione serve *cui* o *il quale*."
+   ],
+   [
+    "*Cui*: dopo la preposizione",
+    "*Cui* è invariabile e introduce un complemento indiretto: «La pianta *da cui* è tratto lo zucchero», «Il dottore *a cui* mi sono rivolto». Con il complemento di termine (a) la preposizione si può togliere: «La persona *cui* ti riferisci» (più scritto). Crusca: «cui» si può sostituire con «il quale», ma non con «che», tranne nelle espressioni di tempo: «l'anno *in cui / che* mi sono laureato»."
+   ],
+   [
+    "*Il cui*: possesso",
+    "Quando *cui* è preceduto dall'articolo, vale «di cui» e concorda con la cosa posseduta, non con il possessore: «una persona malvagia *le cui* azioni sono state smascherate» (Crusca). Esempio tuo: «Kevin, *il cui* pigiama è sempre sul letto, …»."
+   ],
+   [
+    "*Il quale* e *dove*",
+    "*Il quale / la quale* cambia in genere e numero e può sostituire *che* e *cui* («la persona con *la quale* hai passato i momenti più belli»), ma nel parlato e nello scritto comune si preferiscono *che* e *cui* (Treccani). *Dove* si può usare per il luogo («l'appartamento *dove* abito»); per il tempo, Treccani lo segnala come scorretto anche se diffuso («un giorno *in cui*», non «*dove*»). *Per cui* = «perciò» è ormai lessicalizzato (Crusca): «sono stanco, per cui vado a letto»."
+   ]
+  ],
+  "forms": {
+   "cap": "I relativi: quale usare",
+   "head": [
+    "Relativo",
+    "Funzione",
+    "Esempio"
+   ],
+   "rows": [
+    [
+     "che",
+     "soggetto / oggetto",
+     "Il film che ho visto."
+    ],
+    [
+     "cui",
+     "dopo una preposizione",
+     "Il film di cui parlo."
+    ],
+    [
+     "a cui / cui",
+     "termine (a si può omettere)",
+     "L'amica cui scrivo."
+    ],
+    [
+     "il cui, la cui…",
+     "possesso (= di cui)",
+     "Un'amica la cui mamma…"
+    ],
+    [
+     "il quale, la quale…",
+     "= che / cui (più formale)",
+     "La persona con la quale parlo."
+    ],
+    [
+     "dove",
+     "luogo",
+     "Il bar dove ci vediamo."
+    ],
+    [
+     "in cui / che",
+     "tempo",
+     "L'anno in cui ci siamo conosciuti."
+    ]
+   ]
+  },
+  "traps": [
+   [
+    "Il film che ti ho parlato è bello.",
+    "Il film di cui ti ho parlato è bello.",
+    "Parlare *di* qualcosa → di cui; «che» non regge la preposizione."
+   ],
+   [
+    "La ragazza che ho bisogno.",
+    "La ragazza di cui ho bisogno.",
+    "Avere bisogno *di* → di cui."
+   ],
+   [
+    "Un'amica che il fidanzato lavora a Milano.",
+    "Un'amica il cui fidanzato lavora a Milano.",
+    "Possesso → il cui, che concorda con «fidanzato»."
+   ],
+   [
+    "Il giorno dove ci siamo conosciuti.",
+    "Il giorno in cui ci siamo conosciuti.",
+    "Dove = solo luogo (Treccani); per il tempo: in cui."
+   ]
+  ],
+  "parts": [
+   {
+    "h": "Con Kevin",
+    "gloss": "che / di cui",
+    "ex": [
+     [
+      "Il pigiama [[che|relativi]] ti ho regalato è l'unico [[di cui|relativi]] non ti vergogni.",
+      "The pyjamas I gave you are the only ones you're not ashamed of."
+     ],
+     [
+      "Kevin, [[il cui|relativi]] letto è sempre disfatto, dorme come un sasso.",
+      "Kevin, whose bed is always unmade, sleeps like a log."
+     ]
+    ]
+   },
+   {
+    "h": "Al lavoro",
+    "gloss": "a cui / in cui",
+    "ex": [
+     [
+      "Il collega [[a cui|relativi]] ho scritto non mi ha risposto.",
+      "The colleague I wrote to has not answered."
+     ],
+     [
+      "Il progetto [[su cui|relativi]] lavoro è in ritardo, [[per cui|relativi]] resto fino a tardi.",
+      "The project I'm working on is late, so I'm staying late."
+     ]
+    ]
+   },
+   {
+    "h": "Cinema e Vinted",
+    "gloss": "il quale / dove",
+    "ex": [
+     [
+      "La sala [[dove|relativi]] ho visto il film era vuota.",
+      "The hall where I saw the film was empty."
+     ],
+     [
+      "Il venditore, [[il quale|relativi]] ha risposto subito, mi ha fatto lo sconto.",
+      "The seller, who answered immediately, gave me a discount."
+     ]
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "type": "coniuga",
+    "label": "Completa",
+    "q": "Il film ___ ti ho parlato ieri esce oggi al cinema.",
+    "ans": [
+     "di cui",
+     "di cui."
+    ],
+    "why": "Parlare di → di cui."
+   },
+   {
+    "type": "coniuga",
+    "label": "Completa",
+    "q": "La ragazza ___ ho conosciuto alla festa lavora a Torino. (che / cui)",
+    "ans": [
+     "che"
+    ],
+    "why": "Complemento oggetto, senza preposizione → che."
+   },
+   {
+    "type": "coniuga",
+    "label": "Completa",
+    "q": "Ho un'amica ___ madre fa la regista. (il cui / la cui / le cui)",
+    "ans": [
+     "la cui"
+    ],
+    "why": "Concorda con la cosa posseduta: «madre» → la cui."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con un relativo: Il capo urla spesso. Tu lavori con il capo.",
+    "ans": [
+     "Il capo con cui lavori urla spesso.",
+     "Il capo con il quale lavori urla spesso.",
+     "Il capo con cui lavori urla spesso"
+    ],
+    "why": "Con + preposizione: con cui / con il quale."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con un relativo: Ho comprato un cappotto. Il cappotto costa quaranta euro.",
+    "ans": [
+     "Ho comprato un cappotto che costa quaranta euro.",
+     "Ho comprato un cappotto che costa 40 euro.",
+     "Il cappotto che ho comprato costa quaranta euro.",
+     "Il cappotto che ho comprato costa 40 euro."
+    ],
+    "why": "Soggetto → che."
+   },
+   {
+    "type": "trasforma",
+    "q": "Unisci con un relativo: Conosco un ragazzo. La sua band suona a Torino.",
+    "ans": [
+     "Conosco un ragazzo la cui band suona a Torino.",
+     "Conosco un ragazzo la band del quale suona a Torino.",
+     "Conosco un ragazzo la cui band suona a Torino"
+    ],
+    "why": "Possesso → la cui (concorda con «band»)."
+   },
+   {
+    "type": "scegli",
+    "q": "Quale frase è scorretta secondo Treccani?",
+    "opts": [
+     "Il giorno dove ci siamo conosciuti…",
+     "L'appartamento dove abito…",
+     "Il bar in cui ci vediamo…"
+    ],
+    "correct": 0,
+    "why": "Dove per il tempo è segnalato come scorretto, anche se diffuso: si dice «in cui»."
+   },
+   {
+    "type": "tocca",
+    "q": "Scrivi 2 frasi sul primo weekend dell'anno: una con «di cui» e una con «il cui / la cui»."
+   }
+  ],
+  "week": [
+   [
+    "ci-ne",
+    "Ieri, venerdì",
+    "«Ce ne sono tre», «non ci credo»",
+    "Ci e ne."
+   ],
+   [
+    "combinati",
+    "Giovedì",
+    "«Te lo dico», «glielo do»",
+    "I pronomi combinati."
+   ],
+   [
+    "si-impers",
+    "Mercoledì",
+    "«Ci si alza tardi»",
+    "Il si impersonale."
+   ]
+  ],
+  "next": [
+   "«La ragazza la cui mamma…»",
+   "Il cui e i pronomi relativi doppi."
+  ]
+ },
+ "review": [],
+ "kevin": {
+  "prompts": [
+   {
+    "q": "Quale film racconterebbe la nostra storia?",
+    "why": "Dal primo articolo.",
+    "phrases": [
+     [
+      "Il film [[di cui|relativi]] ti parlo ha un finale [[che|relativi]] non dimenticherai.",
+      "The film I'm telling you about has an ending you won't forget."
+     ],
+     [
+      "Un film [[in cui|relativi]] tu dormi tutto il giorno non lo guarderebbe nessuno.",
+      "Nobody would watch a film in which you sleep all day."
+     ],
+     [
+      "Penso che [[sia|cong-pres]] meglio scrivere noi la sceneggiatura.",
+      "I think it's better if we write the script."
+     ]
+    ],
+    "followups": [
+     "Chi dei due farebbe il protagonista?",
+     "Quale attore ti somiglia di più?",
+     "Che titolo daresti al film?"
+    ]
+   },
+   {
+    "q": "Qual è una cosa di cui hai bisogno oggi?",
+    "why": "Dalla grammatica di oggi.",
+    "phrases": [
+     [
+      "Ho bisogno di una colazione [[che|relativi]] arrivi a letto.",
+      "I need a breakfast that arrives in bed."
+     ],
+     [
+      "Il letto [[su cui|relativi]] dormiamo è il posto [[dove|relativi]] ho le idee migliori.",
+      "The bed we sleep on is where I have my best ideas."
+     ],
+     [
+      "Spero che tu [[voglia|cong-pres]] fare colazione con me.",
+      "I hope you want to have breakfast with me."
+     ]
+    ],
+    "followups": [
+     "Di cosa non puoi fare a meno?",
+     "A chi hai scritto stamattina?",
+     "Il posto in cui vorresti essere adesso?"
+    ]
+   }
+  ],
+  "roast": [
+   [
+    "Kevin, [[il cui|relativi]] pigiama ha più anni di noi due, dice che è «vintage».",
+    "Kevin, whose pyjamas are older than both of us, says they're 'vintage'."
+   ],
+   [
+    "La sveglia [[a cui|relativi]] non rispondi mai suona ancora.",
+    "The alarm you never answer is still ringing."
+   ]
+  ]
+ },
+ "voice": {
+  "shadow": [
+   "Il film di cui ti parlo è bellissimo.",
+   "La ragazza che ho conosciuto lavora a Torino.",
+   "Il giorno in cui ci siamo conosciuti pioveva.",
+   "Sono stanca, per cui vado a letto.",
+   "Boh, vediamo."
+  ],
+  "questions": [
+   [
+    "Qual è un film o un disco di cui parli sempre?",
+    "[[di cui|relativi]]"
+   ],
+   [
+    "Com'è la persona con cui lavori meglio?",
+    "[[con cui|relativi]]"
+   ],
+   [
+    "Che cosa pensi di un artista che diventa famoso all'improvviso?",
+    "penso che + congiuntivo"
+   ],
+   [
+    "Com'è il posto in cui vorresti vivere?",
+    "[[in cui|relativi]]"
+   ]
+  ]
+ },
+ "missions": [
+  [
+   "Al bar",
+   "Chiedi un caffè e domanda qual è il dolce che consigliano.",
+   [
+    "Buongiorno, qual è il dolce che consigliate?",
+    "Quello di cui parlava il cameriere?",
+    "Grazie, buon anno!"
+   ]
+  ],
+  [
+   "In libreria",
+   "Chiedi un libro di cui hai letto una recensione.",
+   [
+    "Cerco un libro di cui ho letto una recensione.",
+    "È quello di cui parlano tutti?",
+    "Grazie!"
+   ]
+  ],
+  [
+   "Per strada",
+   "Chiedi il nome del locale dove si mangia bene.",
+   [
+    "Scusi, conosce un locale dove si mangia bene?",
+    "Quello in cui va lei?",
+    "Grazie!"
+   ]
+  ],
+  [
+   "Su Vinted",
+   "Chiedi al venditore la taglia della giacca di cui hai visto la foto.",
+   [
+    "Buongiorno, la giacca di cui ho visto la foto è ancora disponibile?",
+    "Che taglia è?",
+    "Grazie!"
+   ]
+  ]
+ ],
+ "corrections": {},
+ "errors": {
+  "bars": [
+   [
+    "andato → andata",
+    9
+   ],
+   [
+    "«a» o «in» con i luoghi",
+    6
+   ],
+   [
+    "Eviti il congiuntivo",
+    4
+   ],
+   [
+    "«Se» + condizionale",
+    2
+   ],
+   [
+    "«che» al posto di «di cui»",
+    1
+   ]
+  ],
+  "drill": [
+   [
+    "Le mie amiche sono ___ al cinema ieri sera.",
+    [
+     "andate",
+     "andati",
+     "andato"
+    ],
+    0,
+    "Soggetto femminile plurale: sono andate.",
+    "andato-andata"
+   ],
+   [
+    "Quest'estate vorrei andare ___ Spagna e poi ___ Barcellona.",
+    [
+     "in … a",
+     "a … in",
+     "in … in"
+    ],
+    0,
+    "Nazioni → in; città → a.",
+    "a-in-luoghi"
+   ],
+   [
+    "Non penso che Kevin ___ voglia di uscire stasera.",
+    [
+     "abbia",
+     "ha",
+     "avrebbe"
+    ],
+    0,
+    "Dopo «non penso che»: congiuntivo presente.",
+    "congiuntivo-evitato"
+   ],
+   [
+    "Se tu ___ più tempo, verresti in palestra con me?",
+    [
+     "avessi",
+     "avrai",
+     "hai"
+    ],
+    0,
+    "Se + congiuntivo imperfetto → condizionale.",
+    "se-condizionale"
+   ],
+   [
+    "Il film ___ ti parlavo esce domani.",
+    [
+     "di cui",
+     "che",
+     "dove"
+    ],
+    0,
+    "Parlare di → di cui (il «che» non regge la preposizione).",
+    "relativi-che-cui"
+   ]
+  ]
+ },
+ "phrases": [
+  [
+   "The film I'm talking about",
+   "Il film di cui parlo"
+  ],
+  [
+   "The girl I met",
+   "La ragazza che ho conosciuto"
+  ],
+  [
+   "Whose",
+   "Il cui / la cui"
+  ],
+  [
+   "The year we met",
+   "L'anno in cui ci siamo conosciuti"
+  ],
+  [
+   "So (therefore)",
+   "Per cui"
+  ],
+  [
+   "Screenplay",
+   "La sceneggiatura"
+  ]
+ ],
+ "story": [
+  [
+   "Lunedì 7 dicembre",
+   "Riunione infinita",
+   "Una *riunione infinita*, palestra alle sette e una *pasta al pomodoro* per Kevin, che se l'è mangiata in cinque minuti.",
+   "Dal diario",
+   ""
+  ],
+  [
+   "Domenica 6 dicembre",
+   "Il cappotto da 40 euro",
+   "Brunch saltato perché *Kevin non usciva dal letto*. Pomeriggio su Vinted: trovato un *cappotto vintage* a 40 euro.",
+   "Dal check-in",
+   "rack"
+  ],
+  [
+   "Sabato 5 dicembre",
+   "La festa da amici",
+   "Ti sei bloccata parlando con *una ragazza nuova*, poi è andata meglio con *la musica* come argomento.",
+   "Dal diario",
+   ""
+  ]
+ ],
+ "learned": [
+  [
+   "3 dic",
+   "Kevin non si alza mai prima delle 11 nel weekend",
+   "dal diario"
+  ],
+  [
+   "4 dic",
+   "Il lavoro ti piace, l'ambiente no: riunioni lunghe e un capo nervoso",
+   "dal check-in"
+  ],
+  [
+   "5 dic",
+   "Stai cercando un cappotto vintage su Vinted",
+   "da un messaggio"
+  ],
+  [
+   "6 dic",
+   "Ti blocchi quando parli con sconosciuti alle feste, non con gli amici",
+   "dal diario"
+  ],
+  [
+   "7 dic",
+   "Domenica pranzo dalla mamma di Kevin: vuoi fare bella figura",
+   "dai piani"
+  ]
+ ],
+ "prefs": [
+  [
+   "Moda e vintage",
+   88
+  ],
+  [
+   "Vita notturna",
+   76
+  ],
+  [
+   "Cinema",
+   66
+  ],
+  [
+   "Cucina",
+   55
+  ],
+  [
+   "Arte e musei",
+   33
+  ]
+ ],
+ "meta": "Fonti: tre articoli di Il Post (30-31 dicembre, dal feed /cultura/feed/ e dalle pagine degli articoli), riscritti con parole mie (non copiati), con link all'originale. Grammatica (pronomi relativi) verificata su: Treccani, La grammatica italiana «Pronomi relativi» e Accademia della Crusca, Consulenza linguistica «Il pronome relativo cui» (pagine aperte e lette). Nessun thread Reddit o pagina di insegnante aperta: le regole su «il cui» (concordanza con la cosa posseduta) si basano sull'esempio della Crusca; le voci del drill sono regole standard. Nessun export dell'app (data/latest.json assente): nessuna correzione, story/learned/prefs ripresi dal pacchetto precedente."
+}
